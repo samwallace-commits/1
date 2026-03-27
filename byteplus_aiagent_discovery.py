@@ -26,6 +26,7 @@ import time
 import random
 import logging
 from pathlib import Path
+import os
 
 try:
     import anthropic
