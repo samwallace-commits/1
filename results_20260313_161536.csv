@@ -1,0 +1,6 @@
+account name,billing country,website url,industry,status,note,timestamp
+Company 1,United Kingdom,https://www.company1.co.uk,Technology,error,Form timed out waiting for Account Name field,2026-03-13 16:12:37
+Company 2,United Kingdom,https://www.company2.co.uk,Technology,duplicate,Salesforce flagged as duplicate - account likely exists in another region,2026-03-13 16:14:07
+Company 3,United Kingdom,https://www.company3.co.uk,Technology,error,"Locator.click: Target page, context or browser has been closed",2026-03-13 16:15:27
+Company 4,United Kingdom,https://www.company4.co.uk,Technology,error,"Page.goto: Target page, context or browser has been closed",2026-03-13 16:15:29
+Company 5,United Kingdom,https://www.company5.co.uk,Technology,error,"Page.goto: Target page, context or browser has been closed",2026-03-13 16:15:33

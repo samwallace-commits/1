@@ -1,0 +1,117 @@
+fit,name,website,country,what_they_build,llm_usage,recent_news,llm_use_case,email_subject,email_body
+High,Legora,legora.ai,Sweden,AI-powered legal technology platform that streamlines legal workflows and automates document analysis for law firms.,"Not confirmed — they use an LLM with 128K context window and October 2023 knowledge cutoff, but the specific provider (OpenAI, Anthropic, or proprietary) is not mentioned.",None found,Upgrading their legal document analysis engine with a newer LLM API to access more recent knowledge cutoffs and improved reasoning for complex legal research.,Legora's document analysis engine — cutting LLM costs,"Hi,
+
+If Legora's legal document analysis is running on a GPT-4 class model, you're likely overpaying for inference. Seed LLM offers comparable performance at 40-60% lower cost per token, with faster inference and a more recent knowledge cutoff — which matters for legal research staying current.
+
+The API is a drop-in replacement for OpenAI, so there's no re-architecture required. A number of European legal tech companies have already made the switch for the cost savings alone.
+
+Worth a 15-minute call to see if the numbers make sense for your usage?
+
+Thanks, Sam."
+High,Sintra X,sintra.ai,Lithuania,"A platform of 12+ specialized AI assistants (called 'helpers') that automate small business tasks like social media management, customer support, email marketing, and data analysis.","Not confirmed explicitly, but their product (Brain AI, conversational assistants like Cassie, Emmie, Soshie) strongly implies LLM usage for natural language understanding and generation across all helpers.",None found,"Replace or enhance the underlying LLM powering their suite of conversational AI helpers (customer support Cassie, email marketer Emmie, etc.) to improve response quality and reduce API costs at scale.",LLM costs for your AI helpers,"If you're running Cassie, Emmie, and your other conversational helpers on GPT-4, you're likely spending more per token than you need to.
+
+Seed LLM is a drop-in replacement—comparable output quality, faster inference, and significantly lower cost. The API swap is straightforward for most OpenAI integrations, so there's no major re-architecture involved.
+
+A few B2B platforms running similar multi-agent setups have already made the switch to improve margins without touching their product quality.
+
+Worth a 15-minute call to see if the numbers make sense for Sintra?
+
+Thanks, Sam."
+Medium,Aller Media,aller.com,Denmark,"Aller Media is a Scandinavian media company that publishes magazines and digital content, currently testing AI for personalized magazine experiences across digital editions.","Not confirmed — they are described as 'testing AI' for personalization but no specific LLM provider (GPT-4, OpenAI, or other) is mentioned in their implementation.",None found,Powering personalized content recommendations and dynamic magazine article generation/adaptation for individual reader preferences across their digital editions.,LLM costs for Aller Media's personalization testing,"Hi,
+
+If you're using GPT-4 or similar APIs to power the personalized magazine experiences you're testing, you're likely spending more than you need to. Seed LLM delivers comparable output at 40-60% lower cost per token, with faster inference — which matters when you're generating dynamic content recommendations at scale.
+
+The API is a drop-in replacement for OpenAI, so there's no re-architecture involved. Several European media companies have already made the switch to cut their LLM infrastructure costs.
+
+Worth a 15-minute call to see if the numbers work for your setup?
+
+Thanks, Sam."
+Medium,Devoteam,devoteam.com,France,"Devoteam provides AI-driven technology consulting services helping enterprises with digital transformation, cloud solutions, and technology implementation across Europe.",Not confirmed,None found,"Medium fit — as an AI-focused consultancy, they likely implement LLM solutions for enterprise clients, presenting an opportunity for partnership or integration into their consulting offerings.",LLM costs for Devoteam's client implementations,"Hi,
+
+If your team is deploying GPT-4 or similar models as part of client solutions, there's a straightforward way to reduce those infrastructure costs without changing your stack.
+
+Seed LLM offers comparable performance to GPT-4 at significantly lower cost per token, with faster inference and a drop-in API replacement — no major rework needed. For a consultancy building LLM-powered solutions across multiple enterprise clients, the unit economics add up quickly.
+
+A few AI-native SaaS companies have already switched to cut their LLM spend while maintaining output quality.
+
+Worth a 15-minute call to see if it fits your delivery model?
+
+Thanks, Sam."
+Medium,Oddity,oddity.com,Israel,Oddity develops personalized cosmetics products using generative AI models to create customized beauty solutions for consumers.,"Not confirmed — the company uses 'generative AI models' but specific LLM providers (GPT-4, OpenAI, etc.) are not mentioned in the research provided.",None found,"Could enhance their generative AI capabilities for personalized product recommendations, ingredient explanations, or conversational beauty consultations if they adopt or expand LLM usage.",LLM costs for Oddity's generative AI features,"Hi,
+
+If Oddity is using GPT-4 or similar APIs to power your personalized product recommendations or conversational features, you're likely paying more per token than you need to.
+
+Seed LLM offers GPT-4 class performance at significantly lower cost, with faster inference — and it's a drop-in replacement for most OpenAI integrations. No major refactoring, just lower bills.
+
+A few B2B platforms running generative AI features have already made the switch to improve margins without touching output quality.
+
+Worth a 15-minute call to see if it fits your stack?
+
+Thanks, Sam."
+Medium,Ouest France,ouest-france.fr,France,"Ouest France operates France's leading regional news website (ouest-france.fr) with 77.6 million monthly visits, publishing local and national news across 47 editions covering Brittany, Lower Normandy, and Pays de la Loire.","Not confirmed — the research mentions AI-driven recommendation engines and a 'protected environment for in-house AI development' but does not specify use of GPT-4, OpenAI, or any named LLM provider.",None found,"Could enhance or power their AI-driven content recommendation engine, automate article summarization, or assist journalists with research and drafting across their 47 regional editions.",LLM costs for ouest-france.fr recommendations,"Hi,
+
+If you're using an LLM API to power your content recommendation engine or article summarization across your 47 editions, you're likely spending more than you need to.
+
+Seed LLM is a drop-in replacement for GPT-4 class models — comparable output quality, but 40-60% lower cost per token and faster inference. Several European media companies have already switched to cut their API bills without changing their workflows.
+
+It's a straightforward infrastructure swap, not a migration project.
+
+Worth a 15-minute call to see if the numbers make sense for your setup?
+
+Thanks, Sam."
+Medium,Shakers,shakers.io,Spain,"An AI-driven matching platform that connects companies with tech freelancers (UX designers, AI engineers) based on specific project requirements.","Not confirmed — they describe themselves as 'AI-driven' but no specific mention of GPT-4, OpenAI, or any particular LLM in the research provided.",None found,Enhancing their freelancer-project matching algorithm with LLM-powered semantic understanding of project briefs and freelancer skills/portfolios for more accurate matches.,LLM costs for Shakers matching engine,"Hi,
+
+If you're using an LLM to power the semantic matching between project briefs and freelancer profiles, you're likely spending more than you need to on inference costs.
+
+Seed LLM offers comparable output quality to GPT-4 at a significantly lower cost per token, with faster inference — and the API is a drop-in replacement, so there's no heavy migration work. A few AI-native SaaS companies have already switched to cut their LLM infrastructure spend.
+
+Worth a 15-minute call to see if the numbers make sense for Shakers?
+
+Thanks,
+Sam"
+Medium,Skeepers,skeepers.io,France,"A user-generated content platform that helps brands collect, manage, and leverage customer reviews, ratings, and UGC with AI-powered moderation and analysis tools.","Not confirmed — they mention AI-powered moderation, automated categorization, and conversational agents for review analysis, but specific LLM provider (OpenAI, etc.) is not mentioned.",None found,Replace or enhance their conversational agents and automated review analysis/categorization systems with more advanced LLM capabilities for deeper sentiment analysis and natural language understanding.,LLM costs for Skeepers review analysis,"Hi,
+
+If Skeepers is running sentiment analysis and review categorization on an LLM API, you're likely spending more than you need to. Seed LLM delivers GPT-4 level performance at 40-60% lower cost per token, with faster inference — relevant when you're processing high volumes of UGC.
+
+It's a drop-in replacement for most OpenAI integrations, so there's no major rearchitecture involved. Several European SaaS companies have already made the switch to cut their LLM spend without touching output quality.
+
+Worth a 15-minute call to see if the numbers work for you?
+
+Thanks, Sam."
+Medium,Nodals AI,nodals.ai,Unknown,A media buying platform that uses AI-powered creative automation for digital advertising campaigns.,Not confirmed,Currently raising funds to enhance their digital advertising platform.,"Could use LLM API for automated ad copy generation, creative variation testing, or optimizing ad messaging based on first-party data insights.",LLM costs for ad copy generation at Nodals,"Hi,
+
+If Nodals is using GPT-4 or similar for ad copy generation and creative variation testing, you're likely spending more than you need to. Seed LLM offers comparable output quality at a significantly lower cost per token, with faster inference — which matters when you're generating copy at scale across campaigns.
+
+The API is a drop-in replacement for OpenAI, so there's no re-architecture required. A few AI-native SaaS companies have already switched to cut their LLM infrastructure costs without changing their product experience.
+
+Worth a 15-minute call to see if the numbers make sense for your usage?
+
+Thanks,
+Sam"
+Low,7Learnings,7learnings.com,Germany,A machine learning-based SaaS platform that provides dynamic pricing optimization for online retailers.,"Not confirmed — their product appears to use traditional ML for price optimization, no mention of GPT-4, OpenAI, or LLM integration.",None found,Low fit — no confirmed LLM usage; their core product relies on predictive ML models for pricing rather than language models.,SKIP — low LLM fit,SKIP — no confirmed LLM usage found. Remove or research manually.
+Low,Brighter AI,brighter.ai,Germany,Privacy-preserving computer vision software that anonymizes faces and license plates in images and videos while preserving data utility for analytics.,Not confirmed,None found,Low fit — no confirmed LLM usage; their core technology focuses on computer vision for visual anonymization rather than language model applications.,SKIP — low LLM fit,SKIP — no confirmed LLM usage found. Remove or research manually.
+Low,Corti,corti.ai,Denmark,AI-powered real-time speech recognition and NLP platform for healthcare that provides ambient clinical documentation and compliance tools for health systems including the NHS.,"Not confirmed — they describe themselves as having proprietary 'foundation models and APIs' for healthcare, but no specific mention of using OpenAI, GPT-4, or third-party LLMs.",November 2025: Announced compliance certification for NHS ambient voice technology standards and expanded deployment across NHS health systems.,Could potentially enhance or replace their proprietary clinical documentation models with a more advanced LLM API for real-time medical transcription and NLP — but they appear to build their own foundation models in-house.,SKIP — low LLM fit,SKIP — no confirmed LLM usage found. Remove or research manually.
+"High — autonomous AI sales agents inherently require LLM capabilities for natural conversation and lead qualification, making them a strong candidate even without confirmed provider details.",Genesy AI,genesy.ai,Spain,"An AI-powered B2B lead generation platform with autonomous sales agents that engage, qualify, and book meetings with leads.","Not confirmed — no specific mention of GPT-4, OpenAI, or other LLM providers in the research provided.",None found,"Powering their autonomous sales agents for natural language lead engagement, qualification conversations, and meeting scheduling.",LLM costs for Genesy's sales agents,"Hi,
+
+If Genesy's autonomous sales agents are running on GPT-4 or similar, you're likely spending more per conversation than you need to. Seed LLM delivers comparable output quality at a significantly lower cost per token, with fast inference — which matters when you're handling lead qualification and booking flows at scale.
+
+The API is a drop-in replacement for OpenAI, so there's no major re-architecture required. A few B2B platforms with similar agent-based products have already made the switch to improve margins without touching their prompt logic.
+
+Worth a 15-minute call to see if the numbers make sense for you?
+
+Thanks,
+Sam"
+Low,Ludus AI,ludus.ai,Poland,An Unreal Engine toolkit that enables game developers to integrate generative AI capabilities into their game development workflow.,"Not confirmed — no specific mention of GPT-4, OpenAI, or other LLM providers in their product stack.",None found,"Low fit — no confirmed LLM usage. Potential use case would be powering generative AI features in their toolkit (NPC dialogue, narrative generation, asset descriptions) if they adopt an LLM API.",SKIP — low LLM fit,SKIP — no confirmed LLM usage found. Remove or research manually.
+"Medium — active experimentation with AI for financial analysis suggests openness to LLM APIs, but no confirmed current usage or production deployment.",Mediafin,mediafin.be,Belgium,"Mediafin is a Belgian media company that publishes financial journalism, including publications like De Tijd and L'Echo.","Not confirmed — they are described as 'experimenting with AI-assisted financial data analysis' but no specific LLM provider (GPT-4, OpenAI, etc.) is mentioned.",None found,"Could enhance AI-assisted financial data analysis for B2B journalism by processing unstructured financial documents, earnings reports, and market data at scale.",LLM costs for financial data analysis at Mediafin,"Hi,
+
+If you're using GPT-4 or similar models to process earnings reports and financial documents at scale, you're likely paying more per token than you need to.
+
+Seed LLM offers comparable output quality at significantly lower cost, with faster inference — and it's a drop-in replacement for most OpenAI integrations. Several AI-native SaaS companies have already switched to reduce their LLM infrastructure spend without changing their workflows.
+
+Given Mediafin's work on AI-assisted financial data analysis, it might be worth a quick look at the numbers.
+
+Open to a 15-minute call to see if it's relevant?
+
+Thanks, Sam."
+Low,Moonshot AI,moonshot.ai,Israel,A no-code platform using generative AI to automatically optimize e-commerce websites for increased conversions and sales.,Not confirmed — Moonshot AI develops their own LLM (Kimi) rather than using external APIs like GPT-4 or OpenAI.,"Released Kimi K2 Thinking in November 2025, an open-source 1-trillion-parameter model trained for $4.6M that outperforms competitors on key benchmarks.","Low fit — Moonshot AI is an LLM developer/competitor with their own models (Kimi K2), not a buyer of external LLM APIs.",SKIP — low LLM fit,SKIP — no confirmed LLM usage found. Remove or research manually.
+Low,PhysicsX,physicsx.ai,United Kingdom,"An AI platform that uses physics-based foundation models to accelerate engineering simulations, optimize components, and generate innovative geometries for automotive, aerospace, and manufacturing industries.",Not confirmed — their AI focus appears to be on physics-based simulation models rather than large language models.,Named to CB Insights' AI 100 list in 2025; doubled headcount from 50 to over 100 in 2024.,"Low fit — no confirmed LLM usage; their core product centers on physics simulation AI, not natural language processing.",SKIP — low LLM fit,SKIP — no confirmed LLM usage found. Remove or research manually.

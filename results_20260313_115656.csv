@@ -1,0 +1,13 @@
+account name,billing country,website url,industry,status,note,timestamp
+Company 1,United Kingdom,https://www.company1.co.uk,Technology,error,"Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator(""input[name='Name'], input[placeholder*='Account Name']"").first
+    - waiting for"" https://sso.bytedance.com/oauth2/authorize?response_type=code&client_id=ed1jkm435fvqgashv0qh&redirect_uri=https%3A%2F%2Fbyteplus.my.salesforce.com%2Fservices%2Fauthcallback%2FBytePlus_SSO&scope=read&…"" navigation to finish...
+    - navigated to ""https://sso.bytedance.com/user/login?app_id=ed1jkm435fvqgashv0qh&ui_locales=&next=%2Foauth2%2Fauthorize%3Fresponse_type%3Dcode%26client_id%3Ded1jkm435fvqgashv0qh%26redirect_uri%3Dhttps%253A%252F%252F…""
+    - waiting for"" https://byteplus.my.salesforce.com/services/auth/sso/BytePlus_SSO?startURL=%2Fvisualforce%2Fsession%3Furl%3Dhttps%253A%252F%252Fbyteplus.lightning.force.com%252Flightning%252Fo%252FAccount%252Fnew"" navigation to finish...
+    - navigated to ""https://sso.bytedance.com/user/login?app_id=ed1jkm435fvqgashv0qh&ui_locales=&next=%2Foauth2%2Fauthorize%3Fresponse_type%3Dcode%26client_id%3Ded1jkm435fvqgashv0qh%26redirect_uri%3Dhttps%253A%252F%252F…""
+",2026-03-13 11:56:40
+Company 2,United Kingdom,https://www.company2.co.uk,Technology,error,"Page.goto: Target page, context or browser has been closed",2026-03-13 11:56:44
+Company 3,United Kingdom,https://www.company3.co.uk,Technology,error,"Page.goto: Target page, context or browser has been closed",2026-03-13 11:56:47
+Company 4,United Kingdom,https://www.company4.co.uk,Technology,error,"Page.goto: Target page, context or browser has been closed",2026-03-13 11:56:51
+Company 5,United Kingdom,https://www.company5.co.uk,Technology,error,"Page.goto: Target page, context or browser has been closed",2026-03-13 11:56:54

@@ -1,0 +1,49 @@
+2026-03-13 12:50:53,234  INFO      Loaded 5 companies from companies.csv
+2026-03-13 12:50:54,282  INFO      Loading saved session...
+2026-03-13 12:50:55,547  INFO      Loading saved session - skipping login.
+2026-03-13 12:50:59,971  INFO      Session loaded successfully - skipping login.
+2026-03-13 12:50:59,972  INFO      
+[1/5] 'Company 1' / 'United Kingdom'
+2026-03-13 12:50:59,973  INFO        Searching for: 'Company 1' / 'United Kingdom'
+2026-03-13 12:51:29,988  INFO        No match found for 'Company 1' / 'United Kingdom'
+2026-03-13 12:51:29,991  INFO        Creating: 'Company 1' (United Kingdom)
+2026-03-13 12:52:03,289  ERROR       Unexpected error for 'Company 1': Locator.scroll_into_view_if_needed: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("input[name='Name'], input[placeholder*='Account Name']").first
+
+2026-03-13 12:52:06,583  INFO      
+[2/5] 'Company 2' / 'United Kingdom'
+2026-03-13 12:52:06,583  INFO        Searching for: 'Company 2' / 'United Kingdom'
+2026-03-13 12:52:36,593  INFO        No match found for 'Company 2' / 'United Kingdom'
+2026-03-13 12:52:36,594  INFO        Creating: 'Company 2' (United Kingdom)
+2026-03-13 12:52:48,403  ERROR       Unexpected error for 'Company 2': Locator.scroll_into_view_if_needed: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("input[name='Name'], input[placeholder*='Account Name']").first
+
+2026-03-13 12:52:50,793  INFO      
+[3/5] 'Company 3' / 'United Kingdom'
+2026-03-13 12:52:50,793  INFO        Searching for: 'Company 3' / 'United Kingdom'
+2026-03-13 12:52:50,796  INFO        No match found for 'Company 3' / 'United Kingdom'
+2026-03-13 12:52:50,797  INFO        Creating: 'Company 3' (United Kingdom)
+2026-03-13 12:52:50,798  ERROR       Unexpected error for 'Company 3': Page.goto: Target page, context or browser has been closed
+2026-03-13 12:52:53,794  INFO      
+[4/5] 'Company 4' / 'United Kingdom'
+2026-03-13 12:52:53,794  INFO        Searching for: 'Company 4' / 'United Kingdom'
+2026-03-13 12:52:53,798  INFO        No match found for 'Company 4' / 'United Kingdom'
+2026-03-13 12:52:53,798  INFO        Creating: 'Company 4' (United Kingdom)
+2026-03-13 12:52:53,800  ERROR       Unexpected error for 'Company 4': Page.goto: Target page, context or browser has been closed
+2026-03-13 12:52:57,042  INFO      
+[5/5] 'Company 5' / 'United Kingdom'
+2026-03-13 12:52:57,043  INFO        Searching for: 'Company 5' / 'United Kingdom'
+2026-03-13 12:52:57,047  INFO        No match found for 'Company 5' / 'United Kingdom'
+2026-03-13 12:52:57,047  INFO        Creating: 'Company 5' (United Kingdom)
+2026-03-13 12:52:57,048  ERROR       Unexpected error for 'Company 5': Page.goto: Target page, context or browser has been closed
+2026-03-13 12:52:59,085  INFO      
+==========================================================
+2026-03-13 12:52:59,085  INFO      RUN COMPLETE
+2026-03-13 12:52:59,086  INFO      ==========================================================
+2026-03-13 12:52:59,086  INFO        STATUS          COUNT   MEANING
+2026-03-13 12:52:59,086  INFO        --------------------------------------------------
+2026-03-13 12:52:59,087  INFO        ERROR           5       Unexpected failure - check log
+2026-03-13 12:52:59,087  INFO      
+Full results saved to: results_20260313_125259.csv

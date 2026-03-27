@@ -1,0 +1,56 @@
+2026-03-13 16:10:21,794  INFO      Loaded 5 companies from companies.csv
+2026-03-13 16:10:24,090  INFO      Logging into Salesforce...
+2026-03-13 16:10:28,173  INFO      Already authenticated.
+2026-03-13 16:10:30,979  INFO      Session saved. Future runs can use --load-session.
+2026-03-13 16:10:32,821  INFO      
+[1/5] 'Company 1' / 'United Kingdom'
+2026-03-13 16:10:32,821  INFO        Searching for: 'Company 1' / 'United Kingdom'
+2026-03-13 16:11:02,830  INFO        No match found for 'Company 1' / 'United Kingdom'
+2026-03-13 16:11:02,831  INFO        Creating: 'Company 1' (United Kingdom)
+2026-03-13 16:11:07,613  INFO        Waiting for form to load...
+2026-03-13 16:12:37,622  ERROR       Form did not load in time - skipping.
+2026-03-13 16:12:40,975  INFO      
+[2/5] 'Company 2' / 'United Kingdom'
+2026-03-13 16:12:40,975  INFO        Searching for: 'Company 2' / 'United Kingdom'
+2026-03-13 16:12:49,170  INFO        No match found for 'Company 2' / 'United Kingdom'
+2026-03-13 16:12:49,170  INFO        Creating: 'Company 2' (United Kingdom)
+2026-03-13 16:12:55,159  INFO        Waiting for form to load...
+2026-03-13 16:12:56,791  INFO        Account Name filled: 'Company 2'
+2026-03-13 16:12:57,566  INFO        Website filled: 'https://www.company2.co.uk'
+2026-03-13 16:12:59,066  INFO        Industry set to: 'Technology'
+2026-03-13 16:14:00,373  WARNING     Could not fill Billing Country - all patterns failed.
+2026-03-13 16:14:06,345  WARNING     Duplicate alert detected (keyword: 'duplicate')
+2026-03-13 16:14:07,621  INFO        Cancelled duplicate alert - moving on.
+2026-03-13 16:14:10,543  INFO      
+[3/5] 'Company 3' / 'United Kingdom'
+2026-03-13 16:14:10,543  INFO        Searching for: 'Company 3' / 'United Kingdom'
+2026-03-13 16:14:19,849  INFO        No match found for 'Company 3' / 'United Kingdom'
+2026-03-13 16:14:19,849  INFO        Creating: 'Company 3' (United Kingdom)
+2026-03-13 16:14:26,668  INFO        Waiting for form to load...
+2026-03-13 16:14:28,350  INFO        Account Name filled: 'Company 3'
+2026-03-13 16:14:29,131  INFO        Website filled: 'https://www.company3.co.uk'
+2026-03-13 16:14:30,294  INFO        Industry set to: 'Technology'
+2026-03-13 16:15:27,098  WARNING     Could not fill Billing Country - all patterns failed.
+2026-03-13 16:15:27,099  ERROR       Unexpected error for 'Company 3': Locator.click: Target page, context or browser has been closed
+2026-03-13 16:15:29,884  INFO      
+[4/5] 'Company 4' / 'United Kingdom'
+2026-03-13 16:15:29,885  INFO        Searching for: 'Company 4' / 'United Kingdom'
+2026-03-13 16:15:29,886  INFO        No match found for 'Company 4' / 'United Kingdom'
+2026-03-13 16:15:29,886  INFO        Creating: 'Company 4' (United Kingdom)
+2026-03-13 16:15:29,888  ERROR       Unexpected error for 'Company 4': Page.goto: Target page, context or browser has been closed
+2026-03-13 16:15:33,666  INFO      
+[5/5] 'Company 5' / 'United Kingdom'
+2026-03-13 16:15:33,666  INFO        Searching for: 'Company 5' / 'United Kingdom'
+2026-03-13 16:15:33,669  INFO        No match found for 'Company 5' / 'United Kingdom'
+2026-03-13 16:15:33,669  INFO        Creating: 'Company 5' (United Kingdom)
+2026-03-13 16:15:33,670  ERROR       Unexpected error for 'Company 5': Page.goto: Target page, context or browser has been closed
+2026-03-13 16:15:36,488  INFO      
+==========================================================
+2026-03-13 16:15:36,488  INFO      RUN COMPLETE
+2026-03-13 16:15:36,488  INFO      ==========================================================
+2026-03-13 16:15:36,488  INFO        STATUS          COUNT   MEANING
+2026-03-13 16:15:36,488  INFO        --------------------------------------------------
+2026-03-13 16:15:36,489  INFO        DUPLICATE       1       SF flagged duplicate - account exists in another region
+2026-03-13 16:15:36,489  INFO        ERROR           4       Unexpected failure - check log
+2026-03-13 16:15:36,489  INFO      
+Full results saved to: results_20260313_161536.csv

@@ -1,0 +1,6 @@
+account name,billing country,website url,industry,status,note,timestamp
+Company 1,United Kingdom,https://www.company1.co.uk,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-13 17:17:55
+Company 2,United Kingdom,https://www.company2.co.uk,Technology,error,"Page.goto: Target page, context or browser has been closed",2026-03-13 17:17:59
+Company 3,United Kingdom,https://www.company3.co.uk,Technology,error,"Page.goto: Target page, context or browser has been closed",2026-03-13 17:18:01
+Company 4,United Kingdom,https://www.company4.co.uk,Technology,error,"Page.goto: Target page, context or browser has been closed",2026-03-13 17:18:05
+Company 5,United Kingdom,https://www.company5.co.uk,Technology,error,"Page.goto: Target page, context or browser has been closed",2026-03-13 17:18:07

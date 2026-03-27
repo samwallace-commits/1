@@ -1,0 +1,298 @@
+name,website,country,what_they_build,llm_usage,recent_news,cost_angle,pitch_angle,email_subject,email_body
+Vertesia,vertesiahq.com,Unknown,"Vertesia builds an end-to-end enterprise platform that governs, secures, and orchestrates multiple LLMs, enabling business users and IT professionals to build, test, deploy, and operate GenAI apps and agents through a low-code, API-first approach.","GPT-x, Claude, Cohere, AI21 Labs, Amazon Titan, Llama2, Mistral, with execution providers including Google, OpenAI, Amazon, Replicate, Hugging Face, and TogetherAI.","$4M seed funding secured, led by Elaia Partners and Illuminate Financial.","As a model-agnostic platform already supporting 10+ LLM providers, adding Seed LLM would give Vertesia's enterprise customers a cost-effective alternative for high-volume workflows while maintaining their existing orchestration and governance layer.","catalogue_expansion — Vertesia's core value proposition is supporting a large number of execution providers and models, so adding Seed LLM directly strengthens their competitive differentiation as the most comprehensive multi-LLM orchestration platform.",Cheaper model option for Vertesia's multi-LLM platform,"Hi,
+
+Vertesia's orchestration layer already supports a solid range of models — I wanted to flag one that could give your customers a meaningful cost reduction for high-volume agent workloads.
+
+Seed LLM runs 40-60% cheaper than GPT-4 at scale, with comparable performance on reasoning and instruction-following. For enterprise customers deploying agents through your platform, that cost difference adds up fast. A few AI-native companies in Europe have already made the switch for exactly this reason.
+
+Worth a 15-minute call to see if it fits your provider lineup?
+
+Thanks, Sam"
+Langdock,langdock.com,Germany,Langdock builds a model-agnostic enterprise chatbot platform that provides European businesses with a unified interface to access multiple LLMs while maintaining strict data privacy and compliance controls.,"Supports multiple major LLMs through their model-agnostic approach; specific providers not explicitly listed but platform allows businesses to choose their preferred AI model, likely including OpenAI, Anthropic, and others.",$3 million funding raised (timing unclear from research); notable enterprise client Merck acquired.,"As a platform serving cost-conscious European enterprises seeking LLM flexibility, adding Seed LLM would give Langdock customers a high-performance, budget-friendly alternative to premium models like GPT-4 and Claude, strengthening their value proposition for compliance-focused businesses managing AI spend.","catalogue_expansion — Langdock's core differentiator is offering enterprises choice across LLMs through a single compliant interface, so expanding their model catalogue with Seed LLM directly strengthens their competitive positioning against single-vendor alternatives.",Adding a lower-cost LLM option for Langdock customers,"Hi,
+
+Enterprise chatbot platforms like Langdock tend to burn through tokens fast, especially when customers are running high-volume workloads across multiple use cases. If you're looking to give customers a cheaper model option without sacrificing quality, Seed LLM might be worth a look.
+
+We're seeing B2B SaaS companies use Seed to reduce their OpenAI spend while maintaining output quality on reasoning and instruction-following tasks. Given your model-agnostic approach, adding another high-performance option at lower per-token costs could be a straightforward win for price-sensitive enterprise customers.
+
+Open to a 15-minute call to see if it's a fit?
+
+Thanks, Sam"
+Owlise,owlise.it,Italy,Owlise builds an enterprise AI platform that combines multiple LLMs with RAG technology to deliver conversational search and document analysis for customer service and business intelligence.,None found - specific LLM providers not mentioned in available research,None found,"As a multi-LLM RAG platform serving enterprise customers, adding Seed LLM gives Owlise a cost-effective foundation model option to offer clients who need high-volume conversational AI and document analysis without premium GPT-4 pricing.","catalogue_expansion — as an Italian enterprise AI platform likely building out their LLM options, Seed LLM provides a differentiated, cost-efficient model to expand their offering beyond mainstream providers and improve margins on customer deployments.",LLM costs for Owlise at scale,"Hi,
+
+Running a multi-LLM platform with RAG for enterprise customers means token costs add up fast — especially when you're handling conversational search and document analysis across high-volume workloads.
+
+Seed LLM is our production API that's giving companies in this space a significantly cheaper option without sacrificing quality on reasoning or instruction-following. A few teams running similar high-volume setups have switched over primarily for the cost advantage at scale, plus it reduces reliance on a single vendor.
+
+Worth a 15-minute call to see if the economics make sense for Owlise?
+
+Thanks, Sam."
+Opper AI,opper.ai,Unknown,"Opper AI builds an LLM gateway platform that provides access to 200+ AI models through a single API with instant model switching, automatic fallbacks, and a Task Completion API that replaces fragile prompt engineering with structured task definitions.","GPT-5.2-codex, Cerebras GLM-4.7, Fireworks/Minimax M2.1, and 200+ other AI models accessible through their unified API gateway.","Raised €2.5 million (~$3M) oversubscribed pre-seed round in August 2025 from Emblem, Luminar Ventures, and others to launch their Task Completion API.","As a gateway serving 200+ models with cost optimization as a core feature, adding Seed LLM gives Opper's customers a significantly cheaper alternative for high-volume tasks while maintaining their automatic fallback and model-switching capabilities.","catalogue_expansion — Opper AI's entire value proposition is offering the widest model selection through one API, so adding Seed LLM directly strengthens their competitive positioning and gives customers more cost-effective options for production workloads.",Adding a lower-cost model option to Opper's gateway,"Hi,
+
+With 200+ models in your gateway, you're already giving customers flexibility to optimize for performance vs cost. Seed LLM could be a useful addition on the cost side — we're seeing AI-native companies cut LLM spend by 40-60% compared to GPT-4 tier models, which matters a lot for customers running high-volume workloads through your Task Completion API.
+
+Performance is comparable on reasoning and instruction-following benchmarks, and the API is production-ready with fast inference.
+
+Worth a 15-minute call to see if it fits your model lineup?
+
+Thanks,
+Sam"
+Helicone,helicone.ai,Unknown,"Helicone builds an open-source AI gateway that provides a single OpenAI-compatible API to access 100+ LLMs from multiple providers with intelligent routing, automatic fallbacks, and unified observability for cost, performance, and usage metrics.","GPT-4/GPT-4o-mini, Claude, Gemini, Vertex AI, Groq, Mistral, Together AI, AWS Bedrock, Azure OpenAI, plus 100+ additional models across providers.",Raised $5M seed funding in 2024 at a $25M valuation; reached $1M revenue milestone in 2024 with only a 5-person team.,Helicone's developer customers are already cost-conscious (the platform's core value is cost observability and optimization) — adding Seed LLM to their gateway gives these developers an immediate lower-cost alternative that they can route to automatically via Helicone's intelligent routing and fallback features.,"catalogue_expansion — Helicone's entire value proposition is giving developers access to 100+ LLMs through one API, so adding Seed LLM directly expands their catalogue while giving cost-focused customers another competitive option to route traffic to.",Cheaper model option for Helicone's routing layer,"Hi,
+
+Helicone's gateway already routes across 100+ models — I want to add one more that could save your customers real money on high-volume workloads.
+
+Seed LLM is our production API that's significantly cheaper per token than GPT-4 while matching it on reasoning benchmarks. For teams running agents or batch processing through your gateway, that cost difference compounds fast. A few B2B SaaS companies have started routing their heavy workloads to Seed to cut their OpenAI spend without sacrificing output quality.
+
+Worth a 15-minute call to see if it makes sense as an addition to your supported providers?
+
+Thanks, Sam"
+LLM Gateway,llmgateway.io,Unknown,"LLM Gateway is an open-source API gateway that routes requests to 180+ LLM models across providers like OpenAI, Anthropic, and Google Vertex AI, offering unified analytics, cost tracking, and provider-agnostic integration with a single base URL change.","OpenAI (GPT-4o mentioned explicitly), Anthropic, Google Vertex AI, and 180+ other models across multiple providers",None found,"As a gateway promoting cost savings (evidenced by their 'Nano Banana Simulator' savings calculator and 'bring your own keys' zero platform fee model), adding Seed LLM gives their customers another cost-effective option in their routing decisions, potentially offering better price-performance ratios that their real-time cost tracking can highlight.","catalogue_expansion — LLM Gateway's core value proposition is offering 180+ models through one API, so adding Seed LLM directly strengthens their competitive position as the most comprehensive multi-model gateway while giving customers more cost-optimized routing options.",Adding a lower-cost model option to LLM Gateway,"Hi,
+
+LLM Gateway routing across 180+ models is useful, but I noticed Seed LLM isn't on the list yet. For teams running high-volume workloads through your gateway, Seed offers significantly lower cost per token than GPT-4o with comparable performance on reasoning benchmarks.
+
+A few companies routing heavy inference traffic have switched to Seed specifically for the cost advantage at scale — the kind of users who'd benefit from having it as an option in your gateway.
+
+Would you be open to a 15-minute call to discuss adding Seed as a supported provider?
+
+Thanks,
+Sam"
+MegaLLM,megallm.io,Unknown,"MegaLLM is an AI coding agent platform with a unified LLM gateway that provides access to 70+ models through a single API key, featuring CLI and editor integrations (including Windsurf), built-in analytics, and smart fallbacks.","GPT-5, Claude, Gemini, Llama, and 70+ other models through their unified gateway with configurable model providers.",None found,"MegaLLM offers pass-through pricing with no markup on model costs, and their users face significant expenses from high-volume usage (e.g., storage costs reaching $1,000/day for 500 concurrent agents) — adding Seed LLM to their catalogue gives customers a cost-effective alternative that could substantially reduce their per-token and operational costs.","catalogue_expansion — MegaLLM's core value proposition is offering 70+ models through one API with easy model switching, so adding Seed LLM directly expands their catalogue while giving cost-conscious customers another competitive option without requiring code changes.",Cheaper model option for MegaLLM's gateway,"Hey,
+
+AI coding agents burn through tokens fast, and if MegaLLM customers are running high-volume workloads through your gateway, model cost becomes a real factor in which providers they pick.
+
+Seed LLM could be worth adding to your 70+ model lineup — it's priced significantly lower than GPT-4 tier models while matching performance on reasoning and instruction-following. A few AI-native platforms in Europe have cut their LLM spend by 40-60% after adding it as an option.
+
+Would it make sense to do a quick 15-minute call to see if there's a fit for your gateway?
+
+Thanks, Sam"
+LiteLLM,litellm.ai,Unknown,"LiteLLM is an open-source LLM proxy and API gateway that provides a unified interface for routing requests to multiple model providers including AWS Bedrock, OpenAI, Azure, and others.","Supports multiple providers including OpenAI (GPT-4o), Anthropic Claude, AWS Bedrock (across eu-north-1, eu-central-1 regions), DeepSeek, Minimax, and Moonshot models.","LiteLLM was recently compromised in a security incident, highlighting supply chain risks in AI infrastructure.","As a gateway that routes to 100+ LLM providers, adding Seed LLM to their supported model list would give LiteLLM's developer users immediate access to a cost-effective alternative they can swap in via config changes without code modifications.","catalogue_expansion — LiteLLM's core value proposition is offering developers maximum choice across providers, so adding Seed LLM directly expands their catalogue and strengthens their position as the most comprehensive LLM gateway.",Adding a lower-cost model option to LiteLLM,"Hey,
+
+LiteLLM already routes to a dozen+ providers — I'm reaching out because Seed LLM could give your users a meaningfully cheaper option for high-volume workloads without sacrificing quality.
+
+We're seeing B2B SaaS teams cut their per-token costs significantly versus GPT-4o while maintaining comparable output on reasoning tasks. For teams running agents through LiteLLM (where costs compound fast), that adds up.
+
+Given you're already set up to add providers, integration is straightforward. Would a 15-minute call to walk through pricing and benchmark comparisons be useful?
+
+Thanks, Sam."
+Orq.ai,orq.ai,Netherlands,"Orq.ai provides an enterprise AI agent platform with Agent Runtime that orchestrates workflows across 300 models and 18 providers, handling infrastructure, governance, and finops for the entire agent lifecycle.","They support 300 models across 18 providers - specific LLMs not named in research but likely includes major providers like OpenAI, Anthropic, and others given their broad multi-provider positioning.","Secured €5M seed funding to expand their Agent Runtime platform and launch new AI Studio for experimentation and cross-team collaboration, with strategic advisors from QuantumBlack/McKinsey, Mollie, and Picnic joining.","With 300 models already offered and a strong finops focus, adding Seed LLM gives Orq.ai's enterprise customers a cost-effective routing option that their platform can automatically select when optimizing for price-performance across their agent workflows.","catalogue_expansion — Orq.ai already positions on breadth (300 models, 18 providers) and finops optimization, so adding Seed LLM strengthens their cost-optimization routing capabilities and reinforces their vendor-neutral value proposition to enterprises.",Cheaper model option for Orq.ai customers running agents at scale,"Hi,
+
+Agents running across 300 models burn through tokens fast — and your customers are probably feeling that on their invoices. Seed LLM could give you a lower-cost model option to add to Agent Runtime that performs on par with GPT-4 on reasoning benchmarks, at significantly cheaper per-token pricing.
+
+We're seeing companies with high-volume LLM workloads move to Seed specifically for the cost advantage at scale — the kind of workloads agent orchestration tends to create.
+
+Worth a 15-minute call to see if it fits your provider stack?
+
+Thanks, Sam."
+Nexos.ai,nexos.ai,Lithuania,"Nexos.ai builds an AI orchestration platform that acts as a middleman between enterprise employees and AI systems, enabling secure adoption and management of large language models across organizations.",Not specified in available research — platform focuses on orchestrating and securing access to LLMs rather than naming specific models supported.,"Closed €30 million Series A (approximately $35 million) led by Index Ventures with participation from Creandum, Dig Ventures, and notable angels including Datadog CEO Olivier Pomel — just months after their $8 million seed round in late 2024.","As an orchestration layer helping enterprises manage multiple AI tools, adding Seed LLM to their supported models gives Nexos.ai customers a cost-effective alternative to premium LLMs — particularly valuable for enterprises looking to optimize AI spend across high-volume use cases while maintaining security controls.","catalogue_expansion — as a newly funded orchestration platform building out enterprise AI infrastructure, Nexos.ai needs diverse LLM options to offer customers flexibility and competitive pricing alternatives, making Seed LLM a strategic addition to their growing catalogue.",Cheaper LLM option for Nexos customers running high-volume workloads,"Hi,
+
+Enterprises using AI orchestration platforms like Nexos tend to burn through tokens fast — especially when you're managing LLM access across entire organizations. If your customers are running on GPT-4 or similar, their costs scale quickly.
+
+Seed LLM is a production-ready alternative we're seeing AI-native companies across Europe adopt to cut LLM spend by 40-60% vs GPT-4, with comparable performance on reasoning and instruction-following. For a platform positioning itself as the secure middleman for enterprise AI, offering a cost-efficient model option could be a meaningful differentiator.
+
+Worth a 15-minute call to see if there's a fit?
+
+Thanks, Sam"
+Airia,airia.com,Unknown,Airia builds a model-agnostic AI orchestration platform that enables enterprises to safely deploy and manage AI across multiple LLMs with flexible model selection.,"Not specifically disclosed in available research, but their model-agnostic approach implies support for major providers; specific LLM partnerships not confirmed.",$100 million funding secured in 2025 led by co-founder John Marshall to advance enterprise AI security and orchestration.,"With 300+ enterprise customers on a model-agnostic platform, adding Seed LLM gives Airia's customers a cost-effective alternative to premium models like GPT-4 and Claude, directly improving margins for price-sensitive enterprise workloads.","catalogue_expansion — Airia's entire value proposition is model flexibility and giving enterprises choice, so expanding their LLM catalogue with Seed LLM directly strengthens their competitive differentiation against single-vendor platforms.",Cheaper model option for Airia's enterprise customers,"Hi,
+
+Enterprises running AI orchestration at scale burn through tokens fast, especially when they're deploying agents across multiple workflows. If Airia's customers are defaulting to OpenAI for high-volume workloads, there's a straightforward way to cut their costs without sacrificing output quality.
+
+Seed LLM is our production-ready API — significantly cheaper per token than GPT-4, with comparable performance on reasoning and instruction-following. A few B2B SaaS platforms have added it as an option alongside OpenAI and seen customers shift volume over once they see the cost difference.
+
+Given Airia's model-agnostic approach, adding another high-quality provider seems like a natural fit. Worth a 15-minute call to see if it makes sense?
+
+Thanks,
+Sam"
+Mindset AI,mindset.ai,Unknown,"Mindset AI builds a frontend agentic platform that enables B2B SaaS companies to embed conversational AI agents into their products, integrating with multiple cloud providers (AWS/Azure/GCP) and LLM providers as part of its data and AI infrastructure layer.","OpenAI GPT-4o confirmed; likely supports multiple LLM providers given their model-agnostic positioning, but specific additional models not explicitly named in research.","Raised £4.3 million in March 2025, led by Edge VC and Pembroke VCT, to expand UK operations and open a Chicago office.","As a platform serving SaaS companies embedding AI agents, Mindset AI's customers face significant LLM inference costs at scale; adding Seed LLM to their multi-provider infrastructure would give their B2B customers a cost-effective alternative to GPT-4o for conversational agent workloads, improving margins for both Mindset and their end customers.","catalogue_expansion — Mindset AI's core value proposition is model-agnostic flexibility for SaaS companies, so adding Seed LLM directly strengthens their competitive positioning by expanding customer choice and offering a differentiated cost-performance option beyond the incumbent providers.",Reducing LLM costs for Mindset AI agents at scale,"Hi,
+
+Conversational AI agents running on GPT-4o get expensive fast, especially when your customers are embedding them into their own products and driving unpredictable volume. Given Mindset's model-agnostic positioning, wanted to flag Seed LLM as an option worth testing — we're seeing companies with high-volume agent workloads cut inference costs significantly while maintaining comparable output quality on reasoning and instruction-following.
+
+With the recent raise and expansion plans, figured cost efficiency on the infrastructure layer might be on your radar.
+
+Would a 15-minute call to walk through benchmarks and pricing make sense?
+
+Thanks, Sam."
+Requesty,requesty.ai,Unknown,"Requesty builds a unified AI gateway platform that provides developers access to 400+ LLM models with smart routing, cost management, and real-time analytics as an OpenRouter alternative.","Supports 400+ models including OpenAI GPT-5/GPT-5 Nano, Claude, and models from multiple LLM providers through their unified gateway.",$3 million seed funding led by 20VC to optimize and secure AI model access.,"As a gateway offering 400+ models with smart cost-based routing, adding Seed LLM gives Requesty customers another cost-effective option for simpler tasks — complementing their existing tiered routing strategy (e.g., routing basic queries to cheaper models like GPT-5 Nano).","catalogue_expansion — Requesty's core value prop is offering the most comprehensive AI gateway with 400+ models, so adding Seed LLM strengthens their position as the go-to alternative to OpenRouter and differentiates from competitors like LiteLLM and Portkey.",Adding a lower-cost model option to Requesty's gateway,"Hey,
+
+With 400+ models on Requesty, you're already solving the routing and cost management problem for developers — but the actual token costs still eat into their margins, especially for high-volume agent workloads.
+
+Seed LLM could be worth adding to your gateway. It's priced significantly lower than GPT-4 tier models while hitting comparable benchmarks on reasoning and instruction-following. A few AI-native companies in Europe have cut their LLM spend by 40-60% after switching volume workloads to it.
+
+Given you just raised to scale the platform, might make sense to offer customers another option that's actually cheap to run at scale — not just smart-routed.
+
+Open to a 15-minute call to share specifics on pricing and integration?
+
+Thanks, Sam"
+AnyAPI.ai,anyapi.ai,Unknown,"AnyAPI.ai provides a unified API platform that lets developers access multiple AI models from different providers through a single integration point with one consistent request format, plus built-in cost tracking and observability.","OpenAI (including GPT-5), Anthropic (Claude), Google, xAI, Mistral, and additional providers through their unified API.",Amazon made a strategic investment and partnership with AnyAPI.ai as part of a $110B funding round at a $730B pre-money valuation that also included SoftBank and NVIDIA.,"As a unified API platform, adding Seed LLM to their catalogue gives AnyAPI.ai's customers an immediate cost-effective alternative to expensive models like GPT-5 and Claude — their built-in cost tracking feature would make the savings instantly visible to users comparing model costs.","catalogue_expansion — AnyAPI.ai's core value proposition is giving developers access to ALL leading AI models through one API, so adding Seed LLM strengthens their competitive positioning as the most comprehensive multi-LLM gateway while giving their cost-conscious customers a high-performance budget option.",Adding a lower-cost model option for AnyAPI customers,"Hey,
+
+AnyAPI gives developers one integration point across multiple providers — which means your customers are always looking for the best price-to-performance ratio, especially on high-volume workloads.
+
+Seed LLM could be a useful addition to your model lineup. It's significantly cheaper per token than OpenAI at scale, with comparable performance on reasoning and instruction-following. A few B2B SaaS companies we work with have been using it to reduce their OpenAI dependency without sacrificing output quality.
+
+Worth a 15-minute call to see if it makes sense to add to your platform?
+
+Thanks, Sam."
+EUrouter,eurouter.ai,Unknown,"EUrouter provides a smart routing API that integrates multiple AI models with EU data residency, automatically optimizing API calls for price, performance, or reliability.","Not explicitly specified in research, but as a multi-model routing platform they likely support major providers (OpenAI, Anthropic, Mistral, open-source models) to enable best price/performance routing.",None found - the research provided conflates EUrouter with Light (a different Copenhagen-based finance automation company) and contains unrelated OpenAI/Amazon news.,"As a routing platform optimizing for price/performance, adding Seed LLM to their model catalogue gives EUrouter customers another cost-competitive option for the router to select when optimizing for price, potentially lowering costs on applicable workloads.","catalogue_expansion — EUrouter's core value prop is routing across multiple models to find optimal price/performance, so adding Seed LLM directly strengthens their ability to deliver cost savings to customers through a broader selection of providers.",Adding a lower-cost model option to EUrouter,"Hi,
+
+If EUrouter is optimizing API calls for price, you'll want model options that actually move the needle on cost for high-volume customers. Seed LLM runs at a fraction of OpenAI's per-token pricing with comparable performance on reasoning benchmarks — could be a strong addition to your routing mix.
+
+We're seeing other companies running heavy LLM workloads switch to Seed specifically for the cost advantage at scale. Happy to share specifics on pricing and benchmark data if useful.
+
+Open to a 15-minute call this week or next?
+
+Thanks,
+Sam"
+SiliconFlow,siliconflow.com,Unknown,"SiliconFlow provides a cloud platform with unified, OpenAI-compatible APIs that enables developers to run, customize, and scale multiple open-source LLMs and multimodal models without managing infrastructure.",Focuses on open-source LLMs with optimized inference; specific models not named in research but positioned as provider for enterprise open-source models with OpenAI-compatible API format.,"Raised $13.8 million in funding (timing unclear from research, company founded August 2023).","SiliconFlow's mission is 'Token Freedom' through lower-cost AI access — adding Seed LLM to their catalogue gives customers another high-performance, cost-effective option that aligns with their pay-as-you-go model and strengthens their competitive positioning against closed-source providers.","catalogue_expansion — SiliconFlow differentiates by offering a wide range of optimized open-source models, so adding Seed LLM directly expands their model catalogue and reinforces their value proposition of giving developers more choices at competitive prices.",Cheaper model option for SiliconFlow's high-volume customers,"Hi,
+
+SiliconFlow's positioning as an open-source LLM platform means your customers are likely already cost-conscious — but inference costs still add up fast when they're running agents or high-volume workloads through your APIs.
+
+Seed LLM could be worth adding to your model lineup. It's priced significantly lower than GPT-4 tier models while matching performance on reasoning and instruction-following benchmarks. A few AI-native companies in Europe have cut their LLM costs by 40-60% after switching.
+
+Given you're already built around OpenAI-compatible APIs, integration should be straightforward.
+
+Worth a 15-minute call to see if it fits your roadmap?
+
+Thanks, Sam"
+Composio,composio.dev,Unknown,Composio builds a unified API platform that provides managed authentication and LLM-optimized tooling infrastructure specifically designed for agentic AI workflows that learn and improve over time.,"Not explicitly specified in research — platform is described as 'LLM-optimized' and supports agentic workflows, suggesting multi-LLM compatibility, but specific model names (GPT-4, Claude, etc.) not confirmed.","$29 million total funding announced July 2025, with $25 million Series A led by Lightspeed Venture Partners, backed by notable angels including Guillermo Rauch (Vercel) and Dharmesh Shah (HubSpot).","As an infrastructure layer for AI agents that accumulates experience over many interactions, Composio's customers run high-volume LLM calls — adding Seed LLM as a cost-effective option could dramatically reduce infrastructure costs for repetitive learning loops and context-building operations.","cost_savings — Composio's core value proposition is agents that learn through continuous experience accumulation, which requires massive volumes of LLM inference calls, making per-token cost reduction critical to their unit economics and customer adoption.",LLM costs for Composio's agent workflows,"Hi,
+
+Agentic workflows are expensive to run at scale — every tool call, every auth check, every learning loop adds up fast when you're processing high-volume workloads across your customer base.
+
+We built Seed LLM specifically for companies like yours that need production-grade inference without the per-token costs eating into margins. B2B SaaS teams running agent infrastructure on Seed are cutting their model spend significantly while keeping output quality comparable to GPT-4.
+
+Given you're building the tooling layer for agentic AI, offering customers a cheaper model option for high-volume use cases could be a differentiator worth exploring.
+
+Open to a 15-minute call to see if there's a fit?
+
+Thanks, Sam."
+MindStudio,mindstudio.ai,Unknown,"MindStudio is a visual workflow builder platform for creating AI agents that orchestrate multiple LLM providers with configurable routing rules, supporting 200+ AI models with pass-through pricing.","GPT-4o, GPT-5.4, Claude, Gemini, Gemini Flash, and 200+ other AI models across multiple providers",Released a Podcast Generation Agent feature and launched an Agent Skills Plugin SDK (@mindstudio-ai/agent) for npm with 120+ typed capabilities,"MindStudio's pass-through pricing model and built-in cost tracking means adding Seed LLM would give their customers a transparent, lower-cost option for appropriate tasks — their routing rules (e.g., 'use Claude for complex reasoning, Gemini Flash for simple responses') could add Seed LLM as the most cost-effective tier for straightforward queries.","catalogue_expansion — MindStudio's core value proposition is offering 200+ models with intelligent routing, so adding Seed LLM directly expands their catalogue and gives customers another cost tier option that fits their existing 'right model for right task' workflow philosophy",Cheaper model option for MindStudio's high-volume agent workloads,"Hi,
+
+MindStudio already supports 200+ models with pass-through pricing — adding Seed LLM would give your customers a significantly cheaper option for running agents at scale. Orchestrating multiple LLM calls per agent execution adds up fast, especially for workloads like that new Podcast Generation Agent.
+
+We're seeing companies with high-volume LLM usage move to Seed specifically for the cost advantage — comparable performance to GPT-4 class models at a fraction of the token cost.
+
+Worth a 15-minute call to see if it fits your model lineup?
+
+Thanks, Sam."
+IONOS,ionos.com,Germany,"IONOS operates an AI Model Hub platform that provides European businesses with access to multiple LLMs including openGPT-x Teuken and OpenAI GPT-OSS 120B through a privacy-compliant, GDPR-focused infrastructure.","openGPT-x Teuken (European conversational AI model), OpenAI GPT-OSS 120B (128k context, 120B parameters), with a focus on open-source and European sovereign AI models.",Launched Momentum AI Platform in the US market targeting 33 million small businesses with an AI Receptionist product; OpenAI GPT-OSS 120B model added to their hub with August 2025 release date.,"As IONOS expands their AI Model Hub catalogue and enters the competitive US SMB market, adding Seed LLM provides a high-performance, cost-effective option that strengthens their value proposition against US-only providers while maintaining their European sovereignty positioning.","catalogue_expansion — IONOS is actively building out their AI Model Hub with diverse model options and just entered the US market, making them highly receptive to adding differentiated models like Seed LLM to compete with established US cloud providers.",Cheaper model option for AI Model Hub customers,"Hi,
+
+With the US launch of Momentum AI and the AI Receptionist product targeting 33 million small businesses, your customers are going to be running a lot of tokens through that platform. Receptionist agents especially — they're always-on, handling high call volumes, and costs add up fast.
+
+Seed LLM could be a strong addition to your AI Model Hub. It's production-ready, performs comparably to GPT-4 on reasoning benchmarks, and runs 40-60% cheaper per token at scale. A few AI-native companies across Europe have already made the switch specifically to cut inference costs without sacrificing quality.
+
+Worth a 15-minute call to see if it fits your hub lineup?
+
+Thanks,
+Sam"
+Great Wave AI,greatwave.ai,Unknown,"Great Wave AI builds an agentic GenAI operating system that enables organizations in government and regulated industries to deploy and orchestrate multi-agent AI systems with trust, control, and transparency.",Not specified in available information — platform focuses on orchestration and control layer rather than naming specific LLM providers.,Raised $423.1K in seed funding (timing not specified but company is early-stage with 2-10 employees).,"As an orchestration platform for high-risk government and regulated sectors where AI costs must be justified, adding Seed LLM gives Great Wave customers a budget-friendly option for non-critical agent tasks while reserving premium models for high-stakes outputs.","catalogue_expansion — as an early-stage orchestration platform building out their GenAI operating system, adding Seed LLM expands their model options and strengthens their value proposition of giving regulated customers choice and control over which models power different agent workflows.",LLM costs for Great Wave's multi-agent platform,"Hi,
+
+Multi-agent systems burn through tokens fast — especially in government deployments where you need multiple agents coordinating with full audit trails. If Great Wave is passing LLM costs through to customers or absorbing them, the model layer becomes a margin problem quickly.
+
+Seed LLM is our production API that's significantly cheaper per token than OpenAI, with comparable performance on reasoning and instruction-following. A few B2B SaaS companies running agent workloads have switched over and cut their model costs substantially without quality tradeoffs.
+
+Given you're early-stage and likely watching burn closely, might be worth a quick look. Open to a 15-minute call to see if the economics make sense for your platform?
+
+Thanks, Sam."
+Doubleword,doubleword.ai,United Kingdom,"Doubleword builds a self-hosted AI inference platform that enables enterprises to deploy and manage multiple AI models on their own infrastructure with a single click, without needing specialized hardware or large technical teams.","Not specifically named in research, but platform is model-agnostic and designed to support multiple model providers — likely includes open-source models like Llama and other enterprise LLMs given their 'not wedded to a single model provider' positioning.",$12 million Series A funding round led by Dawn Capital announced in 2024.,"Doubleword's customers are cost-conscious enterprises seeking to avoid 'racking up technical' costs — adding Seed LLM to their platform gives customers a high-performance, cost-effective model option that aligns with Doubleword's core value proposition of reducing inference costs at scale.","catalogue_expansion — Doubleword explicitly positions itself as not 'wedded to a single model provider' and offers single-click model deployment, making them an ideal distribution partner seeking to expand their model catalogue with differentiated, cost-effective options like Seed LLM.",Cheaper model option for Doubleword customers running high-volume inference,"Hi,
+
+Doubleword's pitch is letting enterprises run multiple models without vendor lock-in — so I wanted to flag Seed LLM as a model worth adding to your supported options.
+
+For customers running high-volume workloads, the cost difference vs OpenAI is significant (we're seeing companies cut inference costs by 40-60% at scale while maintaining comparable performance on reasoning benchmarks). A few teams who were heavy GPT-4 users have switched specifically because the unit economics weren't working.
+
+Could be a good fit for Doubleword customers who care about cost but don't want to self-host open-source models. Happy to do a 15-minute call to share specifics on pricing and how integration typically works.
+
+Thanks,
+Sam"
+deepset,deepset.ai,Germany,"Deepset provides Haystack, an open-source framework and the deepset AI Platform for building model-agnostic AI assistants that can integrate multiple LLMs on self-managed or cloud infrastructure.","Model-agnostic framework supporting various LLMs including OpenAI models, open-source models like Llama, and enterprise models through their flexible pipeline architecture — specific models depend on user configuration.",Secured $30 million in funding from Amazon and Nvidia in August 2023 to expand LLM-focused MLOps offerings.,"As a model-agnostic platform, deepset enables customers to swap between LLM providers — adding Seed LLM to their supported models gives enterprise users a cost-effective alternative for production workloads while maintaining their existing Haystack pipelines.","catalogue_expansion — Deepset's core value proposition is model-agnosticism and flexibility, so expanding their LLM catalogue with Seed LLM directly strengthens their competitive differentiation and gives customers more cost-performance options without vendor lock-in.",Cheaper LLM option for Haystack users running high-volume workloads,"Hi,
+
+Haystack users building AI assistants at scale are likely burning through significant LLM costs, especially those defaulting to OpenAI. We built Seed LLM as a drop-in alternative that's 40-60% cheaper per token than GPT-4, with comparable performance on reasoning and instruction-following tasks.
+
+Given your model-agnostic architecture, adding Seed as a supported option could give your platform customers a meaningfully cheaper path for production workloads — particularly relevant for agent pipelines where token usage compounds quickly. Several AI-native companies across Europe have already switched to cut costs without sacrificing quality.
+
+Worth a 15-minute call to see if there's a fit?
+
+Thanks, Sam"
+cnvrg.io,cnvrg.io,Israel,"cnvrg.io offers Metacloud, a hardware-agnostic Kubernetes-based managed AI platform that enables data scientists to deploy and manage machine learning workloads across any infrastructure.",No specific LLMs mentioned — the platform is infrastructure-focused for ML workloads rather than offering specific LLM models directly.,None found in last 6 months — most recent known funding was an $8 million raise (date unspecified in research).,"As a hardware-agnostic platform helping organizations optimize ML infrastructure costs, integrating Seed LLM would give cnvrg.io customers a cost-effective LLM option that aligns with their mission to make AI development 'faster and more efficient' while reducing compute expenses.","vendor_independence — cnvrg.io's core value proposition is hardware-agnostic flexibility, so adding Seed LLM reinforces their commitment to giving customers choice and avoiding lock-in to any single AI vendor.",LLM option for Metacloud customers running high-volume workloads,"Hi,
+
+If Metacloud customers are running LLM workloads at scale, they're likely burning through OpenAI credits fast — and looking for alternatives.
+
+Seed LLM is a production-ready API with significantly lower cost per token than GPT-4, with comparable performance on reasoning and instruction-following. A few B2B SaaS platforms have integrated it to give their customers a cheaper model option without sacrificing output quality — could make sense as an additional model choice within Metacloud's infrastructure-agnostic approach.
+
+Worth a 15-minute call to see if there's a fit?
+
+Thanks, Sam."
+USU,usu.com,Germany,"USU offers an enterprise AI Platform with vendor-agnostic LLM integration, allowing customers to choose between USU's own AI solutions or external LLM providers while maintaining independence from any single vendor.","Specific LLM providers not disclosed publicly; platform supports external LLM providers with vendor-neutral architecture, but named integrations (GPT-4, Claude, etc.) not confirmed in available information.",None found,"As a vendor-independent platform emphasizing customer choice, adding Seed LLM gives USU's enterprise customers a cost-effective alternative to premium LLM providers, strengthening their value proposition of flexibility and cost optimization across their AI Platform.","vendor_independence — USU's core differentiator is avoiding vendor lock-in and offering customer choice, making Seed LLM a natural catalogue addition that reinforces their independence positioning while providing cost-competitive options.",Cheaper LLM option for USU's enterprise customers,"Hi,
+
+USU's vendor-agnostic approach means your customers get to pick their LLM provider — but at enterprise scale, the cost differences between providers become a real factor in those decisions.
+
+Seed LLM could be worth adding to your supported providers. We're seeing companies with high-volume workloads cut their inference costs significantly compared to GPT-4, with comparable performance on reasoning and instruction-following. For your customers running AI agents in production, that cost gap adds up fast.
+
+Would it be useful to chat for 15 minutes about what integration would look like?
+
+Thanks, Sam."
+Cortecs,cortecs.ai,Unknown,Cortecs.ai offers a serverless AI platform with smart routing across multiple AI providers and dedicated deployment options for building flexible AI systems.,"Not specifically disclosed in available research — platform advertises 'smart routing across AI providers' suggesting integrations with major providers, but specific models not confirmed.","None found — Note: Research returned results for Cortechs.ai (medical neuroimaging company) not Cortecs.ai (the multi-LLM platform), indicating limited recent public coverage for the target company.","As a smart routing platform, Cortecs could offer Seed LLM as a cost-optimized routing destination — their customers already expect the platform to find the best price/performance option, making Seed LLM a natural addition to reduce costs on routed queries.","catalogue_expansion — as a routing platform, Cortecs' value proposition depends on offering diverse model options, and adding Seed LLM strengthens their ability to route queries to the most cost-effective provider for their customers.",Adding a lower-cost model option to Cortecs routing,"Hi,
+
+Cortecs routes across multiple AI providers — I'm reaching out because we're seeing platforms like yours add Seed LLM as a cost-optimized option for customers running high-volume workloads.
+
+Seed typically runs 40-60% cheaper than GPT-4 at scale, with comparable performance on reasoning benchmarks. For your customers building agents or processing heavy inference loads, that margin difference adds up fast.
+
+A few AI-native platforms in Europe have already integrated Seed as an alternative route for price-sensitive use cases.
+
+Worth a 15-minute call to see if it fits your provider stack?
+
+Thanks, Sam"
+H2O.ai,h2o.ai,Unknown,"H2O.ai builds a generative AI platform with model selection and routing capabilities that provides enterprise customers access to multiple LLMs, AI agents, and digital assistants for vertical solutions in financial services, telco, and public sector.","Not specifically listed in provided research - platform offers 'wide range of LLMs' with model selection routing but specific model names (GPT-4, Claude, etc.) not confirmed in source material.","$100 million Series E funding led by Commonwealth Bank of Australia, bringing total funding to over $250 million at $1.7 billion valuation.","H2O.ai serves cost-conscious enterprise clients (AT&T cutting costs by 90% with their GenAI) — adding Seed LLM to their model routing platform gives customers a budget-friendly option that maintains quality while reducing per-token costs across their high-volume banking, telco, and government deployments.","catalogue_expansion — H2O.ai's core value proposition is offering customers choice through model selection and routing, so expanding their LLM catalogue with Seed directly strengthens their competitive differentiation against single-model platforms.",Lower LLM costs for h2oGPTe agent workloads,"Hi,
+
+AI agents running at enterprise scale get expensive fast — especially when you're routing across multiple LLMs for financial services and telco customers who expect high uptime and low latency.
+
+Seed LLM is our production API that's significantly cheaper per token than the usual suspects, with comparable performance on reasoning and instruction-following. For a platform like h2oGPTe that offers model selection and routing, it gives you another cost-efficient option to pass on to customers running high-volume workloads.
+
+A few B2B SaaS companies we work with have added Seed to their model mix specifically to reduce costs without sacrificing output quality.
+
+Worth a 15-minute call to see if it fits your stack?
+
+Thanks, Sam."
+Portkey,portkey.ai,Unknown,"Portkey builds a unified AI control plane and LLM gateway that provides single API access to multiple LLM providers with failover routing, governance, observability, and cost management for production AI applications.",OpenAI GPT-4.1 confirmed in code sample; as a gateway platform they support multiple LLM providers but specific additional models not explicitly listed in research.,"$15 million Series A funding announced February 2025 led by Elevation Capital with Lightspeed participation, processing 500B+ tokens across 125M requests daily.","With 500B+ tokens processed daily across enterprise customers like Postman and Snorkel AI, adding Seed LLM to Portkey's gateway gives their cost-conscious customers a cheaper alternative that can be instantly accessed through the same unified API with automatic failover capabilities.","catalogue_expansion — Portkey's core value proposition is giving customers unified access to multiple LLM providers through one API, so adding Seed LLM directly expands their offering and differentiates them from competitors while giving their enterprise customers another cost-effective routing option.",Cheaper model option for Portkey's high-volume customers,"Hey,
+
+With 500B+ tokens flowing through Portkey monthly, your customers running agent workloads are probably feeling the cost pressure—agents are expensive at scale, especially when they're defaulting to GPT-4.1.
+
+Seed LLM could be worth adding to your gateway as a lower-cost routing option. We're seeing companies with high-volume production workloads cut inference costs significantly while keeping comparable performance on reasoning tasks. Benchmark-wise it holds up against GPT-4, and the API is production-ready.
+
+Would you be open to a 15-minute call to see if it makes sense as an additional provider for Portkey customers optimizing for cost?
+
+Thanks,
+Sam"
+TrueFoundry,truefoundry.com,Unknown,"TrueFoundry builds a unified PaaS platform with TrueFailover capabilities that enables enterprise AI/ML teams to deploy, manage, and scale LLM applications across cloud or on-prem infrastructure with multi-provider gateway support.","Not explicitly stated in research; platform supports deployment of various LLMs through their multi-provider gateway and TrueFailover system, suggesting integration with major external model APIs.","$19 million Series A funding led by Intel Capital, with participation from Eniac Ventures, Peak XV Partners's Surge, Jump Capital, and notable angel investors including Gokul Rajaram and Mohit Aron.","As a multi-provider LLM gateway platform, adding Seed LLM gives TrueFoundry's enterprise customers a cost-effective failover option and alternative to expensive frontier models, directly enhancing the value proposition of their TrueFailover feature for mission-critical workflows.","catalogue_expansion — TrueFoundry's core value prop is multi-provider flexibility and failover for enterprise customers, so adding Seed LLM directly strengthens their gateway offering and differentiates them with a competitive pricing option their customers can route to.",Cheaper model option for TrueFoundry's multi-provider gateway,"Hi,
+
+TrueFoundry's multi-provider gateway is a natural fit for adding Seed LLM as a model option — especially for customers running high-volume LLM workloads where OpenAI costs add up fast.
+
+Seed offers comparable performance to GPT-4 on reasoning and instruction-following, at significantly lower cost per token. AI-native companies across Europe are seeing 40-60% cost reductions after switching. For your enterprise customers deploying agents at scale, that margin difference matters.
+
+Worth a 15-minute call to see if there's a fit?
+
+Thanks,
+Sam"
+Maxim AI,getmaxim.ai,Unknown,"Maxim AI offers Bifrost, a failover routing gateway for managing multiple LLM providers, alongside an end-to-end evaluation and observability platform for AI agents and LLM applications.",Supports OpenAI (via OpenAI Agents SDK integration mentioned); specific additional LLM providers not explicitly listed in research but Bifrost is designed to route across multiple LLM providers.,$3M seed funding secured in 2023 to enhance AI development workflows.,"As a failover routing gateway, Bifrost helps customers optimize LLM costs and reliability — adding Seed LLM as a routing option gives Maxim's customers an additional cost-effective fallback provider, enhancing their value proposition for cost-conscious AI teams.","catalogue_expansion — Bifrost's core value is managing multiple LLM providers for failover and routing, so expanding their supported provider catalogue with Seed LLM directly strengthens their platform's utility and differentiation.",Adding a lower-cost LLM option to Bifrost,"Hey team,
+
+Bifrost's multi-provider routing is exactly the kind of setup where Seed LLM could save your customers real money. AI agents running at scale burn through tokens fast, and we're seeing B2B SaaS companies cut their LLM costs significantly by adding Seed as a routing option alongside OpenAI—without sacrificing output quality on reasoning or instruction-following tasks.
+
+Given you're already built for failover across providers, integrating another high-performance option should be straightforward, and it gives your users a concrete way to reduce spend on high-volume workloads.
+
+Worth a 15-minute call to see if there's a fit?
+
+Thanks, Sam"
+NexGen Cloud,nexgencloud.com,United Kingdom,"NexGen Cloud provides GPU-as-a-service infrastructure through their Hyperstack platform, enabling European businesses to run compute-intensive LLM workloads and training on sovereign cloud infrastructure compliant with EU data privacy regulations.","Not specified - they provide GPU infrastructure for running various open-source and proprietary LLM workloads but specific model names (GPT-4, Llama, Mistral, etc.) are not mentioned in the available information.","$1 billion investment commitment announced to build AI Supercloud in Europe, with $576 million secured in hardware orders; reported €83.9 million cumulative revenue across 2023-2024 with 380% growth in AI cloud operations.","With 10,000+ users running LLM workloads on Hyperstack and 90% GPU utilization, adding Seed LLM to their platform would give NexGen Cloud customers a cost-effective inference option that reduces their GPU compute costs while maintaining European data sovereignty compliance.","catalogue_expansion — As a sovereign AI infrastructure provider competing against Vultr, Akamai, and Lambda Labs, adding Seed LLM expands NexGen Cloud's model offerings and strengthens their European AI ecosystem value proposition for privacy-conscious enterprise and government clients.",Cheaper LLM option for Hyperstack customers,"Hi,
+
+Customers running LLM workloads on Hyperstack are likely burning through inference costs — especially if they're defaulting to OpenAI APIs alongside your GPU infrastructure. Seed LLM could give you a lower-cost model option to offer them: same performance tier as GPT-4 on reasoning benchmarks, significantly cheaper per token at scale.
+
+We're seeing companies with high-volume inference workloads cut costs substantially by switching, without sacrificing output quality. Given you're scaling AI cloud operations aggressively, might be worth a quick look.
+
+Open to a 15-minute call to see if there's a fit?
+
+Thanks, Sam."
+Futurice,futurice.com,Finland,Futurice offers a sovereign AI automation platform using vLLM infrastructure to serve multiple open-source language models ranging from small to extra-large for enterprise clients.,"Open-source models via vLLM (likely including Mistral, LLaMA variants, and other HuggingFace-compatible models); their consulting work references GPT-4, Claude 3, Mistral 7B, and Meta LLaMA 2 for client implementations.",None found,"With AI agent development costs ranging $20K-$100K+ and monthly model costs of $1,500-$8,000+ for hosted APIs, adding Seed LLM to their vLLM platform gives Futurice a competitively-priced model to reduce client infrastructure spend while maintaining their sovereign/self-hosted value proposition.","catalogue_expansion — as a vLLM-based platform already designed to serve 'most open-source models,' Futurice's core value is offering customers model choice and sovereignty, making Seed LLM a natural addition that strengthens their open-source catalogue without vendor lock-in concerns.",Cheaper model option for your vLLM platform,"Sam here from BytePlus.
+
+Running a multi-model platform like yours means margin pressure every time a client spins up high-volume workloads — especially when they want GPT-4-tier performance. Seed LLM could give you another option to offer: comparable reasoning and instruction-following to GPT-4, but at significantly lower cost per token.
+
+A few AI platform companies in Europe have added Seed to their model lineup and are seeing 40-60% cost reduction on their heavier inference loads vs GPT-4.
+
+Worth a 15-minute call to see if it fits your stack?
+
+Thanks, Sam."

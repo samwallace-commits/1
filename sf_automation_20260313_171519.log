@@ -1,0 +1,54 @@
+2026-03-13 17:15:19,638  INFO      Loaded 5 companies from companies.csv
+2026-03-13 17:15:24,075  INFO      Opening Salesforce - please log in and complete MFA.
+2026-03-13 17:15:25,889  INFO      Waiting for display flow page after MFA...
+2026-03-13 17:16:48,053  INFO      Display flow page detected - clicking Continue...
+2026-03-13 17:16:51,630  INFO      Clicked Continue - waiting for homepage...
+2026-03-13 17:16:53,167  INFO      Logged in - starting automation.
+2026-03-13 17:16:53,168  INFO      
+[1/5] 'Company 1' / 'United Kingdom'
+2026-03-13 17:16:53,168  INFO        Checking: 'Company 1' / 'United Kingdom'
+2026-03-13 17:17:05,520  INFO        NOT FOUND - will create.
+2026-03-13 17:17:05,521  INFO        Creating: 'Company 1' (United Kingdom)
+2026-03-13 17:17:11,010  INFO        Waiting for form...
+2026-03-13 17:17:13,494  INFO        Account Name: 'Company 1'
+2026-03-13 17:17:14,328  INFO        Website: 'https://www.company1.co.uk'
+2026-03-13 17:17:16,618  INFO        Industry set to: 'Technology'
+2026-03-13 17:17:48,436  WARNING     Billing Country error: Locator.scroll_into_view_if_needed: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("button[aria-label='Billing Country']").first
+
+2026-03-13 17:17:48,436  WARNING     Could not set Billing Country.
+2026-03-13 17:17:54,277  WARNING     Duplicate alert: 'duplicate'
+2026-03-13 17:17:55,771  INFO        Cancelled duplicate - moving on.
+2026-03-13 17:17:58,098  INFO      
+[2/5] 'Company 2' / 'United Kingdom'
+2026-03-13 17:17:58,098  INFO        Checking: 'Company 2' / 'United Kingdom'
+2026-03-13 17:17:59,370  INFO        NOT FOUND - will create.
+2026-03-13 17:17:59,370  INFO        Creating: 'Company 2' (United Kingdom)
+2026-03-13 17:17:59,371  ERROR       Error: Page.goto: Target page, context or browser has been closed
+2026-03-13 17:18:01,970  INFO      
+[3/5] 'Company 3' / 'United Kingdom'
+2026-03-13 17:18:01,970  INFO        Checking: 'Company 3' / 'United Kingdom'
+2026-03-13 17:18:01,973  INFO        NOT FOUND - will create.
+2026-03-13 17:18:01,973  INFO        Creating: 'Company 3' (United Kingdom)
+2026-03-13 17:18:01,974  ERROR       Error: Page.goto: Target page, context or browser has been closed
+2026-03-13 17:18:05,112  INFO      
+[4/5] 'Company 4' / 'United Kingdom'
+2026-03-13 17:18:05,112  INFO        Checking: 'Company 4' / 'United Kingdom'
+2026-03-13 17:18:05,115  INFO        NOT FOUND - will create.
+2026-03-13 17:18:05,115  INFO        Creating: 'Company 4' (United Kingdom)
+2026-03-13 17:18:05,116  ERROR       Error: Page.goto: Target page, context or browser has been closed
+2026-03-13 17:18:07,692  INFO      
+[5/5] 'Company 5' / 'United Kingdom'
+2026-03-13 17:18:07,693  INFO        Checking: 'Company 5' / 'United Kingdom'
+2026-03-13 17:18:07,695  INFO        NOT FOUND - will create.
+2026-03-13 17:18:07,695  INFO        Creating: 'Company 5' (United Kingdom)
+2026-03-13 17:18:07,697  ERROR       Error: Page.goto: Target page, context or browser has been closed
+2026-03-13 17:18:10,744  INFO      
+==========================================================
+2026-03-13 17:18:10,745  INFO      RUN COMPLETE
+2026-03-13 17:18:10,745  INFO      ==========================================================
+2026-03-13 17:18:10,745  INFO        DUPLICATE       1       SF flagged duplicate - exists in another region
+2026-03-13 17:18:10,746  INFO        ERROR           4       Unexpected failure - check log
+2026-03-13 17:18:10,746  INFO      
+Results saved to: results_20260313_171810.csv

@@ -1,0 +1,13 @@
+account name,billing country,website url,industry,status,note,timestamp
+Company 1,United Kingdom,https://www.company1.co.uk,Technology,error,"Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator(""input[name='Name'], input[placeholder*='Account Name']"").first
+    - waiting for"" https://byteplus.my.salesforce.com/"" navigation to finish...
+    - navigated to ""https://byteplus.my.salesforce.com/""
+    - waiting for"" https://byteplus.my.salesforce.com/"" navigation to finish...
+    - navigated to ""https://byteplus.my.salesforce.com/_ui/identity/verification/method/ToopherVerificationFinishUi/e?tck=0b8b715c-39e5-4212-8481-bdb250ad7b79&vcsrf=dMe8btf3b4BGD1r8ZsyAS3aMUZ-f-EKopcngDR2inlKF-bz-A_2exr…""
+",2026-03-13 12:40:52
+Company 2,United Kingdom,https://www.company2.co.uk,Technology,duplicate,Salesforce flagged as duplicate — account likely exists in another region,2026-03-13 12:42:04
+Company 3,United Kingdom,https://www.company3.co.uk,Technology,duplicate,Salesforce flagged as duplicate — account likely exists in another region,2026-03-13 12:42:31
+Company 4,United Kingdom,https://www.company4.co.uk,Technology,duplicate,Salesforce flagged as duplicate — account likely exists in another region,2026-03-13 12:42:57
+Company 5,United Kingdom,https://www.company5.co.uk,Technology,duplicate,Salesforce flagged as duplicate — account likely exists in another region,2026-03-13 12:43:21

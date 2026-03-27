@@ -1,0 +1,49 @@
+2026-03-13 11:55:24,775  INFO      Loaded 5 companies from companies.csv
+2026-03-13 11:55:30,800  INFO      Logging into Salesforce...
+2026-03-13 11:55:34,672  INFO      Already authenticated (session active).
+2026-03-13 11:55:36,626  INFO      
+[1/5] 'Company 1' / 'United Kingdom'
+2026-03-13 11:55:36,626  INFO        Searching for: 'Company 1' / 'United Kingdom'
+2026-03-13 11:56:06,645  INFO        – No match in visible region for 'Company 1' / 'United Kingdom'
+2026-03-13 11:56:06,645  INFO        Creating: 'Company 1' (United Kingdom)
+2026-03-13 11:56:40,050  ERROR       ✗ Unexpected error for 'Company 1': Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("input[name='Name'], input[placeholder*='Account Name']").first
+    - waiting for" https://sso.bytedance.com/oauth2/authorize?response_type=code&client_id=ed1jkm435fvqgashv0qh&redirect_uri=https%3A%2F%2Fbyteplus.my.salesforce.com%2Fservices%2Fauthcallback%2FBytePlus_SSO&scope=read&…" navigation to finish...
+    - navigated to "https://sso.bytedance.com/user/login?app_id=ed1jkm435fvqgashv0qh&ui_locales=&next=%2Foauth2%2Fauthorize%3Fresponse_type%3Dcode%26client_id%3Ded1jkm435fvqgashv0qh%26redirect_uri%3Dhttps%253A%252F%252F…"
+    - waiting for" https://byteplus.my.salesforce.com/services/auth/sso/BytePlus_SSO?startURL=%2Fvisualforce%2Fsession%3Furl%3Dhttps%253A%252F%252Fbyteplus.lightning.force.com%252Flightning%252Fo%252FAccount%252Fnew" navigation to finish...
+    - navigated to "https://sso.bytedance.com/user/login?app_id=ed1jkm435fvqgashv0qh&ui_locales=&next=%2Foauth2%2Fauthorize%3Fresponse_type%3Dcode%26client_id%3Ded1jkm435fvqgashv0qh%26redirect_uri%3Dhttps%253A%252F%252F…"
+
+2026-03-13 11:56:42,068  INFO      
+[2/5] 'Company 2' / 'United Kingdom'
+2026-03-13 11:56:42,069  INFO        Searching for: 'Company 2' / 'United Kingdom'
+2026-03-13 11:56:44,119  INFO        – No match in visible region for 'Company 2' / 'United Kingdom'
+2026-03-13 11:56:44,120  INFO        Creating: 'Company 2' (United Kingdom)
+2026-03-13 11:56:44,121  ERROR       ✗ Unexpected error for 'Company 2': Page.goto: Target page, context or browser has been closed
+2026-03-13 11:56:47,947  INFO      
+[3/5] 'Company 3' / 'United Kingdom'
+2026-03-13 11:56:47,948  INFO        Searching for: 'Company 3' / 'United Kingdom'
+2026-03-13 11:56:47,951  INFO        – No match in visible region for 'Company 3' / 'United Kingdom'
+2026-03-13 11:56:47,952  INFO        Creating: 'Company 3' (United Kingdom)
+2026-03-13 11:56:47,954  ERROR       ✗ Unexpected error for 'Company 3': Page.goto: Target page, context or browser has been closed
+2026-03-13 11:56:51,467  INFO      
+[4/5] 'Company 4' / 'United Kingdom'
+2026-03-13 11:56:51,468  INFO        Searching for: 'Company 4' / 'United Kingdom'
+2026-03-13 11:56:51,472  INFO        – No match in visible region for 'Company 4' / 'United Kingdom'
+2026-03-13 11:56:51,472  INFO        Creating: 'Company 4' (United Kingdom)
+2026-03-13 11:56:51,474  ERROR       ✗ Unexpected error for 'Company 4': Page.goto: Target page, context or browser has been closed
+2026-03-13 11:56:54,017  INFO      
+[5/5] 'Company 5' / 'United Kingdom'
+2026-03-13 11:56:54,017  INFO        Searching for: 'Company 5' / 'United Kingdom'
+2026-03-13 11:56:54,020  INFO        – No match in visible region for 'Company 5' / 'United Kingdom'
+2026-03-13 11:56:54,021  INFO        Creating: 'Company 5' (United Kingdom)
+2026-03-13 11:56:54,022  ERROR       ✗ Unexpected error for 'Company 5': Page.goto: Target page, context or browser has been closed
+2026-03-13 11:56:56,383  INFO      
+==========================================================
+2026-03-13 11:56:56,383  INFO      RUN COMPLETE
+2026-03-13 11:56:56,383  INFO      ==========================================================
+2026-03-13 11:56:56,384  INFO        STATUS          COUNT   MEANING
+2026-03-13 11:56:56,384  INFO        --------------------------------------------------
+2026-03-13 11:56:56,384  INFO        ERROR           5       Unexpected failure — check log
+2026-03-13 11:56:56,384  INFO      
+Full results saved to: results_20260313_115656.csv

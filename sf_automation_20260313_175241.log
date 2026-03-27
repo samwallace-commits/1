@@ -1,0 +1,73 @@
+2026-03-13 17:52:41,667  INFO      Loaded 5 companies from companies.csv
+2026-03-13 17:52:43,827  INFO      Opening Salesforce - please log in and complete MFA.
+2026-03-13 17:52:45,960  INFO      Waiting for display flow page after MFA...
+2026-03-13 17:53:16,257  INFO      Display flow page detected - clicking Continue...
+2026-03-13 17:53:19,313  INFO      Clicked Continue - waiting for homepage...
+2026-03-13 17:53:22,031  INFO      Logged in - starting automation.
+2026-03-13 17:53:22,034  INFO      
+[1/5] 'Company 1' / 'United Kingdom'
+2026-03-13 17:53:22,034  INFO        Checking: 'Company 1' / 'United Kingdom'
+2026-03-13 17:53:36,130  INFO        NOT FOUND - will create.
+2026-03-13 17:53:36,131  INFO        Creating: 'Company 1' (United Kingdom)
+2026-03-13 17:53:42,184  INFO        Waiting for form...
+2026-03-13 17:53:44,712  INFO        Account Name: 'Company 1'
+2026-03-13 17:53:45,533  INFO        Website: 'https://www.company1.co.uk'
+2026-03-13 17:53:47,555  INFO        Industry set to: 'Technology'
+2026-03-13 17:53:49,641  INFO        Billing Country: 'United Kingdom'
+2026-03-13 17:53:56,421  WARNING     Duplicate alert: 'duplicate'
+2026-03-13 17:53:58,371  INFO        Cancelled duplicate - moving on.
+2026-03-13 17:54:02,657  INFO      
+[2/5] 'Company 2' / 'United Kingdom'
+2026-03-13 17:54:02,658  INFO        Checking: 'Company 2' / 'United Kingdom'
+2026-03-13 17:54:16,632  INFO        NOT FOUND - will create.
+2026-03-13 17:54:16,632  INFO        Creating: 'Company 2' (United Kingdom)
+2026-03-13 17:54:21,639  INFO        Waiting for form...
+2026-03-13 17:54:24,888  INFO        Account Name: 'Company 2'
+2026-03-13 17:54:25,845  INFO        Website: 'https://www.company2.co.uk'
+2026-03-13 17:54:28,210  INFO        Industry set to: 'Technology'
+2026-03-13 17:54:30,790  INFO        Billing Country: 'United Kingdom'
+2026-03-13 17:54:36,626  WARNING     Duplicate alert: 'duplicate'
+2026-03-13 17:54:38,064  INFO        Cancelled duplicate - moving on.
+2026-03-13 17:54:41,816  INFO      
+[3/5] 'Company 3' / 'United Kingdom'
+2026-03-13 17:54:41,817  INFO        Checking: 'Company 3' / 'United Kingdom'
+2026-03-13 17:54:56,318  INFO        NOT FOUND - will create.
+2026-03-13 17:54:56,319  INFO        Creating: 'Company 3' (United Kingdom)
+2026-03-13 17:55:01,144  INFO        Waiting for form...
+2026-03-13 17:55:03,290  INFO        Account Name: 'Company 3'
+2026-03-13 17:55:04,015  INFO        Website: 'https://www.company3.co.uk'
+2026-03-13 17:55:06,124  INFO        Industry set to: 'Technology'
+2026-03-13 17:55:08,352  INFO        Billing Country: 'United Kingdom'
+2026-03-13 17:55:14,636  WARNING     Duplicate alert: 'duplicate'
+2026-03-13 17:55:16,090  INFO        Cancelled duplicate - moving on.
+2026-03-13 17:55:19,745  INFO      
+[4/5] 'Company 4' / 'United Kingdom'
+2026-03-13 17:55:19,745  INFO        Checking: 'Company 4' / 'United Kingdom'
+2026-03-13 17:55:34,401  INFO        NOT FOUND - will create.
+2026-03-13 17:55:34,401  INFO        Creating: 'Company 4' (United Kingdom)
+2026-03-13 17:55:40,727  INFO        Waiting for form...
+2026-03-13 17:55:42,911  INFO        Account Name: 'Company 4'
+2026-03-13 17:55:43,827  INFO        Website: 'https://www.company4.co.uk'
+2026-03-13 17:55:46,273  INFO        Industry set to: 'Technology'
+2026-03-13 17:55:48,534  INFO        Billing Country: 'United Kingdom'
+2026-03-13 17:55:55,175  WARNING     Duplicate alert: 'duplicate'
+2026-03-13 17:55:56,316  INFO        Cancelled duplicate - moving on.
+2026-03-13 17:56:01,470  INFO      
+[5/5] 'Company 5' / 'United Kingdom'
+2026-03-13 17:56:01,470  INFO        Checking: 'Company 5' / 'United Kingdom'
+2026-03-13 17:56:15,232  INFO        NOT FOUND - will create.
+2026-03-13 17:56:15,233  INFO        Creating: 'Company 5' (United Kingdom)
+2026-03-13 17:56:21,840  INFO        Waiting for form...
+2026-03-13 17:56:24,077  INFO        Account Name: 'Company 5'
+2026-03-13 17:56:24,920  INFO        Website: 'https://www.company5.co.uk'
+2026-03-13 17:56:27,017  INFO        Industry set to: 'Technology'
+2026-03-13 17:56:29,454  INFO        Billing Country: 'United Kingdom'
+2026-03-13 17:56:35,361  WARNING     Duplicate alert: 'duplicate'
+2026-03-13 17:56:37,058  INFO        Cancelled duplicate - moving on.
+2026-03-13 17:56:41,088  INFO      
+==========================================================
+2026-03-13 17:56:41,088  INFO      RUN COMPLETE
+2026-03-13 17:56:41,088  INFO      ==========================================================
+2026-03-13 17:56:41,088  INFO        DUPLICATE       5       SF flagged duplicate - exists in another region
+2026-03-13 17:56:41,088  INFO      
+Results saved to: results_20260313_175641.csv

@@ -1,0 +1,182 @@
+name,website,country,what_they_build,recent_news,ai_usage,product_fit,email_subject,email_body
+7Learnings,7learnings.com,Germany,A machine learning-based SaaS platform that provides dynamic pricing optimization and predictive pricing solutions for online retailers.,"Secured €10 million in Series B funding in May 2025, led by Acton Capital with participation from High-Tech Gründerfonds, to expand globally with focus on North America.","Yes, AI is core to their product — they use machine learning and AI-powered algorithms for predictive pricing and retail optimization technology.","Seed LLM — could enhance their retail optimization platform with advanced natural language capabilities for generating pricing insights, automated reporting, or conversational analytics for retail clients.",Video content for 7Learnings' North America push,"Hi,
+
+As you scale into North America, your sales and marketing teams will need product demos, explainer content, and ad creatives that can be produced fast and localized easily. Seedance is our AI video generation API — it turns text or images into short-form video, which means your team could generate pricing platform demos or client-facing content without waiting on production cycles.
+
+Freepik is using it to power video generation at volume, and it's particularly useful for B2B SaaS companies entering new markets who need to move quickly on content.
+
+Worth a 15-minute call to see if it fits what you're building?
+
+Thanks, Sam."
+Aller Media,aller.com,Denmark,Aller Media creates personalized digital magazine experiences across their portfolio of digital editions.,None found,They are currently testing AI to power personalized magazine experiences across their digital editions.,Seed LLM — could enhance their personalization engine by generating tailored content recommendations and summaries for individual readers across their magazine portfolio.,Video content from your existing magazine assets,"Hi,
+
+Seedance is our video generation API that turns text and images into short-form video — which means your existing magazine content could become social clips, promotional videos, or video summaries without a production team.
+
+For a publisher running multiple digital editions, this is a way to scale video output across your portfolio without scaling headcount. Freepik is using it to generate video at volume for their platform.
+
+Worth a 15-minute call to see if it fits what you're building?
+
+Thanks, Sam."
+Aquabyte,aquabyte.ai,Norway,"AI-powered smart cameras and monitoring systems for aquaculture that provide real-time fish health assessment, biomass estimation, automatic lice counting, and feeding efficiency analysis for salmon and trout farming.","In April 2025, Aquabyte launched their breathing index feature to complete the Behaviour product, and in December 2025 announced a partnership with Vitruvian Partners for continued innovation and expansion.","Yes, extensively. They use computer vision and machine learning for automated fish health monitoring, swim speed/tilt tracking, weight estimation, welfare monitoring, and biomass estimation across their product suite.",Seedream — could enhance their visual monitoring capabilities by generating synthetic training data for fish health anomalies or creating visual reports and dashboards that illustrate fish welfare metrics for farmers.,Synthetic training data for fish health anomalies,"Hi,
+
+Seedream (our image generation API) could help Aquabyte generate synthetic training data for edge-case fish health conditions — the kind of anomalies that are hard to capture at scale in real environments but critical for improving detection accuracy.
+
+You could also use it to create visual reports that translate welfare metrics into clear imagery for farmers who aren't staring at dashboards all day. Platforms like Freepik and Fal are already using Seedream to generate images at volume, and the same infrastructure applies to training data pipelines.
+
+Worth a 15-minute call to see if there's a fit?
+
+Thanks, Sam"
+Brighter AI,brighter.ai,Germany,"AI-powered anonymization technology for image and video data, featuring Precision Blur and Deep Natural Anonymization (DNAT) solutions that redact faces and license plates while preserving data utility for analytics.","Brighter AI was acquired in April 2025 as part of their latest funding activity, having raised $21 million over 6 funding rounds.","Yes, AI is core to their product — they use AI-powered computer vision for anonymization, specifically their Deep Natural Anonymization (DNAT) technology that automatically detects and redacts personally identifiable information in visual data.","Seedream — could enhance their anonymization pipeline by generating synthetic replacement faces/elements for redacted areas, improving the natural appearance of anonymized images while maintaining privacy compliance.",Synthetic faces for your anonymization pipeline,"Your DNAT technology redacts faces — but what if you could replace them with photorealistic synthetic ones instead of blurs, keeping the data actually usable for downstream analytics?
+
+Seedream is our image generation API that could slot into your pipeline to generate natural-looking replacement faces and elements at scale, so your customers get privacy compliance without sacrificing visual coherence. Platforms like Freepik and Fal are already using it to generate millions of images monthly.
+
+With the acquisition behind you and $21M raised, might be worth a conversation about whether this fits your roadmap.
+
+Open to a 20-minute call next week?
+
+Thanks, Sam."
+Corti,corti.ai,Denmark,AI-powered real-time speech recognition and NLP clinical assistant that provides real-time feedback to clinicians during patient interactions and automates healthcare documentation.,"Unveiled Next-Gen Assistant in December 2024 to meet clinician demand for real-time feedback, and announced sovereign cloud infrastructure deployment for healthcare on track for Q3 2025.","Yes, extensively. They use AI for real-time clinical assistance, speech recognition, NLP for emergency response, AI copilot for drafting replies, AI triage for routing tickets, and automated documentation to reduce the 30% of healthcare work spent on paperwork.",Seed LLM — could enhance Corti's clinical documentation automation and real-time NLP capabilities by providing more advanced language understanding for medical conversations and generating more accurate clinical summaries.,Video content for Corti's product marketing,"Hi,
+
+Seedance is our AI video generation API that turns text or images into short-form video — useful for product explainers, demo content, or social assets without needing a production team each time.
+
+Given you're rolling out the Next-Gen Assistant and ramping up sovereign cloud messaging for Q3, this could help your marketing team produce launch content faster and at lower cost. Freepik is using it to generate video at volume across their platform.
+
+Worth a 15-minute call to see if there's a fit?
+
+Thanks, Sam."
+Cradle Bio,cradle.bio,Netherlands,"An AI platform that designs proteins for medicines, detergents, food ingredients, and bioplastics using generative artificial intelligence models.","Raised $73 million in Series B funding in November 2024, led by IVP, to expand their wet lab and engineering team.","Yes, generative AI is core to their product — they use AI models to accelerate protein discovery and engineering, training models on wet lab datasets to design proteins across various modalities.","Seed LLM — could enhance their platform's ability to process scientific literature, generate protein documentation, or improve scientist-facing interfaces for their goal of empowering a million scientists.",Video content for Cradle's scientist outreach,"Hi,
+
+With your goal of empowering a million scientists, you'll need content that scales beyond what your team can produce manually. Seedance is a video generation API that turns text or images into short-form video — useful for explaining protein engineering concepts, creating product demos, or generating social content without a production budget.
+
+Freepik is using it to power video generation at volume, and I think there's a fit for how you're building out scientist-facing tools and marketing after the Series B.
+
+Worth a 15-minute call to see if it's relevant?
+
+Thanks, Sam."
+Devoteam,devoteam.com,France,"AI-driven technology consulting services specializing in cloud, data, cybersecurity, and digital workplace transformation across Europe and Middle East.","In April 2025, Devoteam announced a multi-year strategic partnership with ServiceNow to accelerate CRM modernization for businesses across Europe and Middle East, and won five 2025 Google Cloud Partner of the Year Awards.","Yes, AI is central to their business strategy — they use AI for predictive investment strategies, personalized offerings, data-driven insights, and have launched 'Amplify' strategic plan to lead AI consulting by 2028.",Seed LLM — Devoteam could integrate Seed LLM into their consulting offerings to help clients build custom AI-powered customer service solutions and data-driven decision-making tools.,Adding video generation to Devoteam's AI consulting stack,"Hi,
+
+Devoteam's clients are likely asking how to produce video content at scale without burning through creative budgets — Seedance is an API that generates short-form video from text or images, which your teams could white-label into client solutions for ad creatives, product demos, and social content.
+
+Given your focus on AI-powered consulting and the ServiceNow partnership expanding your CRM work, video generation slots in naturally alongside the data and automation services you're already delivering. Freepik is using Seedance to power video generation at volume for their user base, and I think there's a similar opportunity for Devoteam to embed this into client offerings.
+
+Worth a 20-minute call to see if it fits?
+
+Thanks, Sam."
+Genesy AI,genesy.ai,Spain,"AI-powered autonomous sales agents that identify leads, engage with them in conversations, qualify prospects, and automatically book meetings for B2B companies.","Raised €5 million in 2025 to expand AI-powered sales agents, grow the team, and enter new markets with plans to build the first multilingual sales agent.","Yes, AI is core to their product — they use AI agents to automate repetitive sales tasks including lead identification, engagement, qualification, and meeting booking, with plans for multilingual AI capabilities.","Seed LLM — could enhance their multilingual sales agent capabilities by powering more natural, context-aware conversations across different languages and improving lead qualification accuracy.",Video content for Genesy's sales outreach,"Hi,
+
+As you scale your AI sales agents into new markets, video is becoming a key format for outbound engagement — personalized product demos, explainer clips, localized ad creatives. Seedance is our video generation API that lets you create short-form video from text or images, which could plug directly into your agents' outreach workflows.
+
+Freepik is already using it to generate video at volume for their users. Given your multilingual expansion plans, it might be worth a quick look at how this could fit.
+
+Open to a 15-minute call this week or next?
+
+Thanks, Sam."
+Legora,legora.ai,Sweden,AI-powered legal technology platform that helps lawyers streamline legal workflows and document analysis through collaborative AI tools.,"Secured $550 million Series D funding in 2025 at a $5.55 billion valuation, led by Accel with participation from Bain Capital and Salesforce Ventures, to expand U.S. operations.","Yes, AI is core to their product — they describe themselves as a 'collaborative AI platform for lawyers' that embeds AI into legal workflows for document analysis and legal work automation.","Seed LLM — could enhance their legal document analysis capabilities with advanced language understanding for contract review, legal research summarization, and workflow automation.",Video content for Legora's U.S. expansion,"Hi,
+
+As you scale U.S. operations, you'll need a steady stream of product videos, demo content, and ad creatives — Seedance is an API that generates short-form video from text or images, so your marketing team can produce that content at volume without the production overhead.
+
+Freepik is using it to power video generation across their platform, and I think there's a similar fit for Legora as you ramp up market presence stateside.
+
+Worth a 15-minute call to see if it makes sense?
+
+Thanks, Sam."
+Ludus AI,ludus.ai,Poland,A generative AI copilot toolkit integrated with Unreal Engine that helps game developers optimize and accelerate their creative development processes.,"Secured PLN 4.5 million in funding in 2025 for AI tools development, following a $1.3 million raise in 2024 from investors including Hartmann Capital, Artificial Agency, Hard2Beat, and 24Ventures.","Yes, generative AI is their core product — they build AI-powered tools specifically designed to assist Unreal Engine developers in game creation workflows.","Seedream — could enhance their toolkit by providing AI image generation capabilities for creating game textures, concept art, and visual assets directly within the Unreal Engine development pipeline.",Adding image generation to Ludus AI's Unreal toolkit,"Hi,
+
+Seedream is an image generation API that could let Ludus AI users generate textures, concept art, and visual assets directly inside their Unreal workflow — without leaving the engine or waiting on external tools.
+
+Platforms like Freepik and Fal are already using it to generate images at scale, and it's built to handle the kind of volume a developer toolkit needs without quality dropping off.
+
+With your recent funding going toward expanding the AI toolkit, this might be worth a look as a native capability rather than something you'd need to build from scratch.
+
+Open to a 15-minute call to see if it's a fit?
+
+Thanks, Sam"
+Mediafin,mediafin.be,Belgium,"Mediafin is a Belgian media company that publishes financial journalism and B2B content, experimenting with AI-assisted financial data analysis to enhance their reporting.",None found,"Yes, they are experimenting with AI-assisted financial data analysis to strengthen their B2B journalism offerings.","Seed LLM — could power automated financial data analysis, earnings report summarization, and AI-assisted content generation for their B2B financial journalism workflow.",Video content from your financial data coverage,"Financial publishers are finding that turning earnings reports and market analysis into short-form video drives significantly more engagement on LinkedIn and social than text alone — but producing video at the pace of markets is a resource problem.
+
+Seedance is our video generation API that creates short-form video from text or images, so your editorial team could turn a written earnings summary into a distributable video clip without touching editing software. Freepik is using it to generate video content at volume, and the same workflow could apply to your B2B financial coverage.
+
+Worth a 15-minute call to see if this fits how your team is thinking about content distribution?
+
+Thanks, Sam."
+Moonshot AI,moonshot.ai,Israel,"A no-code platform that uses generative AI to automatically optimize e-commerce websites, enabling them to self-evolve to increase conversions, sales, and revenue.","Raised $500 million in Series C funding in January 2026 at a $4.3 billion valuation, and released Kimi K2 Thinking open-source model for advanced reasoning in November 2025.","Yes, their core product is built on generative AI and large language models (LLMs), including their Kimi K2 model with 1-trillion-parameter MoE architecture for autonomous tool execution and reasoning tasks.",Seed LLM — could enhance their existing LLM infrastructure with additional language model capabilities for more sophisticated website optimization reasoning and multi-language e-commerce support.,Video generation for e-commerce optimization,"Hi,
+
+Moonshot's platform already optimizes e-commerce sites automatically — Seedance could extend that to video, letting your customers generate product videos and ad creatives programmatically as part of the optimization loop. Text or image in, short-form video out, all via API.
+
+Freepik is using it to power video generation at volume, and I think there's a natural fit for platforms like yours where dynamic content creation is part of the value prop.
+
+Worth a 20-minute call to see if it makes sense?
+
+Thanks,
+Sam"
+Oddity,oddity.com,Israel,"A beauty tech platform that uses AI-powered molecule discovery (ODDITY LABS) to develop personalized cosmetics and skincare products, with brands like METHODIQ expanding into dermatology.","Launched new brand METHODIQ in Q4 2025, secured $350 million in credit facilities in 2026, and reported exceeding financial guidance with $776M cash position and $68M revenue in 2025.","Yes, they use generative AI models for personalized cosmetics development and operate an AI-powered molecule discovery platform (ODDITY LABS) that improves personalization through user data.","Seedream / Seedream fits best for generating personalized product visualizations and marketing imagery for their AI-driven cosmetics recommendations, enhancing customer experience across their brand portfolio.",Personalized product visuals for METHODIQ and IL MAKIAGE,"Hi,
+
+Seedream is an image generation API that could help Oddity automatically create personalized product visualizations matched to individual customer profiles — turning your AI-driven cosmetics recommendations into custom imagery at scale without manual design work.
+
+Given you're already running molecule discovery and personalization through ODDITY LABS, this slots in as the visual layer: generating tailored product shots, shade previews, and marketing assets based on each user's skin data and preferences. Platforms like Freepik are already using Seedream to produce images at volume, and it'd work similarly for your brand portfolio as you scale METHODIQ alongside IL MAKIAGE.
+
+Worth a 20-minute call to see if there's a fit?
+
+Thanks, Sam"
+Ouest France,ouest-france.fr,France,"A regional news publishing platform deploying AI-driven recommendation engines to sustain reader engagement and exploring AI tools to unlock their archives of millions of articles, photographs, and videos.","In 2025, Ouest-France launched a joint AI lab with CNRS and the University of Rennes, funded by the French National Research Agency (ANR), focused on interconnecting AI with media and journalism.","Yes, they actively use AI-driven recommendation engines for reader engagement and have committed to investing in internal AI expertise and tech capacities, approaching AI implementation with principled guidelines.","Seed LLM — could power intelligent search and content discovery across their massive archives of articles, photos, and videos, enabling journalists and readers to extract insights from decades of historical content.",Video from your archive content — without the production overhead,"Hi,
+
+Seedance is a video generation API that could turn your decades of archived articles and photographs into short-form video content — think social clips, historical retrospectives, or visual summaries — without needing a production team for each piece.
+
+Given the scale of content you're sitting on (millions of articles and images), there's an opportunity to create video at a pace that matches how audiences actually consume regional news today. Freepik is using Seedance to generate video at volume, and the same infrastructure could work well for a publishing operation like yours.
+
+Worth a 20-minute call to see if this fits what you're building with the new AI lab?
+
+Thanks, Sam."
+PhysicsX,physicsx.ai,United Kingdom,"An AI platform that accelerates engineering simulations for industries like automotive, aerospace, and manufacturing, using generative AI to enable breakthrough engineering design and optimization.","Raised $135 million in Series B funding in June 2025, led by Atomico with participation from Temasek, Siemens, Applied Materials, and July Fund, bringing total funding to over $187 million.","Yes, AI is core to their product — they use generative AI and machine learning to dramatically accelerate physics-based engineering simulations, replacing traditional compute-intensive simulation methods with AI-driven predictions.","Seed LLM — could enhance their platform with natural language interfaces allowing engineers to query simulation results, generate design recommendations, or create automated engineering reports from complex simulation data.",Video content from your simulation outputs,"Hi,
+
+Seedance is our AI video generation API — it turns text or image inputs into short-form video, which could let PhysicsX automatically generate visual explainers, demo content, or case study videos directly from simulation results without needing a production team.
+
+For a platform selling into automotive and aerospace, being able to show engineering outcomes visually (rather than just describe them) tends to shorten sales cycles significantly. Companies like Freepik are already using Seedance to generate video at volume through their platform.
+
+Worth a 15-minute call to see if there's a fit?
+
+Thanks, Sam."
+Shakers,shakers.io,Spain,An AI-driven marketplace platform that matches companies with tech freelancers like UX designers and AI engineers based on specific project needs.,"Raised €14 million in 2025 led by Partech with participation from K Fund, Brighteye Ventures, Athos Capital, and Wayra to expand across Europe and double their team size.","Yes, they use AI for matching companies with freelancers based on project requirements, and are actively expanding their AI agent integrations for both freelancers and businesses on the platform.","Seed LLM — could enhance their freelancer-company matching algorithms and power more sophisticated AI agents to automate project scoping, candidate recommendations, and communication workflows.",Video content for Shakers' European expansion,"Hi,
+
+As you scale across Europe and grow the team, you're going to need a lot more content — freelancer spotlights, platform explainers, ad creatives for different markets. Seedance is a video generation API that lets you produce short-form video from text or images, so you can create localized content at volume without spinning up a production team for every campaign.
+
+Freepik is using it to power video generation across their platform, and it's a solid fit for marketplaces that need to move fast on content without burning budget.
+
+Worth a 15-minute call to see if it fits your roadmap?
+
+Thanks, Sam."
+Sintra X,sintra.ai,Lithuania,"AI-powered platform offering specialized AI assistants (AI employees) that help small businesses automate tasks across marketing, sales, customer support, email marketing, and administrative workflows.","Raised €14.9 million ($17M) in seed funding in June 2025 led by Earlybird VC, with participation from Inovo and Practica Capital, to expand product and engineering teams.","Yes, AI is core to their product — they build AI assistants/employees that handle scheduling, SEO analysis, website crawling, calendar management, and automate business tasks for SMBs.","Seed LLM — could enhance their AI assistants' conversational abilities and task reasoning for more sophisticated customer support, sales automation, and administrative task handling.",Video generation for Sintra X's SMB customers,"Hi,
+
+Seedance is a video generation API that could let your AI employees create ad creatives, product videos, and social content for your SMB customers — without them needing to touch editing software or hire freelancers.
+
+Given you're building AI assistants that already handle marketing and sales automation, adding video generation feels like a natural extension of what those assistants can deliver. Freepik is using Seedance to power video creation at volume, and the API is built to slot into existing product workflows.
+
+Worth a 15-minute call to see if there's a fit?
+
+Thanks, Sam."
+Skeepers,skeepers.io,France,"A user-generated content platform that helps brands collect verified customer reviews, manage influencer content, and enable brand ambassadors to generate authentic content at scale.",None found,"Yes, they use AI-powered moderation, automated content categorization, and conversational agents for review analysis within their UGC platform.",Seed LLM — could enhance their conversational agents for review analysis and provide more sophisticated AI-powered content moderation and automated sentiment categorization at scale.,Video content from UGC — without the production overhead,"Hi,
+
+Skeepers helps brands turn customer content into marketing assets — Seedance could extend that into video. It's an API that generates short-form video from text or images, which means your clients could turn review highlights, influencer stills, or ambassador content into video ads and social clips without touching a production team.
+
+Freepik is using it to generate video at volume for their users, and I think there's a similar fit for scaling video output across your brand clients.
+
+Worth a 15-minute call to see if it makes sense?
+
+Thanks, Sam"
+Causaly,causaly.com,Unknown,"An AI-powered biomedical research platform that helps scientists discover causal relationships in scientific literature, featuring tools like Pipeline Graph for competitive intelligence and drug target identification.","In June 2025, Causaly announced Pipeline Graph, a new product unifying competitive insights with preclinical research to accelerate drug target identification.","Yes, AI is central to their product — they use AI agents and machine reading technology to interpret biomedical literature, answer complex research questions, and map causal relationships across scientific sources.",Seed LLM — could enhance their biomedical literature analysis capabilities with improved natural language understanding for extracting and reasoning about causal relationships from scientific texts.,Video content for Pipeline Graph launch,"Hi,
+
+With Pipeline Graph now live, you're likely thinking about how to explain competitive intelligence and drug target mapping to prospects who aren't deep in the weeds of biomedical research. Seedance is our AI video generation API — it takes text or product screenshots and turns them into short explainer videos, product demos, or social clips without needing a production team.
+
+Freepik is using it to generate video content at volume for their platform. For a company selling complex research tools to pharma and biotech, it could help you produce the kind of visual content that actually lands with non-technical buyers.
+
+Worth a 15-minute call to see if there's a fit?
+
+Thanks, Sam"
+Nodals AI,nodals.ai,Unknown,A media buying platform that connects advertisers to first-party data signals from media owners and runs custom algorithms to drive advertising outcomes while keeping publisher data secure.,Launched in 2024 and raised seed funding to build their AI-powered media buying platform.,"Yes, they use AI for creative automation and custom algorithms that optimize media buying based on first-party data signals from publishers.",Seedream would fit best — enabling automated generation of ad creative variations at scale to test across their media buying platform's audience segments.,Scaling ad creative variations for Nodals,"Hi there,
+
+If you're running custom algorithms to optimize media buying across audience segments, the bottleneck usually becomes creative — generating enough ad variations to actually test what works. Seedream is our image generation API that lets platforms like yours produce high-quality creative at scale, directly from text or image inputs.
+
+Freepik and Fal are already using it to generate images at volume without the production overhead. For a media buying platform testing across first-party data signals, it could turn creative from a constraint into a lever for performance.
+
+Worth a 15-minute call to see if there's a fit?
+
+Thanks, Sam."

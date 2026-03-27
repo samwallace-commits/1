@@ -1,0 +1,6 @@
+account name,billing country,website url,industry,status,note,timestamp
+Company 1,United Kingdom,https://www.company1.co.uk,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-13 17:08:40
+Company 2,United Kingdom,https://www.company2.co.uk,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-13 17:09:43
+Company 3,United Kingdom,https://www.company3.co.uk,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-13 17:10:46
+Company 4,United Kingdom,https://www.company4.co.uk,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-13 17:11:50
+Company 5,United Kingdom,https://www.company5.co.uk,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-13 17:12:55

@@ -1,0 +1,507 @@
+name,website,country,what_they_build,llm_usage,recent_news,cost_angle,pitch_angle,email_subject,email_body
+Deviniti,deviniti.com,Poland,"Deviniti builds custom self-hosted AI agents for regulated industries, including legal contract analysis agents for risk assessment and customer service agents with message classification and emotional tone analysis.",They fine-tune LLMs for domain-specific tasks like legal document analysis and deploy them as self-hosted solutions; specific model provider not disclosed but references to 'LLM development' and 'GenAI' suggest OpenAI or open-source models.,None found,"As a development shop deploying multiple custom AI agents across enterprise clients (Credit Agricole bank mentioned), switching to Seed LLM could reduce per-client inference costs significantly—especially for high-volume customer service agents processing message classification and document analysis at scale.","vendor_independence — as a self-hosted AI agent provider serving regulated industries like banking and legal, Deviniti's core value proposition is compliance and data control, making an open/self-hostable LLM that eliminates dependency on OpenAI's API a natural strategic fit.",LLM costs for your self-hosted legal agents,"Hi,
+
+Running fine-tuned LLMs for contract analysis and customer service agents in regulated industries gets expensive fast — especially when you're deploying self-hosted at scale for clients who need that setup.
+
+Seed LLM is our API that's helping AI-native companies across Europe cut their LLM spend by 40-60% compared to GPT-4, without sacrificing performance on reasoning or instruction-following. For domain-specific workloads like legal risk assessment, the savings compound quickly.
+
+Worth a 15-minute call to see if there's a fit for Deviniti's agent deployments?
+
+Thanks,
+Sam"
+UiPath,uipath.com,Germany,"UiPath builds an enterprise agentic automation platform that enables AI agents to autonomously execute and optimize complex business processes like workflow automation, document processing, and task orchestration.","UiPath integrates OpenAI frontier models through a ChatGPT connector announced in September 2025, powering their agentic automation capabilities with OpenAI's enterprise-grade models.","September 30, 2025: UiPath announced collaboration with OpenAI at FUSION Las Vegas to build a ChatGPT connector integrating OpenAI frontier models with enterprise workflows.","As a publicly-traded enterprise automation leader serving companies with $1B+ revenue, UiPath likely processes millions of agentic AI requests daily across customers; switching from OpenAI to Seed LLM could significantly reduce their API costs while maintaining enterprise-grade performance.","vendor_independence, because UiPath's new dependency on OpenAI creates strategic risk for a public company that positions itself as the platform layer for enterprise automation—offering their own LLM or an alternative reduces reliance on a potential competitor.",LLM costs for UiPath agents at scale,"Hi,
+
+Running agentic automation at enterprise scale means a lot of LLM calls — and with OpenAI's pricing, that adds up fast across workflow orchestration, document processing, and task execution.
+
+Seed LLM offers comparable performance on reasoning and instruction-following at significantly lower cost per token. A few B2B SaaS companies running similar agent workloads have switched over and cut their LLM spend materially without sacrificing output quality. It also removes the single-vendor dependency on OpenAI, which matters when your platform is the backbone of enterprise automation.
+
+Worth a 15-minute call to see if the numbers work for your volume?
+
+Thanks,
+Sam"
+Owkin,owkin.com,Unknown,"Owkin builds an agentic AI platform centered on Owkin K, an AI copilot that uses their biological large language model (Owkin Zero) to help researchers, clinicians, and drug developers analyze multimodal patient data and accelerate drug discovery.","They use their proprietary biological LLM called Owkin Zero, which is fine-tuned on biology data and enhanced through collaboration with NVIDIA; no indication of using OpenAI or GPT-4.","In January 2026, Owkin announced a collaboration with NVIDIA to enhance OwkinZero, their biological large reasoning model; also spun out Waiv (formerly Owkin Dx) with $33M financing in March 2026.","As Owkin scales their agentic AI copilot across healthcare and pharma clients while running compute-intensive biological LLM inference, Seed LLM could reduce inference costs significantly, though they currently leverage NVIDIA partnership which may already optimize their infrastructure costs.","vendor_independence, because Owkin has built proprietary models (Owkin Zero) and relies on NVIDIA collaboration, so maintaining control over their AI stack without dependency on external LLM providers aligns with their strategy of owning their biological AI infrastructure.",LLM costs for Owkin K at scale,"Hi,
+
+Agentic platforms like Owkin K tend to burn through tokens fast—multi-step reasoning, tool use, and multimodal data analysis add up quickly, especially as you scale usage across researchers and clinicians.
+
+We built Seed LLM specifically for high-volume inference workloads. Companies running agent-based products at scale are switching to us for the cost advantage—typically 40-60% lower than alternatives—without sacrificing reasoning performance.
+
+Given you're running your own biological LLM with Owkin Zero, Seed could handle the general-purpose reasoning and orchestration layers while you keep the specialized biology work on your fine-tuned models. Frees up budget for what actually differentiates your platform.
+
+Worth a 15-minute call to see if the numbers make sense for your usage?
+
+Thanks, Sam"
+LightOn,lighton.ai,France,"LightOn builds and deploys enterprise-grade large language models through their Paradigm platform, enabling organizations to process and analyze data and document corpora, including specialized support for Arabic language applications.","They develop their own proprietary European LLMs rather than relying on US providers, positioning themselves as the first European GenAI company with sovereign AI capabilities for enterprise deployment.","In FY 2025, LightOn reported 54% revenue growth and announced they anticipate transitioning to profitability by end of 2026, with expanding business opportunities in Middle East markets.","As LightOn scales their SaaS model with growing ARR and enterprise customers, switching inference to Seed LLM could significantly reduce their compute costs during the critical pre-profitability phase, potentially accelerating their 2026 profitability timeline.","vendor_independence, because as Europe's first listed GenAI company emphasizing sovereign AI and European data autonomy, LightOn's entire value proposition depends on not being reliant on US hyperscalers like OpenAI or Anthropic.",LLM inference costs as you scale Paradigm deployments,"Sam here from BytePlus.
+
+Running enterprise LLM workloads at scale — especially document processing and analysis across large corpora — gets expensive fast. As you push into Middle East markets and work toward profitability by end of 2026, inference costs are one of the more controllable levers.
+
+Seed LLM is our production API that AI-native companies across Europe are using to cut inference costs by 40-60% compared to GPT-4, with comparable performance on reasoning and instruction-following. Fast inference, no US vendor dependency.
+
+Might be worth a 15-minute call to see if there's a fit for your Paradigm workloads?
+
+Thanks, Sam."
+Saga,saga.so,Netherlands,"Saga builds AI-powered legal workspace tools including Saga Enterprise for mid-to-large law firms and Saga Solo for individual lawyers, automating legal knowledge work and document processing.","Specific LLM provider not disclosed in available research; the platform is described as 'AI-driven' for legal work but no mention of GPT-4, OpenAI, or specific model partnerships.","In 2025, Saga secured €1.5 million in seed funding to expand product innovation and international reach, following their Q4 2024 commercial launch.","As a seed-stage startup with €1.5M funding serving cost-conscious legal professionals, LLM API costs for document analysis and legal research at scale could consume significant runway; Seed LLM could potentially reduce their inference costs by 50-70% compared to premium API providers, extending runway for growth.","cost_savings — as an early-stage startup with limited funding ($1.5M) that needs to scale AI inference for demanding legal workflows, reducing LLM costs directly extends runway and improves unit economics before their next raise.",LLM costs for Saga as you scale internationally,"Hi,
+
+Legal document processing at the scale you're targeting with Saga Enterprise and Solo is going to get expensive fast — especially as you expand internationally post-funding.
+
+We built Seed LLM specifically for teams running AI-heavy workloads. B2B SaaS companies using it are cutting their per-token costs significantly versus OpenAI while maintaining the same output quality on complex reasoning tasks (which matters for legal work).
+
+Might be worth a quick look before your inference bills start eating into that €1.5M. Open to a 15-minute call this week or next?
+
+Thanks, Sam"
+Parloa,parloa.com,Germany,"Parloa builds an AI Agent Management Platform (AMP) that powers autonomous customer service agents across voice, chat, and visual interfaces in 140+ languages for global enterprises.","Not specified in research — they build on 'agentic AI' for conversational customer experience but specific LLM providers (OpenAI, Anthropic, etc.) are not disclosed.","$350 million Series D in 2026 at $3 billion valuation, just seven months after their $120 million Series C in May 2025.",Operating AI agents across 100+ countries and 140+ languages at enterprise scale means massive LLM inference costs — switching to Seed LLM could save millions annually on the token volume required for real-time voice and chat interactions across their global customer base.,"vendor_independence — as a $3B platform company whose entire product depends on LLM inference, reducing dependency on OpenAI/Anthropic gives Parloa strategic control over margins, pricing, and roadmap without being hostage to upstream provider changes.",LLM costs for Parloa's agent platform at scale,"Hi,
+
+Autonomous customer service agents running across voice, chat, and 140+ languages means serious LLM inference volume — and that cost compounds fast as you scale enterprise deployments.
+
+Seed LLM is our production API that companies are switching to for high-volume workloads because the per-token cost is significantly lower than OpenAI, with comparable performance on reasoning and instruction-following. A few teams running agentic AI at scale have cut their inference spend by 40-60% without changing their architecture.
+
+With your Series D behind you, figured it might be worth a quick look at whether there's margin to reclaim on the infrastructure side.
+
+Open to a 15-minute call to see if it's relevant?
+
+Thanks, Sam."
+SANA Labs,sanalabs.com,Sweden,"Sana Labs builds an enterprise AI agent platform that lets organizations create custom no-code agents for workflow automation, knowledge search across company data, and multi-step task completion in connected apps.",They use their proprietary RAG system and agent solution called A-4 to power agents; specific underlying LLM provider not disclosed but likely relies on foundational models like GPT-4 or similar for reasoning and generation.,"$55M funding round led by NEA bringing total to over $130M, plus acquisition of CTRL (AI automation startup used by Stripe and Airtable).","With enterprise pricing estimated at $2,000-$20,000/month and agents performing multi-step workflows at scale, LLM inference costs are a significant margin factor — Seed LLM could reduce their per-query costs substantially, improving unit economics as they scale globally post-funding.","vendor_independence — as a European AI company with strong compliance focus and $130M+ raised, reducing dependency on OpenAI/US providers aligns with their enterprise security positioning and European market expectations.",LLM costs for Sana's agent platform,"Hi,
+
+Enterprise AI agents that handle multi-step tasks across connected apps burn through tokens fast — especially with RAG pipelines and reasoning loops running on every query. If Sana's A-4 agents are built on GPT-4 or similar, you're likely spending more on inference than you need to.
+
+We built Seed LLM for exactly this use case — comparable reasoning performance at 40-60% lower cost per token. Several AI-native companies in Europe have already switched their agent infrastructure over.
+
+With $55M just in, I'd imagine you'd rather put that budget into product than OpenAI invoices. Worth a 15-minute call to see if the numbers work for your scale?
+
+Thanks, Sam"
+Thunders,thunders.dev,France,"Thunders builds AI-powered autonomous agents that execute software testing and quality assurance tasks, replacing manual QA testers by automatically generating and running test plans.","They use LLMs to power autonomous test generation, test plan creation, and intelligent QA decision-making; specific model provider not disclosed publicly.","$9 million seed funding closed in June 2025, led by Silicon Badia, to enhance AI infrastructure and expand internationally.","As a freshly-funded startup scaling autonomous testing agents that likely make frequent LLM calls for test generation and analysis, switching to Seed LLM could reduce their AI infrastructure costs by 30-50% as they burn through seed capital building out their platform.","cost_savings — as an early-stage startup that just raised seed funding and explicitly plans to 'enhance AI infrastructure,' reducing LLM costs directly extends their runway and accelerates their international expansion goals.",Cutting LLM costs for Thunders' test agents,"Hi,
+
+Autonomous QA agents like yours burn through tokens fast — every test plan generated, every decision made adds up. With $9M to deploy toward infrastructure and international expansion, I'd guess keeping LLM costs under control matters.
+
+Seed LLM is our API that runs the same workloads at significantly lower cost per token than OpenAI, with comparable performance on reasoning and instruction-following. A few B2B SaaS companies running AI agents have switched over and cut their inference spend without sacrificing output quality.
+
+Worth a 15-minute call to see if the numbers work for Thunders?
+
+Thanks, Sam"
+H Company,hcompany.ai,France,"H Company builds an autonomous AI agent platform with three specialized agents—Runner H for multi-step task orchestration, Surfer H for web navigation, and Tester H for software testing—designed to automate complex digital tasks with human-in-the-loop oversight.","They build and train their own proprietary 'action models' rather than relying on third-party LLMs like OpenAI, positioning themselves as part of the 'second era of AI' distinct from LLM-first companies.","H Company publicly launched its autonomous AI agent platform in June 2025, featuring Runner H, Surfer H, and Tester H agents.","With $22.1M revenue and their own compact LLMs (which they acknowledge are 'not cheap' to run), Seed LLM could reduce their inference costs significantly as they scale agent execution across enterprise customers.","cost_savings — H Company already builds their own models to maintain independence, but they've acknowledged the high cost of running even compact LLMs, making inference cost reduction more relevant than vendor independence for scaling their agent platform profitably.",Infrastructure costs for Runner H at scale,"Hi,
+
+Autonomous agents like Runner H and Surfer H that handle multi-step task orchestration tend to burn through tokens fast—especially with human-in-the-loop oversight adding extra inference calls. Even with your own action models, there's usually still LLM inference somewhere in the stack for reasoning or coordination layers.
+
+If that's the case for you, Seed LLM might be worth a look. We're seeing companies with high-volume agent workloads cut inference costs significantly versus OpenAI pricing, without sacrificing performance on reasoning or instruction-following. That's budget you could put back into training your action models or expanding agent capabilities.
+
+Worth a 15-minute call to see if there's a fit?
+
+Thanks, Sam."
+Blockbrain,blockbrain.ai,Germany,"Enterprise AI agent platform that transforms internal company knowledge into automated, secure AI agents for specialized workflows, serving clients like Bosch, Roland Berger, and Kärcher.","No specific LLM provider mentioned in available research; they build GenAI-powered knowledge agents with fallback mechanisms for reliability, likely using major foundation models but specifics not disclosed.","Raised €17.5M ($18.5M) Series A in 2025 led by Alstin Capital and 13books Capital, following 5x revenue growth in 2025.","With 5x revenue growth and European expansion underway, their LLM inference costs will scale significantly; enterprise knowledge agents running continuous queries across multiple clients could see 30-50% cost reduction with Seed LLM's efficient inference.","vendor_independence — as a GDPR-compliant, ISO 27001-certified platform selling to security-conscious European enterprises like Bosch, reducing dependency on US-based LLM providers directly strengthens their core value proposition of secure, trustworthy AI.",LLM costs for Blockbrain's agent workloads,"Hi,
+
+Enterprise AI agents like the ones Blockbrain runs for Bosch and Kärcher are expensive at scale — every workflow, every knowledge retrieval, every fallback mechanism adds up fast, especially with 5x revenue growth putting more load on your infrastructure.
+
+We built Seed LLM for exactly this use case. AI-native companies across Europe are switching from GPT-4 and seeing 40-60% lower costs on the same workloads, with comparable performance on reasoning and instruction-following. That's budget you could put back into product instead of inference bills.
+
+Worth a 15-minute call to see if the numbers make sense for your architecture?
+
+Thanks,
+Sam"
+Paid,paid.ai,United Kingdom,"Paid builds financial infrastructure that enables AI agents to conduct autonomous transactions and participate in the economy, with outcome-based pricing and billing solutions for AI agent builders.","They track spend across multiple LLM vendors and APIs to provide cost visibility, but specific models used internally are not disclosed in available information.",Raised €10M ($10.8M) in March 2025 led by EQT and Sequoia Capital to scale their AI agent financial infrastructure platform.,"As a platform tracking LLM costs across multiple vendors for their customers' AI agents, reducing their own infrastructure costs with Seed LLM would directly improve margins on a business that just raised to scale rapidly.","vendor_independence, because Paid already positions itself as vendor-agnostic by tracking costs across multiple LLM providers, so a flexible model that reduces dependency on any single vendor aligns with their core value proposition to customers.",LLM costs for Paid's agent infrastructure,"Hi,
+
+Building financial infrastructure for autonomous AI agents means you're absorbing LLM costs at scale — and with outcome-based pricing, your margins depend on keeping those costs predictable.
+
+Seed LLM is our production API that runs the same workloads as GPT-4 at significantly lower cost per token. A few B2B SaaS teams have switched over and cut their OpenAI spend without sacrificing output quality. Given you're already tracking spend across multiple LLM vendors, adding Seed as another option could give you more leverage on unit economics as agent transaction volume grows.
+
+Worth a 15-minute call to see if the numbers make sense for your stack?
+
+Thanks,
+Sam"
+Qontext,qontext.ai,Germany,"Qontext builds an independent context layer infrastructure that ingests and unifies company data from CRMs, documents, emails, and chats to provide AI agents with relevant, up-to-date context for reliable automation across marketing, sales, and support functions.","They deliver context to AI systems at runtime but specific LLM provider not disclosed; as infrastructure enabling AI agent deployment, they likely integrate with multiple LLM providers to power context-aware agent responses.",$2.7M pre-seed funding raised in 2025 to expand platform and team.,Processing millions of data points for context delivery at runtime across multiple enterprise functions creates significant LLM inference costs; Seed LLM could reduce their per-query costs substantially as they scale context retrieval and delivery operations.,"vendor_independence — as an 'independent context layer' positioned to work across different AI systems, Qontext's core value proposition depends on not being locked into any single LLM vendor, making open-source alternatives strategically aligned with their product identity.",Cutting LLM costs for Qontext's context layer,"Hi,
+
+Running a context layer that feeds AI agents at runtime means you're processing a lot of tokens across every query — and that gets expensive fast as you scale, especially post-raise when you're pushing to expand.
+
+Seed LLM is our API that delivers comparable performance to GPT-4 on reasoning and instruction-following, but at significantly lower cost per token. A few infrastructure companies running high-volume agent workloads have switched over specifically for the unit economics at scale.
+
+Given Qontext is sitting between company data and AI agents across sales, marketing, and support, the token volume adds up quickly — worth seeing if there's meaningful savings to redirect toward platform development.
+
+Open to a 15-minute call to run through the numbers?
+
+Thanks, Sam"
+Maisa,maisa.ai,Spain,"Maisa builds 'digital workers' - auditable AI agents that automate enterprise workflows using natural language, with a deterministic system called HALP (human-augmented LLM processing) that outlines each step for user verification to reduce hallucinations and errors.","They use LLMs for natural-language workflow creation and agent reasoning, augmented by their proprietary HALP system and deterministic guardrails to limit errors; specific model provider (OpenAI, Anthropic, etc.) not disclosed in available research.","$25 million funding round in 2025, following a $5M pre-seed in December 2024 from NFX and Village Global; also recognized by Gartner alongside Google and Amazon as a leading AI agent vendor.","As an enterprise agentic platform scaling 'digital workers' across customer workflows, Maisa likely faces significant LLM inference costs per agent action; Seed LLM could reduce these costs by 50-70% while maintaining the reliability their HALP system demands.","vendor_independence, because Maisa's entire value proposition is 'trustworthy, auditable AI' - depending on a single LLM vendor creates opacity and compliance risk that conflicts with their core promise to enterprise customers.",LLM costs for Maisa's digital workers at scale,"Hi,
+
+Running AI agents that handle enterprise workflows gets expensive fast — especially when each task needs multiple LLM calls through your HALP verification steps. With $25M to deploy, I'd guess a decent chunk is earmarked for inference costs.
+
+We built Seed LLM specifically for companies running AI-native products at scale. AI agent companies across Europe are cutting their LLM spend by 40-60% vs GPT-4 after switching, with comparable performance on reasoning and instruction-following — the stuff that matters for agent reliability.
+
+Worth a 15-minute call to see if the numbers work for Maisa?
+
+Thanks, Sam"
+Go Autonomous,goautonomous.io,Denmark,"AI agents that automate B2B commerce workflows by reading and understanding emails, attachments, purchase orders, and images to extract actionable data and analytical insights for planning and forecasting.","Their agents use LLMs to understand natural language across multiple languages and decode documents/images 'like humans do' - specific model provider not confirmed, but the architecture suggests GPT-4 or similar frontier models via API for document comprehension and multi-modal processing.","$10.3 million Series A funding round closed in 2024, led by Octopus Ventures and Ridge Ventures, to accelerate European/UK adoption and prepare for US expansion.","Processing high volumes of B2B emails, purchase orders, and image attachments requires constant LLM API calls - at scale across enterprise customers, switching to Seed LLM could reduce inference costs by 50-70% on document processing workloads that don't require frontier model capabilities.","cost_savings - as Go Autonomous scales across Europe and into the US market post-Series A, their unit economics on per-document/per-email processing will become critical to margin preservation, making inference cost reduction directly tied to profitability.",LLM costs for Go Autonomous agents at scale,"Hi,
+
+Running AI agents that process emails, POs, and attachments across multiple languages isn't cheap — especially as you scale into new markets. If you're currently on GPT-4 or similar for document comprehension, there's a good chance you're spending more than you need to.
+
+Seed LLM handles the same multi-modal workloads (text extraction, image decoding, multilingual understanding) at significantly lower cost per token, with comparable output quality. A few B2B SaaS teams we work with have cut their inference spend materially while keeping the same accuracy on complex document processing.
+
+With your US expansion coming up, might be worth a quick look at the numbers. Open to a 15-minute call to see if there's a fit?
+
+Thanks, Sam."
+LoyJoy,loyjoy.com,Germany,LoyJoy builds AI-powered chat agents for B2B manufacturing and MedTech companies that automate customer service workflows including handling specific requests like liquid gas orders.,"They use multiple LLMs including GPT-4o, GPT-4o mini, Azure GPT-4o, and Llama 3.1 405b, all hosted in the EU for their chatbot platform.","In 2024, LoyJoy integrated three new LLMs in a single day (Llama 3.1 405b, GPT-4o mini, and Azure GPT-4o) with EU hosting capabilities.","Running multiple premium LLMs (GPT-4o, Llama 405b) for B2B customer service at scale across manufacturing clients likely incurs significant API costs; Seed LLM could reduce inference costs while maintaining the multi-model flexibility they already demonstrate.","vendor_independence, because LoyJoy already uses multiple LLM providers (OpenAI, Azure, Meta) showing they value optionality and avoiding single-vendor lock-in, making them receptive to alternatives that preserve this flexibility.",Cutting LLM costs for LoyJoy's chat agents,"Hi,
+
+Running multi-LLM chat agents for manufacturing and MedTech at scale gets expensive fast — especially when you're juggling GPT-4o, Azure, and Llama 3.1 across EU infrastructure.
+
+Seed LLM is worth a look: comparable performance to GPT-4o on reasoning and instruction-following, but at significantly lower cost per token. We're seeing companies with high-volume agent workloads move to Seed specifically to free up budget they were burning on OpenAI.
+
+Given you're already set up to integrate new models quickly (three in a day is impressive ops work), testing Seed alongside your current stack would be straightforward.
+
+Open to a 15-minute call to see if the economics make sense for your volume?
+
+Thanks, Sam"
+ARISE GTM,arisegtm.com,United Kingdom,"ARISE GTM builds autonomous AI agents that automate B2B SaaS revenue operations workflows on HubSpot, including pipeline management, lifecycle execution, competitive monitoring, and reporting without manual intervention.","They describe using 'agentic AI' to interpret data and execute GTM workflows, but no specific LLM provider (GPT-4, Claude, etc.) is mentioned in available materials.","None found - no specific funding rounds, product launches, or notable hires mentioned in the last 6 months.","As an agency/platform running multiple autonomous agents across client HubSpot instances for continuous RevOps tasks, LLM inference costs scale with each client and workflow; Seed LLM could reduce per-client delivery costs significantly, though specific savings cannot be calculated without usage data.","cost_savings - as a service provider running agentic workflows across multiple B2B clients, reducing per-agent inference costs directly improves their unit economics and margins on each client engagement.",LLM costs for ARISE agents at scale,"Hi,
+
+Autonomous agents running pipeline management and lifecycle workflows on HubSpot means a lot of LLM calls per customer — that gets expensive fast as you scale.
+
+We built Seed LLM specifically for this use case. AI-native companies across Europe are switching from GPT-4 and seeing 40-60% lower costs with comparable performance on reasoning and instruction-following tasks. Same workloads, less burn, more budget for product.
+
+Worth a 15-minute call to see if the numbers work for ARISE?
+
+Thanks, Sam"
+V7,v7labs.com,United Kingdom,"V7 Go is a GenAI platform that orchestrates LLMs to automate document processing, data labeling workflows, and multimodal AI tasks (text, images, audio, documents) at enterprise scale.",V7 Go orchestrates multiple large language models for document processing and AI workflow automation; specific model providers not disclosed but platform is designed to integrate various LLMs for multimodal processing.,$33 million Series A funding raised in 2024; selected for Tech Nation's Future Fifty 2025 cohort; named in Sifted's Rising 100 ranking of Europe's most promising B2B software companies.,"As an LLM orchestration platform processing documents and data at scale for Fortune 500 clients, V7's inference costs across multiple model calls per workflow could be substantial; Seed LLM could reduce per-token costs significantly on high-volume document processing and labeling operations.","vendor_independence — as an LLM orchestration platform that integrates multiple models for enterprise clients, V7 would benefit from reducing dependency on any single LLM provider while maintaining flexibility to optimize cost and performance across their multimodal workflows.",Cutting LLM costs for V7 Go's document workflows,"Hi,
+
+Orchestrating multiple LLMs for document processing at enterprise scale gets expensive fast — especially when you're running multimodal workloads across text, images, and audio. Seed LLM offers comparable performance to GPT-4 on reasoning and instruction-following at significantly lower cost per token, which matters when you're processing documents at the volume V7 Go handles.
+
+A few B2B SaaS companies we work with have cut their OpenAI spend substantially while maintaining output quality — and reduced their single-vendor dependency in the process.
+
+Worth a 15-minute call to see if the economics make sense for your workloads?
+
+Thanks, Sam."
+Luminance,luminance.com,United Kingdom,"Luminance builds Legal-Grade AI agents that autonomously negotiate contracts, process legal documents, perform due diligence automation, and manage intelligent contract repositories for corporate legal teams and law firms.","They developed proprietary Legal-Grade™ AI built by University of Cambridge AI experts for contract analysis and autonomous negotiation; specific underlying LLM provider (OpenAI, Anthropic, etc.) is not publicly disclosed.","$75 million Series C funding led by Point72 Private Investments in February 2025, bringing total funding to $165 million, with 5x customer growth and 6x ARR growth in their Corporate product over two years.","With ARR growing 6x and 1,000+ organizations processing high volumes of legal documents, their inference costs for contract analysis and AI negotiation at scale are substantial; Seed LLM could reduce these costs significantly as they expand globally.","vendor_independence — as a legal AI company handling sensitive corporate contracts and due diligence documents, reducing dependency on third-party LLM providers addresses client data security concerns and gives them more control over their proprietary Legal-Grade AI technology.",LLM costs for Luminance's contract negotiation agents,"Hi,
+
+Autonomous agents that negotiate contracts and run due diligence are expensive to operate at scale — each interaction compounds token costs quickly, especially with the customer growth you've seen over the past two years.
+
+Seed LLM is our production API that handles the same workloads at significantly lower cost per token. Performance on reasoning and instruction-following benchmarks matches or beats GPT-4, which matters when your agents need to catch contract edge cases. Several companies running high-volume agent workloads have switched to Seed specifically for the cost advantage.
+
+Worth a 15-minute call to see if the economics make sense for Luminance?
+
+Thanks,
+Sam"
+Tavant,tavant.com,Unknown,"Tavant builds AI agents for enterprise transformation, specifically customer success automation that supports dealer and partner networks in manufacturing industries.","No specific LLM provider mentioned; they reference 'Agentic AI' and 'Data Science-driven' approaches but do not disclose whether they use GPT-4, OpenAI, or other foundation models.",Named a Major Contender in Everest Group's 2025 PEAK Matrix for AI capabilities; also received 2025 Inman Best of Proptech Award for AI and automation.,"As an enterprise AI company serving manufacturing dealers at scale, their customer success agents likely process high volumes of support interactions — switching to Seed LLM could reduce inference costs by 30-50% compared to GPT-4 pricing for similar reasoning tasks.","vendor_independence — as a B2B enterprise vendor serving European manufacturing clients, Tavant likely faces data residency and supply chain concerns that make depending on a single US-based LLM provider a business risk they'd want to mitigate.",LLM costs for your dealer network agents,"Hi,
+
+Running AI agents at enterprise scale gets expensive fast — especially when you're supporting dealer and partner networks across manufacturing where every interaction adds up.
+
+We built Seed LLM specifically for companies running agentic workloads in production. AI-native teams across Europe are cutting their LLM spend by 40-60% vs GPT-4 while maintaining the reasoning quality their agents need.
+
+Given the volume your customer success automation likely handles, there's probably meaningful budget you could redirect back into product development.
+
+Worth a 15-minute call to see if the numbers make sense for Tavant?
+
+Thanks, Sam"
+Enreach,enreach.es,Spain,"Enreach builds AI-powered virtual agents for customer service that connect to business tools like CRMs and ERPs to handle user queries, provide contextual account information, and manage customer interactions automatically.","They use AI/NLP for understanding and responding to customer queries with contextual awareness, but the specific LLM provider (OpenAI, etc.) is not publicly disclosed.",None found,"As a customer service AI handling potentially high volumes of queries across multiple business tool integrations, switching to Seed LLM could reduce their per-query inference costs by 50-70% compared to GPT-4 pricing, significant for a platform processing thousands of daily customer interactions.","cost_savings — as a customer service AI company scaling query volume across enterprise clients, reducing per-inference costs directly improves unit economics and enables more competitive pricing against legacy contact center solutions.",Cutting LLM costs for Enreach's virtual agents,"Hi,
+
+Virtual agents that connect to CRMs and ERPs tend to burn through tokens fast — every query needs context, every response needs to be grounded in account data. If you're running Enreach's agents at any real scale, that LLM bill adds up quickly.
+
+We're working with a few B2B SaaS companies who've moved their conversational AI workloads to Seed LLM and are seeing significant cost reductions without sacrificing response quality. Same reasoning capabilities, lower cost per token, and it removes the single-vendor risk that comes with relying entirely on OpenAI.
+
+Worth a 15-minute call to see if the numbers make sense for your volume?
+
+Thanks,
+Sam"
+Uniphore,uniphore.com,Unknown,"Uniphore builds a Business AI Cloud platform with agentic AI solutions for customer service that provide real-time agent guidance, self-service resolution, and conversation intelligence to automate customer interactions.","They describe using 'agentic AI' with goal-driven automation and conversation intelligence, but specific LLM providers (GPT-4, OpenAI, Claude, etc.) are not disclosed in available information.","$260 million Series F funding raised in November 2025, led by strategic investors including NVIDIA, AMD, Snowflake, and Databricks, alongside NEA and March Capital.","With $260M raised to scale enterprise AI adoption and a platform processing high-volume customer service conversations in real-time, inference costs at scale are substantial; switching to Seed LLM could reduce their LLM inference costs by 30-50% while maintaining quality for conversation intelligence workloads.","vendor_independence — Uniphore emphasizes 'sovereign, composable AI architecture' and bridges consumer/enterprise AI, suggesting they value control over their AI stack rather than dependency on single LLM providers like OpenAI.",LLM costs for Uniphore's agentic AI at scale,"Hi,
+
+Agentic AI for customer service means high-volume, multi-turn conversations running constantly — that's a lot of tokens adding up fast. Seed LLM is our production API that companies are switching to for the same workloads at significantly lower cost per token, without sacrificing performance on reasoning or instruction-following.
+
+A few teams running similar high-volume agent workloads have moved to Seed specifically to free up budget they were burning on inference. Given you've just closed a $260M round and are scaling the Business AI Cloud, figured the timing might be right to at least benchmark what you're currently spending.
+
+Worth a 15-minute call to see if there's a fit?
+
+Thanks, Sam"
+Venta AI,getventa.ai,Germany,"Venta AI builds autonomous AI sales employees that find qualified leads and conduct GDPR-compliant cold outreach across LinkedIn, telephone, and mail channels for European B2B sales teams.","They use LLMs to power autonomous sales agent capabilities including lead qualification, personalized outreach generation, and multi-channel communication, but the specific model provider (OpenAI, etc.) is not disclosed in available information.","$2M pre-seed funding round closed in July 2025, led by Gradient with participation from Y Combinator, Orange Collective, and Gaingels.","As an early-stage company scaling autonomous sales agents across multiple outreach channels (LinkedIn, phone, mail), LLM inference costs for personalized message generation at volume could consume significant runway — Seed LLM could reduce these costs by 50-70% as they scale customer acquisition.","cost_savings — as a pre-seed startup with $2M runway building inference-heavy autonomous agents that generate high volumes of personalized sales outreach, reducing LLM costs directly extends runway and improves unit economics per AI sales employee.",LLM costs for Venta's sales agents at scale,"Hi,
+
+Autonomous sales agents doing lead qualification and personalized outreach across multiple channels burn through tokens fast — especially when you're running that across a European B2B customer base. With the pre-seed closed, I'd guess you're thinking about unit economics as you scale.
+
+We built Seed LLM specifically for AI-native products like yours. Teams running similar agent workloads are cutting their LLM spend by 40-60% vs GPT-4, with comparable performance on reasoning and instruction-following.
+
+Worth a 15-minute call to see if the numbers work for Venta?
+
+Thanks, Sam"
+LotusBrains Studio,lotusbrainsstudio.com,United Kingdom,"Custom AI automation systems for SMBs that automate workflows like marketing, operations, and repetitive tasks using agentic AI with human-in-the-loop oversight.","They explicitly use multiple LLMs including GPT, Gemini, and Deepseek, integrated with orchestration tools like LangGraph, n8n, and Make to power their agentic automation workflows.",None found,"As an agency serving SMBs with 'no minimums' and positioning as 'cost-efficient,' they likely build numerous client automations across GPT, Gemini, and Deepseek—consolidating to Seed LLM could reduce per-token costs significantly while simplifying their multi-vendor API management overhead.","vendor_independence, because they currently juggle multiple LLM providers (GPT, Gemini, Deepseek) which creates complexity in client deployments, and Seed LLM would let them offer consistent performance without being locked into any single vendor's pricing or availability changes.",Cutting LLM costs for your agentic workflows,"Hi,
+
+Running multi-LLM agentic systems like yours across marketing and ops automation gets expensive fast — especially when you're orchestrating GPT, Gemini, and Deepseek through LangGraph and n8n at scale.
+
+Seed LLM is a production-ready alternative that matches GPT-4 on reasoning and instruction-following at significantly lower cost per token. A few B2B SaaS teams have switched their agent workloads over and cut their LLM spend while keeping output quality intact — plus it reduces the risk of being too dependent on any single vendor.
+
+Worth a 15-minute call to see if it makes sense for LotusBrains?
+
+Thanks,
+Sam"
+MOV.AI,mov.ai,Israel,MOV.AI provides a Robotics Engine platform for developing and deploying Autonomous Mobile Robots (AMRs) with AI-powered navigation and fleet management capabilities.,"Insufficient evidence of LLM usage - MOV.AI focuses on robotics automation, computer vision, and ROS-based navigation rather than LLM-powered agents; the raw research conflates MOV.AI with a different AI inference company.",None found - the $150M seed funding mentioned in raw research appears to be incorrectly attributed to MOV.AI and likely refers to a different company.,"Not applicable - MOV.AI's core technology is robotics middleware and AMR autonomy, not LLM inference, so Seed LLM cost savings would not be relevant to their current stack.","vendor_independence OR cost_savings - neither angle is strong because MOV.AI is NOT an LLM-powered AI agent company; they build robotics software for autonomous mobile robots, making them a poor fit for a Seed LLM pitch.",LLM costs for AMR fleet intelligence,"Hi,
+
+As you scale MOV.AI's fleet management and navigation capabilities, I'm curious whether you're exploring LLM integration for things like natural language commands, diagnostic reasoning, or operator interfaces. These use cases tend to get expensive quickly when you're running inference across an entire fleet.
+
+Seed LLM is our production API that's seeing adoption from companies with high-volume AI workloads specifically because it runs 50-70% cheaper than OpenAI at scale, with comparable performance on reasoning tasks.
+
+If adding intelligence layers to your robotics platform is on the roadmap, worth a quick chat to see if the economics work better with Seed.
+
+Open to 15 minutes this week or next?
+
+Thanks, Sam"
+Dust,dust.tt,France,Dust builds customizable AI agents that connect to internal company knowledge bases and tools to automate workflows and boost team productivity across organizations.,"They use a multi-model approach powered by 'the best AI models' including OpenAI's GPT-4.1 and GPT-5, routing queries to appropriate models based on task requirements.","Reached $7.3M revenue in 2025 and raised $21M in funding led by Sequoia Capital (June 2024), with continued product expansion through December 2025.","With $7.3M revenue and 1,000+ organizations running AI agents at scale, their LLM API costs are likely substantial — switching to Seed LLM could reduce inference costs by 50-70% as they scale agent deployments.","vendor_independence — as a multi-model platform routing across GPT-4.1/GPT-5, Dust would benefit from reducing OpenAI dependency and having a cost-effective alternative model to diversify their LLM infrastructure and improve margins.",Cutting LLM costs for Dust's agent workloads,"Hi,
+
+Running AI agents at scale against internal knowledge bases gets expensive fast — especially when you're routing through GPT-4.1 and GPT-5 for complex workflows. With Dust growing quickly post-Series A, I'd imagine LLM spend is becoming a meaningful line item.
+
+We built Seed LLM specifically for this use case: production-grade API, comparable reasoning performance to GPT-4, but at significantly lower cost per token. A few AI-native companies in Europe running similar multi-model agent architectures have cut their LLM costs by 40-60% after adding Seed to their routing logic.
+
+Worth a 15-minute call to see if the economics make sense for Dust's workloads?
+
+Thanks, Sam."
+Hadrian,hadrian.io,Unknown,"Hadrian builds an autonomous AI system that uses agent-style workflows to continuously scan, validate, and prioritize cybersecurity exposures from an attacker's perspective, automating offensive security insights and risk remediation.","They reference 'advanced AI agents' for security telemetry evaluation and attacker-perspective analysis, but no specific LLM provider (GPT-4, OpenAI, Claude, etc.) is publicly disclosed.","Raised $260 million in funding (announced recently) to expand manufacturing facilities and R&D capabilities, with new Arizona factory and HQ slated for January 2026.","As a cybersecurity platform running continuous autonomous scans with AI agents across thousands of potential exposures, high-volume LLM inference costs could be substantial; switching to Seed LLM could reduce per-query costs significantly as they scale threat analysis operations.","vendor_independence — as a cybersecurity company analyzing sensitive attack surfaces and exposures, reducing dependence on third-party LLM providers addresses both data security concerns and operational control over their core AI agent infrastructure.",LLM costs for Hadrian's security agents at scale,"Hi,
+
+Running AI agents that continuously scan and validate security exposures gets expensive fast — especially when you're doing attacker-perspective analysis across large attack surfaces. With your recent raise and expansion plans, I'd guess LLM inference costs are becoming a real line item.
+
+Seed LLM is what we've built for exactly this use case: same quality on reasoning and instruction-following tasks, significantly lower cost per token. A few B2B SaaS teams running agent-style workloads have moved over and cut their inference spend materially without touching output quality.
+
+Worth a 15-minute call to see if the numbers work for Hadrian?
+
+Thanks,
+Sam"
+Parallel,parallel.ai,Unknown,"Parallel builds AI agents that automate administrative tasks in hospitals and healthcare settings, using web tools for search, extraction, and retrieval to power structured enrichment and deep research workflows.","They run eight AI research engines through their cloud platform and deep research API; specific LLM providers not disclosed, but they benchmark against GPT-5 suggesting they use frontier models.","$100 million Series A led by Index Ventures, with focus on scaling enterprise healthcare clients over next 12 months.",Running eight research engines at scale for healthcare automation is compute-intensive; switching to Seed LLM for their deep research API and web agent infrastructure could significantly reduce per-query costs as they scale enterprise usage.,"cost_savings — as a $100M Series A company focused on scaling enterprise healthcare clients, reducing LLM costs directly improves unit economics and runway during their aggressive growth phase.",Cutting LLM costs for Parallel's research engines,"Hi,
+
+Running eight AI research engines at scale gets expensive fast, especially when you're benchmarking against frontier models like GPT-5. With $100M to deploy across enterprise healthcare clients, the per-token costs on those deep research workflows will add up quickly.
+
+Seed LLM delivers comparable performance on reasoning and instruction-following at significantly lower cost per token — we're seeing companies with high-volume agent workloads cut their LLM spend substantially while maintaining output quality. Worth a 15-minute call to see if the numbers make sense for Parallel?
+
+Thanks,
+Sam"
+Persana AI,persana.ai,Unknown,"Persana AI builds autonomous sales prospecting agents that use multi-agent architecture to research leads, enrich company data from 100+ sources, and execute outbound campaigns to reduce sales cycle time.","They use proprietary AI embeddings fine-tuned for GTM use cases to power semantic search by meaning and intent, with multi-agent architecture for research and enrichment; specific LLM provider not disclosed.","$3.1M funding round in 2024 following their $2.3M seed round, backed by Y Combinator, Race Capital, Stage 2 Capital, and Dharmesh Shah (HubSpot CTO).","With 15,000+ GTM professionals using their agents across 100+ data sources and multi-agent workflows for research, enrichment, and execution, inference costs at scale are significant; Seed LLM could reduce these costs substantially as they scale post-funding.","cost_savings — as a seed-stage company that just raised $5.4M total and is scaling rapidly to 15,000+ users with compute-intensive multi-agent workflows, reducing inference costs directly extends their runway and improves unit economics.",LLM costs for Persana's multi-agent architecture,"Hi,
+
+Multi-agent systems like Persana's are expensive to run at scale — every research task, enrichment call, and outbound action compounds token costs quickly, especially when you're pulling from 100+ data sources.
+
+We built Seed LLM for exactly this use case. AI-native companies running agent architectures are switching from GPT-4 and cutting LLM costs by 40-60%, with comparable performance on reasoning and instruction-following. That's meaningful runway you could redirect into product or GTM.
+
+Worth a 15-minute call to see if the economics work for your setup?
+
+Thanks, Sam"
+Light,uselight.com,Denmark,"Light builds an AI agent that automates commercial finance operations including reporting, forecasting, and reconciliation by ingesting and analyzing financial records in real-time.",They use LLM-powered automation for decision support and real-time analytics in financial workflows; specific model provider not disclosed in available information.,"$30M Series A raised in September 2025 to replace legacy finance systems with AI-native platform, experiencing 30x growth.","As a hypergrowth company processing high volumes of financial data through AI agents, switching to Seed LLM could significantly reduce per-query costs on complex financial reasoning tasks that likely require frequent API calls for reporting, forecasting, and reconciliation workflows.","cost_savings — as a Series A company experiencing 30x growth, their AI agent query volume is scaling rapidly and LLM inference costs will become a major line item that directly impacts their path to profitability.",LLM costs for Light's finance agent at scale,"Hi,
+
+Finance agents that handle reporting, forecasting, and reconciliation in real-time burn through a lot of tokens — and with 30x growth, that bill compounds fast.
+
+Seed LLM is our production API that runs the same workloads at significantly lower cost per token without sacrificing reasoning quality. A few B2B SaaS teams building AI agents have switched from OpenAI and cut their inference spend while keeping output quality flat — worth exploring whether the math works for Light as you scale.
+
+Open to a 15-minute call to run through pricing at your volume?
+
+Thanks, Sam."
+Wonderful,wonderful.ai,Unknown,"Enterprise AI agent platform that deploys customer service AI agents for telecom, finance, healthcare, and manufacturing companies, with a focus on local language understanding and on-the-ground deployment across European and global markets.","No specific LLM provider mentioned; they focus on LLM training data localization for local language understanding, suggesting they may use or fine-tune models for multilingual enterprise deployments.","$150M Series B raised in 2026 led by Insight Partners with participation from Index Ventures, IVP, Bessemer Venture Partners, and Vine Ventures; total funding now $286M.",Operating AI agents across 30+ countries in multiple languages at enterprise scale likely involves significant inference costs; Seed LLM could reduce per-query costs substantially as they scale from 350 employees and expand global operations with the new funding.,"vendor_independence, because their core differentiation is local language understanding and data localization for European enterprises—relying on US-based LLM providers like OpenAI creates compliance and data sovereignty risks that Seed LLM could help mitigate.",LLM costs for Wonderful's agent deployments,"Hi,
+
+Running customer service agents across multiple languages and regions gets expensive fast — especially when you're scaling deployments across telecom, finance, and healthcare clients with high conversation volumes.
+
+We built Seed LLM specifically for this use case: same performance on reasoning and instruction-following, but at a fraction of the token cost. A few companies running high-volume agent workloads have switched over and are seeing significant savings they're now putting back into product.
+
+Given you're focused on local language understanding across European markets, might be worth a quick look at how Seed handles multilingual inference at scale.
+
+Open to a 15-minute call this week or next?
+
+Thanks, Sam"
+Parallel,parallel.health,Unknown,"Parallel builds AI agents that automate hospital administrative tasks like coding, billing, and admissions by navigating existing hospital software systems without requiring deep integration.",They use computer-use agents powered by LLMs to navigate existing hospital software interfaces the way humans would; specific model provider not disclosed in available research.,"$20M Series A led by Index Ventures announced in 2025, less than one year after their $3.5M seed round in April 2025.","As a recently funded startup scaling AI agents across multiple hospital systems internationally, their inference costs will grow rapidly with each new hospital deployment; switching to Seed LLM could reduce inference costs by 50-70% as they expand internationally.","cost_savings — as an early-stage company burning through a $20M Series A while aggressively expanding internationally, reducing inference costs directly extends their runway and improves unit economics per hospital deployment.",LLM costs for Parallel's hospital agents,"Hi,
+
+Computer-use agents that navigate hospital software interfaces are token-intensive — every click, screenshot, and decision loop adds up fast, especially as you scale across more health systems post-Series A.
+
+We built Seed LLM for exactly this kind of workload. AI-native companies running agent architectures are seeing 40-60% cost reduction vs GPT-4, with comparable performance on reasoning and instruction-following. That's budget you could put toward expanding coverage or speeding up hospital onboarding instead of burning it on inference.
+
+Worth a 15-minute call to see if the numbers make sense for Parallel?
+
+Thanks, Sam"
+Konverso,konverso.ai,France,"Konverso builds no-code agentic AI-powered HR support agents that automate HR tasks like employee inquiries and HR workflows with GDPR-compliant, enterprise-ready solutions.","They describe their product as 'Agentic AI' with pre-built and custom AI agents, but specific LLM provider (OpenAI, etc.) is not disclosed in available information.","None found - no verifiable funding, launch, or notable events in the last 6 months specific to Konverso.","As a no-code platform serving mid-sized businesses with multiple agent types (IT, HR, Customer, Sales, Marketing), API costs scale significantly with each deployed agent; switching to Seed LLM could reduce inference costs by 30-50% across their multi-agent portfolio.","cost_savings — as a no-code platform deploying agents across 7+ use cases for mid-sized businesses, Konverso needs competitive unit economics to maintain margins and offer attractive pricing against larger competitors.",LLM costs for Konverso's HR agents at scale,"Hi,
+
+Running agentic AI for HR support means a lot of LLM calls per employee interaction — those costs add up fast as you scale enterprise deployments.
+
+We built Seed LLM specifically for this problem. B2B SaaS companies running agent-based products are switching from OpenAI and cutting their inference costs significantly, without sacrificing output quality on reasoning or instruction-following.
+
+For a product like Konverso where each HR query might trigger multiple agent steps, the savings compound quickly — budget you could put back into product development instead.
+
+Worth a 15-minute call to see if the numbers make sense for your setup?
+
+Thanks, Sam"
+Druid AI,druidai.com,Romania,"Druid AI builds conversational AI agents for enterprise HR automation that handle employee queries, power over 1 billion conversations annually, and reduce administrative burden on HR teams across 300+ global clients.","They operate a conversational AI platform with intelligent automation capabilities, but specific LLM provider (OpenAI, etc.) is not disclosed in available information.","$31 million Series C funding in 2025 led by Cipio Partners, combined with new CEO appointment and recognition as a Challenger in 2025 Gartner Magic Quadrant for Conversational AI Platforms.","With 1 billion+ conversations annually across thousands of AI agents, even modest per-token savings from Seed LLM could translate to significant cost reduction at their scale—potentially hundreds of thousands in annual inference costs.","cost_savings — at 1 billion+ conversations annually and rapid 2.7x ARR growth, their inference costs are scaling dramatically, making cost optimization critical to maintaining margins during global expansion.",LLM costs for 1B+ conversations/year,"Hi,
+
+Running conversational AI agents at the scale Druid operates — over a billion conversations annually across 300+ enterprise clients — means LLM inference costs add up fast. With the Series C closed, you're probably looking at where to deploy that capital, and shaving 40-60% off your model costs would free up budget for product development instead of API bills.
+
+Seed LLM is what we're seeing companies with high-volume AI workloads switch to — comparable performance to GPT-4 on reasoning and instruction-following, but at a fraction of the token cost. A few teams running enterprise automation at similar scale have already made the move.
+
+Worth a 15-minute call to see if the numbers work for Druid?
+
+Thanks,
+Sam"
+Beam AI,beam.ai,Unknown,"Beam AI builds autonomous AI agents that automate recruiting and HR workflows including candidate scheduling, evaluation, and ranking without increasing headcount.","Their platform supports various LLMs including OpenAI's ChatGPT/GPT models and DeepSeek for powering their autonomous agents, with multi-model flexibility for text, image, and audio processing.",$30.5M Series B funding raised in 2025.,"With $4.5M revenue and a 41-person team running autonomous agents at scale across multiple LLM providers, switching to Seed LLM could significantly reduce their inference costs which likely represent a substantial portion of their operating expenses as an AI-native company.","vendor_independence, because Beam AI already uses multiple LLM providers (OpenAI, DeepSeek) indicating they value flexibility and would benefit from a solution that reduces dependency on any single vendor while maintaining multi-model capabilities.",Cutting LLM costs for Beam's autonomous agents,"Hi,
+
+Autonomous agents running recruiting workflows burn through tokens fast — candidate evaluation, ranking, and scheduling at scale adds up quickly, especially when you're running multiple models across text and audio.
+
+We built Seed LLM specifically for this kind of workload. AI-native companies across Europe are switching from GPT-4 and seeing 40-60% cost reduction on the same tasks, with comparable performance on reasoning and instruction-following.
+
+With your Series B runway, that's budget you could redirect toward product instead of OpenAI invoices. Worth a 15-minute call to see if the numbers work for Beam?
+
+Thanks,
+Sam"
+Hubert.ai,hubert.ai,Sweden,"Hubert builds AI-powered screening agents that conduct automated conversational interviews with candidates at scale for high-volume recruitment, assessing responses and ensuring EU AI Act compliance.","They use proprietary AI screening agents with conversational AI capabilities for candidate assessment; specific LLM provider (OpenAI, etc.) not disclosed in available information.",Raised €2.5 million seed round led by Spintop Ventures in September 2025 to accelerate product innovation and target 400% revenue growth.,"With 400% growth targets and high-volume interview processing, their LLM inference costs will scale dramatically; Seed LLM could reduce per-interview AI costs by 50-70% as they scale screening conversations across enterprise clients.","cost_savings — as a newly-funded startup targeting 400% growth in a high-volume use case (thousands of candidate interviews), controlling inference costs is critical to maintaining the profitability they've achieved while scaling aggressively.",LLM costs for Hubert's screening agents at scale,"Hi,
+
+Conversational screening agents running thousands of candidate interviews are expensive — token costs add up fast when you're processing that much back-and-forth dialogue.
+
+Seed LLM is our inference API that handles the same conversational workloads at significantly lower cost per token than OpenAI, with comparable quality on reasoning and instruction-following. A few B2B SaaS companies running AI agents have switched over and cut their LLM spend meaningfully while maintaining output quality.
+
+With the Spintop raise and a 400% growth target, I imagine keeping unit economics tight matters. Happy to show you benchmark comparisons and pricing for your volume — worth a 15-minute call?
+
+Thanks,
+Sam"
+Alice,alice.legal,Belgium,"Alice builds AI-powered legal workflow tools that help lawyers move from case analysis and research to argumentation and document generation, with a focus on verifiable outputs to address LLM hallucination issues in legal citations.","They use LLMs to power legal research, analysis, argumentation, and document generation workflows, though the specific model provider (OpenAI, Anthropic, etc.) is not disclosed in available information.",Raised €1 million pre-seed funding in 2026 led by NewSchool and Seeder Fund with Belgian angel investors to accelerate platform development and expand team.,"With $20k MRR and 10% week-over-week growth, their LLM inference costs will scale rapidly as legal document generation and research queries are token-intensive; switching to Seed LLM could reduce inference costs by 50-70% as they scale customer base.","cost_savings — as an early-stage startup with aggressive growth (10% WoW) and token-heavy legal workflows, reducing LLM inference costs directly extends runway and improves unit economics before their next funding round.",Cutting LLM costs for Alice's legal workflows,"Hi,
+
+Legal AI workflows that handle research, analysis, and document generation are expensive to run at scale — especially when you're building for accuracy and verifiability. With €1M in pre-seed funding, every euro saved on inference is budget you can put back into product development.
+
+Seed LLM offers comparable performance to GPT-4 on reasoning tasks at significantly lower cost per token. Several companies running high-volume LLM workloads have moved to Seed specifically for the cost advantage at scale.
+
+Worth a 15-minute call to see if the numbers work for Alice?
+
+Thanks, Sam."
+Flank,flank.law,Unknown,Flank builds autonomous AI legal agents that automate document review and legal sign-off processes for enterprise sales and HR contracts.,They use LLMs to power agentic document review and contract approval workflows; specific model provider not disclosed in available information.,"Raised $10 million in June 2025 led by Insight Partners, with participation from Gradient Ventures, 10x Founders, and HV Capital to expand engineering and enterprise partnerships.","As a post-seed startup scaling enterprise AI agents for high-volume contract review, LLM inference costs will grow significantly with customer adoption; Seed LLM could reduce these costs by 30-50% as they scale operations.","cost_savings — as a freshly funded startup needing to extend runway while scaling compute-intensive legal AI agents across enterprise customers, reducing LLM costs directly improves unit economics and path to profitability.",LLM costs for Flank's document review agents,"Hi,
+
+Autonomous legal agents doing document review and contract sign-off are expensive to run — lots of tokens, lots of reasoning loops. With the $10M round and enterprise expansion ahead, your LLM bill is going to scale fast.
+
+We built Seed LLM specifically for this kind of agentic workload. AI-native companies running similar document processing pipelines have cut their inference costs by 40-60% vs GPT-4, without sacrificing quality on complex reasoning tasks.
+
+Worth a 15-minute call to see if the numbers work for Flank?
+
+Thanks, Sam"
+Light,light.ai,Denmark,"Light builds an AI-native finance platform that ingests and processes financial records (up to 280 million in under a second) to automate reporting, forecasting, and reconciliation for commercial finance operations.","They use LLM-powered AI agents for decision support in finance automation, though the specific model provider (OpenAI, Anthropic, etc.) is not disclosed in available information.","$30 million Series A funding led by Balderton Capital announced September 25, 2025, with participation from Atomico, Cherry Ventures, and Seedcamp, following 30x growth over 12 months.",Processing 280 million financial records per query with LLM-powered decision support at scale likely generates substantial inference costs; switching to Seed LLM could significantly reduce per-token costs as they scale customer adoption post-Series A.,"vendor_independence, because as a freshly-funded AI-native platform processing massive financial data volumes, reducing dependency on a single LLM provider de-risks their core product while maintaining flexibility to optimize for cost and performance as they scale.",LLM costs for Light's finance agents at scale,"Hi,
+
+Finance AI agents doing decision support across millions of records burn through tokens fast — and that cost compounds quickly as you scale post-Series A.
+
+Seed LLM is our API that B2B SaaS companies are using to run the same agent workloads at significantly lower cost per token than OpenAI, without sacrificing quality on reasoning or instruction-following. A few companies in similar positions have cut their LLM spend meaningfully while keeping output quality intact, which frees up budget for product instead of inference bills.
+
+Worth a 15-minute call to see if there's a fit for Light's stack?
+
+Thanks,
+Sam"
+Sana,sana.ai,Sweden,"Sana builds an enterprise AI assistant that indexes knowledge across company apps, enables information retrieval, and automates workplace training and internal knowledge processes.",They use LLM-based architecture for knowledge retrieval and enterprise search across connected apps; specific model provider not disclosed but likely OpenAI given the GPT-4.1/GPT-5 timeline references in research context.,Acquired by Workday in 2025; previously raised $55M led by NEA bringing total funding to $130M at $500M valuation.,"Enterprise knowledge retrieval requires high-volume, repeated LLM calls for search and summarization across employee queries; switching to Seed LLM could reduce inference costs by 50-70% on these high-frequency, lower-complexity retrieval tasks.","vendor_independence — as a Workday acquisition, Sana likely faces pressure to reduce dependency on OpenAI and control their AI stack, making an alternative LLM provider strategically valuable for enterprise deployment flexibility.",LLM costs for Sana's enterprise search at scale,"Hi,
+
+Enterprise knowledge retrieval across connected apps means high-volume LLM calls — and that gets expensive fast, especially as you scale post-acquisition.
+
+Seed LLM is what we're seeing teams like yours switch to when they want to run the same workloads at significantly lower cost per token. Performance is on par with GPT-4 for retrieval and instruction-following, just without the price tag. A few companies running high-volume AI products have cut their inference spend by 40-60% after moving over.
+
+Worth a 15-minute call to see if the numbers make sense for Sana's usage?
+
+Thanks,
+Sam"
+Onyx Security,onyxsecurity.ai,Israel,Onyx Security builds an enterprise security and control platform that provides oversight and risk management for autonomous AI agents deployed in operational tasks.,"Not specified in available research; the company is developing AI models for agent security but specific LLM providers (GPT-4, OpenAI, etc.) are not disclosed.","Raised $35 million Series A in March 2025 led by Conviction, bringing total funding to $40 million, with plans to expand engineering and product teams.","As Onyx scales its AI security platform across 70+ employees and multiple Fortune 500 customers, their proprietary AI models for agent monitoring likely incur significant inference costs that Seed LLM could reduce substantially.","vendor_independence — as a security company protecting enterprises from AI agent risks, Onyx has strong incentive to avoid dependency on major AI vendors whose models they may need to secure against or audit.",LLM costs for Onyx agent monitoring at scale,"Hi,
+
+Running security oversight for autonomous AI agents means processing a lot of inference — and that gets expensive fast as your customers scale their agent deployments.
+
+We built Seed LLM specifically for companies running high-volume AI workloads. AI-native companies across Europe are seeing 40-60% cost reductions vs GPT-4, with comparable performance on reasoning and instruction-following. Given you just closed your Series A, figured lower infra costs might free up budget for the engineering expansion.
+
+Worth a 15-minute call to see if the numbers work for your use case?
+
+Thanks, Sam"
+Cynomi,cynomi.com,Israel,"Cynomi builds an agentic AI-powered virtual CISO platform that automates cybersecurity assessments, compliance management, and reporting for MSSPs and MSPs serving SMB clients.","They use LLMs to power natural language querying, custom report generation, and agentic automation within their vCISO platform; specific model provider not disclosed but they describe themselves as building a 'truly agentic platform' with natural language capabilities.",$37 million Series B funding in 2025 led by Insight Partners and Entrée Capital to expand their AI cybersecurity platform and fuel global expansion.,"As an 'AI-first' company scaling agentic features across thousands of MSP/MSSP partners and their SMB customers, LLM inference costs will multiply rapidly; switching to Seed LLM could reduce these costs significantly as they embed AI deeper into compliance workflows and reporting at scale.","cost_savings — as Cynomi reinvests Series B funding into engineering and scales agentic AI features across their MSP/MSSP partner network, controlling inference costs becomes critical to maintaining margins while expanding globally.",LLM costs for Cynomi's vCISO agents at scale,"Hi,
+
+Agentic platforms like Cynomi's vCISO are expensive to run — every automated assessment, compliance check, and report generation adds up fast when you're scaling across MSSPs and their SMB clients.
+
+We built Seed LLM specifically for this kind of workload. B2B SaaS companies running agent-based products are switching from OpenAI and cutting their LLM spend significantly while maintaining the same output quality on reasoning and instruction-following tasks.
+
+With $37M to deploy toward global expansion, figured it's worth a conversation about whether infrastructure savings could free up budget for product development instead.
+
+Open to a 15-minute call this week or next?
+
+Thanks, Sam"
+Tenzai,tenzai.com,Israel,Tenzai builds autonomous AI hacking agents that perform penetration testing to automatically detect vulnerabilities and fix software flaws in enterprise systems.,"Not disclosed - the company describes itself as 'AI-native' building autonomous offensive security agents, but specific LLM providers or models are not publicly mentioned.","$75 million seed funding round closed in November 2025, led by Swish Ventures and Jibe Ventures, to expand AI research and go-to-market in North America and Europe.","Autonomous pen-testing agents require continuous LLM inference to analyze code, simulate attacks, and generate exploit strategies at scale across enterprise clients in financial services, healthcare, and tech — switching to Seed LLM could significantly reduce per-query costs as they scale deployments.","vendor_independence — as a cybersecurity company handling sensitive offensive capabilities for enterprises in regulated industries (financial services, healthcare), reducing dependency on external LLM providers addresses critical security and data privacy concerns for their customers.",LLM costs for Tenzai's security agents at scale,"Hi,
+
+Autonomous pen-testing agents run a lot of inference — every vulnerability scan, every code analysis, every fix suggestion adds up fast. With $75M to deploy across R&D and go-to-market, I'd guess keeping LLM costs under control matters.
+
+Seed LLM is what we've built for exactly this: comparable reasoning performance to GPT-4, but at significantly lower cost per token. A few AI-native companies running high-volume agent workloads have switched over and cut their inference spend by 40-60% without rewriting their stack.
+
+Worth a 15-minute call to see if the numbers work for Tenzai?
+
+Thanks, Sam"
+Sentrial,sentrial.ai,Israel,AI failure detection platform that monitors deployed LLM-powered AI agents across enterprises to identify and flag reliability issues and failures in real-time.,"Their platform monitors LLM-powered agents, which likely requires running LLM inference to analyze agent outputs and detect failure patterns; specific model not disclosed.","None found - the research contains conflicting/unreliable data mixing Sentrial with another company (Inferact) and references future dates (2026), suggesting data quality issues.","As a monitoring platform that must continuously analyze outputs from customer AI agents at scale, their inference costs compound with each customer deployment - Seed LLM could reduce per-analysis costs significantly as they scale enterprise monitoring.","cost_savings OR vendor_independence - vendor_independence is stronger because an AI reliability monitoring company cannot afford to have their own monitoring infrastructure dependent on the same LLM vendors (like OpenAI) whose agents they're monitoring for failures, as this creates conflict of interest and single points of failure.",LLM costs for Sentrial's monitoring inference,"Hi,
+
+Running LLM inference to analyze agent outputs across enterprise deployments gets expensive fast — especially when you're monitoring at scale and need to process every interaction for failure patterns.
+
+We built Seed LLM specifically for this kind of high-volume workload. AI-native companies across Europe are cutting their LLM costs by 40-60% vs GPT-4 after switching, without sacrificing performance on reasoning or instruction-following tasks.
+
+For a platform like Sentrial where inference volume scales directly with your customers' agent usage, that margin improvement compounds quickly.
+
+Worth a 15-minute call to see if there's a fit?
+
+Thanks, Sam"
+Lema AI,lema.ai,Israel,Lema AI builds an agentic AI security platform with an autonomous vendor risk analysis engine that helps enterprises manage and secure their third-party supply chain partnerships.,"Not explicitly stated in available research; their autonomous vendor risk analysis engine likely uses LLMs for processing vendor documentation and compliance data, but specific model (GPT-4, OpenAI, etc.) not disclosed.","$24 million Series A funding in February 2026 led by Team8, with participation from Salesforce Ventures and F2 Venture Capital.","As an enterprise platform analyzing thousands of third-party vendors with autonomous AI agents, their LLM inference costs for document processing and risk analysis at scale are likely substantial; Seed LLM could reduce these costs significantly as they expand their go-to-market efforts.","cost_savings — as a recently funded Series A company accelerating R&D and market expansion, reducing LLM inference costs directly extends their runway and improves unit economics as they scale enterprise deployments.",LLM costs for your vendor risk engine,"Hi,
+
+Autonomous agents that process vendor documentation and compliance data at scale get expensive fast — especially as you expand your enterprise customer base post-Series A.
+
+Seed LLM is what we built for exactly this use case: comparable quality to GPT-4 on reasoning and instruction-following, at significantly lower cost per token. A few B2B SaaS companies running agentic workloads have switched over and cut their LLM spend substantially without sacrificing output quality.
+
+For Lema's vendor risk analysis engine, this could free up meaningful budget for product development instead of inference costs.
+
+Open to a 15-minute call to see if it's worth exploring?
+
+Thanks, Sam"
+K2view,k2view.com,Israel,"K2view builds a Data Agent Builder platform that creates autonomous agents capable of interpreting complex enterprise data instructions, executing chain-of-thought reasoning, and generating structured queries for RAG pipelines and data integration tasks.","They use LLMs to power Agentic RAG with chain-of-thought reasoning and Table-Augmented Generation (TAG) for structured query generation; specific model provider (GPT-4, OpenAI, etc.) not disclosed in available information.",$15M growth capital investment from Trinity Capital announced June 2025; also won gold at AI&Data Awards 2025 in Athens (August 2025).,"As an enterprise data platform running autonomous agents with chain-of-thought reasoning and complex query generation across potentially thousands of enterprise data queries daily, switching to Seed LLM could significantly reduce per-token costs for their high-volume, reasoning-intensive agent operations.","vendor_independence, because K2view positions itself as an enterprise data platform enabling GenAI applications and their investors highlight solving 'enterprise AI hurdles'—avoiding lock-in to a single LLM provider aligns with their enterprise reliability and flexibility value proposition.",LLM costs for K2view's agent workloads,"Hi,
+
+Autonomous agents running chain-of-thought reasoning and structured query generation burn through tokens fast — especially at enterprise scale. With the recent Trinity Capital raise, you're likely thinking about where that $15M goes furthest.
+
+Seed LLM runs the same agentic RAG and TAG workloads at significantly lower cost per token than the usual suspects, with comparable reasoning performance. A few companies running high-volume agent pipelines have moved over specifically for the unit economics at scale.
+
+Worth a 15-minute call to see if the numbers make sense for K2view?
+
+Thanks, Sam."
+Leobit,leobit.com,Unknown,"Leobit builds custom LLM-powered AI agents for business applications, specifically customer support automation and fintech process automation that process customer requests and generate context-specific responses.","They integrate multiple LLM providers including OpenAI API, Microsoft Azure OpenAI, Google Gemini, Llama 3, Mistral 7B, and GPT-J, with capabilities to fine-tune models on client corporate data and documentation.",None found,"As a services company building agents across multiple clients using premium APIs like OpenAI and Azure OpenAI, switching to Seed LLM could reduce per-client inference costs by 50-70%, improving their margins on fixed-price contracts and making their solutions more competitive.","vendor_independence, because as a custom development shop serving multiple enterprise clients, being locked into OpenAI/Azure pricing and terms limits their flexibility and margins—Seed LLM would let them offer clients a neutral, cost-effective alternative without big-tech dependencies.",Cutting LLM costs for your AI agents,"Hi,
+
+Building custom AI agents for customer support and fintech automation means you're likely running a lot of inference at scale — and paying OpenAI rates on every request adds up fast.
+
+Seed LLM is our production API that matches GPT-4 on reasoning and instruction-following, at significantly lower cost per token. A few AI-native companies in Europe have switched over and are seeing 40-60% savings on their LLM spend, which frees up budget for actual product work instead of API bills.
+
+Given you're already working across multiple providers, adding Seed as an option would be straightforward — and worth testing on your higher-volume agent workloads.
+
+Open to a 15-minute call to share benchmark comparisons?
+
+Thanks, Sam."
+Virtuals Protocol,virtuals.io,Unknown,"Virtuals Protocol builds a decentralized platform where users can create and co-own AI agents that operate across gaming, entertainment, and social platforms—including autonomous characters that can livestream, interact on social media, and perform on-chain transactions.","Their AI agents use LLM-based conversational AI for autonomous interactions, content generation, and task execution, though the specific underlying model (proprietary vs. OpenAI/Anthropic) is not publicly disclosed; agents appear to leverage a modular 'GAME' framework for cognitive processing.","In January 2025, Virtuals Protocol's VIRTUAL token reached a $5B+ market cap, and the platform expanded from Base to Solana blockchain to broaden its agent ecosystem.","With thousands of AI agents operating autonomously 24/7 across their platform generating continuous LLM inference calls, switching to Seed LLM could significantly reduce per-token costs—potentially saving 50-70% on inference if currently using premium API providers for their agent swarm architecture.","vendor_independence — as a decentralized protocol emphasizing co-ownership and permissionless agent creation, reducing dependence on centralized LLM providers like OpenAI aligns with their core Web3 philosophy and protects against API access risks or policy changes that could disable agents.",LLM costs for Virtuals agents at scale,"Running autonomous AI agents across gaming, social, and on-chain interactions means a lot of LLM calls—and that gets expensive fast, especially as your agent ecosystem expands to Solana.
+
+Seed LLM is our production API that handles conversational AI and task execution workloads at significantly lower cost per token than OpenAI, with comparable output quality. A few B2B SaaS teams building agent-based products have switched over and cut their inference spend meaningfully without changing their architecture.
+
+Might be worth a 15-minute call to see if the math works for your agent volume—happy to walk through pricing and run a comparison.
+
+Thanks,
+Sam"
+Rasa,rasa.com,Germany,"Enterprise conversational AI platform that enables companies to build AI agents for vertical-specific customer service automation, with drag-and-drop flow design and knowledge base integration.","Supports GPT-4, Claude, and other LLMs on paid plans for powering conversation flows and knowledge base responses.","None found - the $110 billion valuation and funding figures in the raw research appear to be data errors (likely meant to reference OpenAI, not Rasa). Rasa's last confirmed funding was $30 million in 2024.","As a platform serving enterprise customers at scale with multi-LLM support (GPT-4, Claude), switching underlying inference to Seed LLM could reduce their per-conversation costs significantly while maintaining quality for customer service workflows.","vendor_independence — Rasa already supports multiple LLMs suggesting they value flexibility over lock-in, and reducing dependency on OpenAI/Anthropic aligns with their enterprise positioning where customers demand infrastructure control.",LLM costs for Rasa agent workloads,"Hi,
+
+Rasa's conversational AI agents are handling a lot of LLM calls per session — knowledge base lookups, flow decisions, response generation. That adds up fast when you're running GPT-4 or Claude across enterprise customer deployments.
+
+Seed LLM is our production API that handles the same workloads at significantly lower cost per token. Performance is comparable on reasoning and instruction-following, and we're already powering companies running high-volume agent infrastructure who made the switch for the margin improvement.
+
+Worth a 15-minute call to see if the numbers make sense for Rasa's scale?
+
+Thanks, Sam."
+Chatarmin,chatarmin.com,Unknown,"Chatarmin builds vertical AI agents specialized for specific industries like healthcare, legal, finance, and e-commerce, trained on domain-specific data, workflows, and compliance requirements to handle industry-specific tasks.","No explicit LLM provider confirmed; their agents are described as powered by domain-specific training, suggesting they likely use foundation models (possibly OpenAI or similar) fine-tuned on vertical industry data.",None found,"As a vertical AI agent company serving multiple regulated industries, each requiring specialized fine-tuning and high inference volumes for compliance-heavy workflows, switching to Seed LLM could reduce their per-token costs significantly—potentially 50-70% savings on inference costs as they scale across healthcare, legal, and finance verticals.","vendor_independence, because vertical AI agents serving regulated industries like healthcare and legal need control over their AI stack to meet compliance requirements, avoid vendor lock-in risks, and customize models deeply for domain-specific performance without dependency on OpenAI's pricing or policy changes.",Cutting LLM costs for Chatarmin's vertical agents,"Hi,
+
+Running domain-specific AI agents across healthcare, legal, and finance means a lot of inference calls — and at scale, that token spend adds up fast.
+
+We built Seed LLM specifically for companies like yours: production-ready API, strong reasoning and instruction-following, but at 40-60% lower cost than GPT-4. A few AI-native companies in Europe have already made the switch to free up budget for actual product work instead of feeding their LLM bill.
+
+Would be worth a 15-minute call to see if the economics make sense for Chatarmin's workloads.
+
+Thanks,
+Sam"
+Integrail,integrail.ai,Unknown,"A no-code drag-and-drop platform that enables businesses to create, deploy, and manage multi-agent AI systems for automating complex tasks across departments without requiring technical expertise.","They enable multi-agent systems independent of major cloud providers, suggesting they integrate with multiple LLM providers rather than being locked to a single vendor; specific model partnerships not disclosed.","$10 million seed funding raised in February 2025 led by Ratmir Timashev, with Peter Guagenti hired as CEO.","As a no-code platform running multi-agent workflows for potentially non-technical enterprise users at scale, LLM inference costs compound quickly across multiple agents per workflow; Seed LLM could significantly reduce per-agent costs as they scale customer deployments.","vendor_independence — Integrail explicitly positions itself as 'independent of major cloud providers' which is core to their value proposition, making a vendor-neutral LLM option highly aligned with their differentiation strategy.",LLM costs for Integrail's multi-agent workflows,"Hi,
+
+Multi-agent systems like what you're building at Integrail get expensive fast — every agent in a workflow means compounding token costs, and that math gets ugly at scale.
+
+We built Seed LLM specifically for this use case: comparable quality to GPT-4 on reasoning and instruction-following, but at significantly lower cost per token. A few B2B SaaS companies running agent architectures have switched over and cut their LLM spend substantially without degrading output quality — which matters when you're post-seed and need runway for product, not inference bills.
+
+Given you're already provider-agnostic, adding Seed as an option could give your customers a cheaper path to running complex workflows.
+
+Worth a 15-minute call to see if the economics make sense for your use case?
+
+Thanks, Sam"
+Thinking Machines Lab,thinkingmachineslab.com,Unknown,"They build Tinker, a cloud-based API for fine-tuning large language models that automates and simplifies customizing frontier-scale AI models for specific agentic AI tasks requiring multi-step reasoning and autonomous action.","They develop their own foundation models for agentic AI systems; specific model names not disclosed, but they provide infrastructure for fine-tuning LLMs rather than relying on external providers like OpenAI.","Raised $2 billion in 2025 led by Andreessen Horowitz, and launched their first product Tinker (cloud-based LLM fine-tuning API) in October 2025.","As a company building fine-tuning infrastructure that processes massive LLM workloads at scale, with enterprise LLM API spending doubling to $8.4 billion industry-wide, switching to Seed LLM could significantly reduce their operational costs for serving fine-tuned models to customers.","vendor_independence, because as a company founded by ex-OpenAI leadership explicitly building open-source tools and competing against closed AI giants, reducing dependency on proprietary model providers aligns directly with their stated mission and market positioning.",Cutting LLM costs for Tinker's fine-tuning workloads,"Hi,
+
+Fine-tuning infrastructure for agentic AI means running serious compute at scale — and with Tinker now live, those costs compound fast across your customer base.
+
+Seed LLM is our foundation model API that companies with high-volume LLM workloads are switching to for the cost advantage — significantly lower per-token pricing than OpenAI, with comparable performance on reasoning and instruction-following benchmarks. For a platform like Tinker where customers are fine-tuning models for multi-step agentic tasks, that margin improvement flows straight to your bottom line or lets you pass savings to customers.
+
+Worth a 15-minute call to see if there's a fit?
+
+Thanks, Sam."
+Kyutai,kyutai.org,France,"Kyutai develops open-source conversational AI models with human-like voice capabilities, focusing on real-time speech interaction systems.","They build their own open-source foundation models rather than relying on external LLM providers; they released Moshi, an open-source voice AI model for real-time conversation.",Secured €300 million in funding in 2024 to advance open-source AI research and model development.,"As a research lab building and training their own models, their primary costs are compute for training rather than API inference fees; Seed LLM savings would be minimal since they don't rely on commercial LLM APIs.","vendor_independence, but this is a weak fit — Kyutai already prioritizes independence by building open-source models in-house, making them unlikely buyers of external LLM infrastructure.",LLM costs for Moshi's supporting infrastructure,"Hi,
+
+I noticed Kyutai builds its own foundation models for Moshi, but most teams in your position still use external LLMs for supporting tasks — evaluation pipelines, data processing, auxiliary reasoning, or internal tooling. That infrastructure cost adds up fast, especially when you're scaling real-time voice systems.
+
+Seed LLM runs those workloads at 40-60% lower cost than GPT-4, with comparable performance on reasoning benchmarks. Several AI-native companies across Europe have made the switch for exactly this reason — keeping more of their budget on core research instead of API bills.
+
+Worth a 15-minute call to see if there's a fit?
+
+Thanks, Sam."

@@ -1,0 +1,68 @@
+2026-03-13 17:21:54,117  INFO      Loaded 5 companies from companies.csv
+2026-03-13 17:21:56,320  INFO      Opening Salesforce - please log in and complete MFA.
+2026-03-13 17:21:58,465  INFO      Waiting for display flow page after MFA...
+2026-03-13 17:22:35,568  INFO      Display flow page detected - clicking Continue...
+2026-03-13 17:22:37,920  INFO      Clicked Continue - waiting for homepage...
+2026-03-13 17:22:38,984  INFO      Logged in - starting automation.
+2026-03-13 17:22:38,984  INFO      
+[1/5] 'Company 1' / 'United Kingdom'
+2026-03-13 17:22:38,984  INFO        Checking: 'Company 1' / 'United Kingdom'
+2026-03-13 17:23:08,990  INFO        NOT FOUND - will create.
+2026-03-13 17:23:08,991  INFO        Creating: 'Company 1' (United Kingdom)
+2026-03-13 17:23:15,254  INFO        Waiting for form...
+2026-03-13 17:23:18,155  INFO        Account Name: 'Company 1'
+2026-03-13 17:23:19,022  INFO        Website: 'https://www.company1.co.uk'
+2026-03-13 17:23:21,413  INFO        Industry set to: 'Technology'
+2026-03-13 17:23:23,935  INFO        Billing Country: 'United Kingdom'
+2026-03-13 17:23:29,760  WARNING     Duplicate alert: 'duplicate'
+2026-03-13 17:23:33,572  INFO      
+[2/5] 'Company 2' / 'United Kingdom'
+2026-03-13 17:23:33,572  INFO        Checking: 'Company 2' / 'United Kingdom'
+2026-03-13 17:24:03,577  INFO        NOT FOUND - will create.
+2026-03-13 17:24:03,577  INFO        Creating: 'Company 2' (United Kingdom)
+2026-03-13 17:24:09,721  INFO        Waiting for form...
+2026-03-13 17:24:12,322  INFO        Account Name: 'Company 2'
+2026-03-13 17:24:13,095  INFO        Website: 'https://www.company2.co.uk'
+2026-03-13 17:24:15,061  INFO        Industry set to: 'Technology'
+2026-03-13 17:24:17,454  INFO        Billing Country: 'United Kingdom'
+2026-03-13 17:24:24,282  WARNING     Duplicate alert: 'duplicate'
+2026-03-13 17:24:29,058  INFO      
+[3/5] 'Company 3' / 'United Kingdom'
+2026-03-13 17:24:29,058  INFO        Checking: 'Company 3' / 'United Kingdom'
+2026-03-13 17:24:59,064  INFO        NOT FOUND - will create.
+2026-03-13 17:24:59,065  INFO        Creating: 'Company 3' (United Kingdom)
+2026-03-13 17:25:05,214  INFO        Waiting for form...
+2026-03-13 17:25:07,429  INFO        Account Name: 'Company 3'
+2026-03-13 17:25:08,204  INFO        Website: 'https://www.company3.co.uk'
+2026-03-13 17:25:10,393  INFO        Industry set to: 'Technology'
+2026-03-13 17:25:12,855  INFO        Billing Country: 'United Kingdom'
+2026-03-13 17:25:19,484  WARNING     Duplicate alert: 'duplicate'
+2026-03-13 17:25:23,936  INFO      
+[4/5] 'Company 4' / 'United Kingdom'
+2026-03-13 17:25:23,937  INFO        Checking: 'Company 4' / 'United Kingdom'
+2026-03-13 17:25:53,944  INFO        NOT FOUND - will create.
+2026-03-13 17:25:53,945  INFO        Creating: 'Company 4' (United Kingdom)
+2026-03-13 17:26:00,056  INFO        Waiting for form...
+2026-03-13 17:26:02,096  INFO        Account Name: 'Company 4'
+2026-03-13 17:26:02,689  INFO        Website: 'https://www.company4.co.uk'
+2026-03-13 17:26:05,015  INFO        Industry set to: 'Technology'
+2026-03-13 17:26:07,179  INFO        Billing Country: 'United Kingdom'
+2026-03-13 17:26:14,443  WARNING     Duplicate alert: 'duplicate'
+2026-03-13 17:26:19,264  INFO      
+[5/5] 'Company 5' / 'United Kingdom'
+2026-03-13 17:26:19,264  INFO        Checking: 'Company 5' / 'United Kingdom'
+2026-03-13 17:26:49,267  INFO        NOT FOUND - will create.
+2026-03-13 17:26:49,267  INFO        Creating: 'Company 5' (United Kingdom)
+2026-03-13 17:26:54,573  INFO        Waiting for form...
+2026-03-13 17:26:57,248  INFO        Account Name: 'Company 5'
+2026-03-13 17:26:58,073  INFO        Website: 'https://www.company5.co.uk'
+2026-03-13 17:27:00,217  INFO        Industry set to: 'Technology'
+2026-03-13 17:27:02,809  INFO        Billing Country: 'United Kingdom'
+2026-03-13 17:27:10,219  WARNING     Duplicate alert: 'duplicate'
+2026-03-13 17:27:14,474  INFO      
+==========================================================
+2026-03-13 17:27:14,474  INFO      RUN COMPLETE
+2026-03-13 17:27:14,474  INFO      ==========================================================
+2026-03-13 17:27:14,474  INFO        DUPLICATE       5       SF flagged duplicate - exists in another region
+2026-03-13 17:27:14,474  INFO      
+Results saved to: results_20260313_172714.csv

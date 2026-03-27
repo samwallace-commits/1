@@ -1,0 +1,59 @@
+2026-03-13 12:39:40,547  INFO      Loaded 5 companies from companies.csv
+2026-03-13 12:39:42,949  INFO      Logging into Salesforce...
+2026-03-13 12:39:47,056  INFO      Already authenticated (session active).
+2026-03-13 12:39:47,299  INFO      Session saved to /Users/bytedance/Desktop/sf-automation/sf_session.json. Future runs can use --load-session.
+2026-03-13 12:39:49,192  INFO      
+[1/5] 'Company 1' / 'United Kingdom'
+2026-03-13 12:39:49,192  INFO        Searching for: 'Company 1' / 'United Kingdom'
+2026-03-13 12:40:19,213  INFO        – No match in visible region for 'Company 1' / 'United Kingdom'
+2026-03-13 12:40:19,214  INFO        Creating: 'Company 1' (United Kingdom)
+2026-03-13 12:40:52,802  ERROR       ✗ Unexpected error for 'Company 1': Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("input[name='Name'], input[placeholder*='Account Name']").first
+    - waiting for" https://byteplus.my.salesforce.com/" navigation to finish...
+    - navigated to "https://byteplus.my.salesforce.com/"
+    - waiting for" https://byteplus.my.salesforce.com/" navigation to finish...
+    - navigated to "https://byteplus.my.salesforce.com/_ui/identity/verification/method/ToopherVerificationFinishUi/e?tck=0b8b715c-39e5-4212-8481-bdb250ad7b79&vcsrf=dMe8btf3b4BGD1r8ZsyAS3aMUZ-f-EKopcngDR2inlKF-bz-A_2exr…"
+
+2026-03-13 12:40:54,869  INFO      
+[2/5] 'Company 2' / 'United Kingdom'
+2026-03-13 12:40:54,870  INFO        Searching for: 'Company 2' / 'United Kingdom'
+2026-03-13 12:41:24,875  INFO        – No match in visible region for 'Company 2' / 'United Kingdom'
+2026-03-13 12:41:24,876  INFO        Creating: 'Company 2' (United Kingdom)
+2026-03-13 12:41:58,384  WARNING     Could not fill Billing Country — field not found.
+2026-03-13 12:42:02,176  WARNING     ⚠ Duplicate alert detected (keyword: 'duplicate')
+2026-03-13 12:42:04,058  INFO        ✓ Cancelled duplicate alert — moving on.
+2026-03-13 12:42:07,225  INFO      
+[3/5] 'Company 3' / 'United Kingdom'
+2026-03-13 12:42:07,225  INFO        Searching for: 'Company 3' / 'United Kingdom'
+2026-03-13 12:42:15,828  INFO        – No match in visible region for 'Company 3' / 'United Kingdom'
+2026-03-13 12:42:15,829  INFO        Creating: 'Company 3' (United Kingdom)
+2026-03-13 12:42:24,571  WARNING     Could not fill Billing Country — field not found.
+2026-03-13 12:42:29,525  WARNING     ⚠ Duplicate alert detected (keyword: 'duplicate')
+2026-03-13 12:42:31,291  INFO        ✓ Cancelled duplicate alert — moving on.
+2026-03-13 12:42:33,631  INFO      
+[4/5] 'Company 4' / 'United Kingdom'
+2026-03-13 12:42:33,631  INFO        Searching for: 'Company 4' / 'United Kingdom'
+2026-03-13 12:42:43,230  INFO        – No match in visible region for 'Company 4' / 'United Kingdom'
+2026-03-13 12:42:43,230  INFO        Creating: 'Company 4' (United Kingdom)
+2026-03-13 12:42:50,395  WARNING     Could not fill Billing Country — field not found.
+2026-03-13 12:42:55,150  WARNING     ⚠ Duplicate alert detected (keyword: 'duplicate')
+2026-03-13 12:42:57,170  INFO        ✓ Cancelled duplicate alert — moving on.
+2026-03-13 12:42:59,754  INFO      
+[5/5] 'Company 5' / 'United Kingdom'
+2026-03-13 12:42:59,754  INFO        Searching for: 'Company 5' / 'United Kingdom'
+2026-03-13 12:43:08,751  INFO        – No match in visible region for 'Company 5' / 'United Kingdom'
+2026-03-13 12:43:08,751  INFO        Creating: 'Company 5' (United Kingdom)
+2026-03-13 12:43:16,696  WARNING     Could not fill Billing Country — field not found.
+2026-03-13 12:43:20,508  WARNING     ⚠ Duplicate alert detected (keyword: 'duplicate')
+2026-03-13 12:43:21,749  INFO        ✓ Cancelled duplicate alert — moving on.
+2026-03-13 12:43:24,235  INFO      
+==========================================================
+2026-03-13 12:43:24,235  INFO      RUN COMPLETE
+2026-03-13 12:43:24,235  INFO      ==========================================================
+2026-03-13 12:43:24,235  INFO        STATUS          COUNT   MEANING
+2026-03-13 12:43:24,235  INFO        --------------------------------------------------
+2026-03-13 12:43:24,235  INFO        DUPLICATE       4       SF flagged duplicate — account exists in another region
+2026-03-13 12:43:24,235  INFO        ERROR           1       Unexpected failure — check log
+2026-03-13 12:43:24,235  INFO      
+Full results saved to: results_20260313_124324.csv

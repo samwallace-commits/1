@@ -1,0 +1,63 @@
+2026-03-13 16:23:50,402  INFO      Loaded 5 companies from companies.csv
+2026-03-13 16:23:54,601  INFO      Logging into Salesforce...
+2026-03-13 16:23:58,375  INFO      Already authenticated.
+2026-03-13 16:24:01,089  INFO      No display flow found - continuing.
+2026-03-13 16:24:01,279  INFO      Session saved. Future runs can use --load-session.
+2026-03-13 16:24:03,084  INFO      
+[1/5] 'Company 1' / 'United Kingdom'
+2026-03-13 16:24:03,084  INFO        Searching: 'Company 1' / 'United Kingdom'
+2026-03-13 16:24:33,092  INFO        No match found - will create.
+2026-03-13 16:24:33,092  INFO        Creating: 'Company 1' (United Kingdom)
+2026-03-13 16:24:39,228  INFO        Waiting for form...
+2026-03-13 16:25:39,233  ERROR       Form timed out.
+2026-03-13 16:25:42,155  INFO      
+[2/5] 'Company 2' / 'United Kingdom'
+2026-03-13 16:25:42,156  INFO        Searching: 'Company 2' / 'United Kingdom'
+2026-03-13 16:26:12,161  INFO        No match found - will create.
+2026-03-13 16:26:12,161  INFO        Creating: 'Company 2' (United Kingdom)
+2026-03-13 16:26:17,388  INFO        Waiting for form...
+2026-03-13 16:27:17,392  ERROR       Form timed out.
+2026-03-13 16:27:19,500  INFO      
+[3/5] 'Company 3' / 'United Kingdom'
+2026-03-13 16:27:19,501  INFO        Searching: 'Company 3' / 'United Kingdom'
+2026-03-13 16:27:49,505  INFO        No match found - will create.
+2026-03-13 16:27:49,505  INFO        Creating: 'Company 3' (United Kingdom)
+2026-03-13 16:27:56,112  INFO        Waiting for form...
+2026-03-13 16:28:10,283  INFO        Account Name: 'Company 3'
+2026-03-13 16:28:11,065  INFO        Website: 'https://www.company3.co.uk'
+2026-03-13 16:28:11,073  WARNING     Industry field not visible.
+2026-03-13 16:28:42,473  WARNING     Could not set Billing Country.
+2026-03-13 16:28:48,737  WARNING     Duplicate alert: 'duplicate'
+2026-03-13 16:28:50,374  INFO        Cancelled duplicate - moving on.
+2026-03-13 16:28:53,866  INFO      
+[4/5] 'Company 4' / 'United Kingdom'
+2026-03-13 16:28:53,866  INFO        Searching: 'Company 4' / 'United Kingdom'
+2026-03-13 16:29:02,148  INFO        No match found - will create.
+2026-03-13 16:29:02,148  INFO        Creating: 'Company 4' (United Kingdom)
+2026-03-13 16:29:08,176  INFO        Waiting for form...
+2026-03-13 16:29:10,380  INFO        Account Name: 'Company 4'
+2026-03-13 16:29:11,071  INFO        Website: 'https://www.company4.co.uk'
+2026-03-13 16:29:11,078  WARNING     Industry field not visible.
+2026-03-13 16:29:42,576  WARNING     Could not set Billing Country.
+2026-03-13 16:29:48,787  WARNING     Duplicate alert: 'duplicate'
+2026-03-13 16:29:50,785  INFO        Cancelled duplicate - moving on.
+2026-03-13 16:29:54,167  INFO      
+[5/5] 'Company 5' / 'United Kingdom'
+2026-03-13 16:29:54,167  INFO        Searching: 'Company 5' / 'United Kingdom'
+2026-03-13 16:30:03,556  INFO        No match found - will create.
+2026-03-13 16:30:03,556  INFO        Creating: 'Company 5' (United Kingdom)
+2026-03-13 16:30:08,508  INFO        Waiting for form...
+2026-03-13 16:30:10,659  INFO        Account Name: 'Company 5'
+2026-03-13 16:30:11,277  INFO        Website: 'https://www.company5.co.uk'
+2026-03-13 16:30:11,279  WARNING     Industry field not visible.
+2026-03-13 16:30:42,765  WARNING     Could not set Billing Country.
+2026-03-13 16:30:49,461  WARNING     Duplicate alert: 'duplicate'
+2026-03-13 16:30:50,946  INFO        Cancelled duplicate - moving on.
+2026-03-13 16:30:53,126  INFO      
+==========================================================
+2026-03-13 16:30:53,126  INFO      RUN COMPLETE
+2026-03-13 16:30:53,126  INFO      ==========================================================
+2026-03-13 16:30:53,126  INFO        DUPLICATE       3       SF flagged duplicate - exists in another region
+2026-03-13 16:30:53,126  INFO        ERROR           2       Unexpected failure - check log
+2026-03-13 16:30:53,126  INFO      
+Results saved to: results_20260313_163053.csv

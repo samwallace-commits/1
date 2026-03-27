@@ -1,0 +1,92 @@
+2026-03-13 16:40:01,936  INFO      Loaded 5 companies from companies.csv
+2026-03-13 16:40:03,677  INFO      Opening Salesforce - please log in, complete MFA, then click Continue.
+2026-03-13 16:40:03,677  INFO      Script will wait up to 3 minutes.
+2026-03-13 16:41:39,396  INFO      Checking for Continue button on display flow...
+2026-03-13 16:41:47,366  INFO      Logged in - starting automation.
+2026-03-13 16:41:47,366  INFO      
+[1/5] 'Company 1' / 'United Kingdom'
+2026-03-13 16:41:47,367  INFO        Checking: 'Company 1' / 'United Kingdom'
+2026-03-13 16:41:55,872  INFO        NOT FOUND - will create.
+2026-03-13 16:41:55,873  INFO        Creating: 'Company 1' (United Kingdom)
+2026-03-13 16:42:02,341  INFO        Waiting for form...
+2026-03-13 16:42:04,508  INFO        Account Name: 'Company 1'
+2026-03-13 16:42:05,206  INFO        Website: 'https://www.company1.co.uk'
+2026-03-13 16:42:35,214  WARNING     Industry error: Locator.scroll_into_view_if_needed: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("select[name='Industry']").first
+
+2026-03-13 16:43:06,983  WARNING     Billing Country error: Locator.scroll_into_view_if_needed: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("select[name='BillingCountry']").first
+
+2026-03-13 16:43:13,144  WARNING     Duplicate alert: 'duplicate'
+2026-03-13 16:43:14,192  INFO        Cancelled duplicate - moving on.
+2026-03-13 16:43:17,938  INFO      
+[2/5] 'Company 2' / 'United Kingdom'
+2026-03-13 16:43:17,938  INFO        Checking: 'Company 2' / 'United Kingdom'
+2026-03-13 16:43:26,200  INFO        NOT FOUND - will create.
+2026-03-13 16:43:26,200  INFO        Creating: 'Company 2' (United Kingdom)
+2026-03-13 16:43:31,959  INFO        Waiting for form...
+2026-03-13 16:43:35,224  INFO        Account Name: 'Company 2'
+2026-03-13 16:43:36,048  INFO        Website: 'https://www.company2.co.uk'
+2026-03-13 16:44:06,057  WARNING     Industry error: Locator.scroll_into_view_if_needed: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("select[name='Industry']").first
+
+2026-03-13 16:44:37,604  WARNING     Billing Country error: Locator.scroll_into_view_if_needed: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("select[name='BillingCountry']").first
+
+2026-03-13 16:44:45,107  WARNING     Duplicate alert: 'duplicate'
+2026-03-13 16:44:46,971  INFO        Cancelled duplicate - moving on.
+2026-03-13 16:44:50,403  INFO      
+[3/5] 'Company 3' / 'United Kingdom'
+2026-03-13 16:44:50,403  INFO        Checking: 'Company 3' / 'United Kingdom'
+2026-03-13 16:44:58,161  INFO        NOT FOUND - will create.
+2026-03-13 16:44:58,161  INFO        Creating: 'Company 3' (United Kingdom)
+2026-03-13 16:45:04,367  INFO        Waiting for form...
+2026-03-13 16:45:07,057  INFO        Account Name: 'Company 3'
+2026-03-13 16:45:07,894  INFO        Website: 'https://www.company3.co.uk'
+2026-03-13 16:45:37,890  WARNING     Industry error: Locator.scroll_into_view_if_needed: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("select[name='Industry']").first
+
+2026-03-13 16:46:09,636  WARNING     Billing Country error: Locator.scroll_into_view_if_needed: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("select[name='BillingCountry']").first
+
+2026-03-13 16:46:17,365  WARNING     Duplicate alert: 'duplicate'
+2026-03-13 16:46:19,283  INFO        Cancelled duplicate - moving on.
+2026-03-13 16:46:21,647  INFO      
+[4/5] 'Company 4' / 'United Kingdom'
+2026-03-13 16:46:21,647  INFO        Checking: 'Company 4' / 'United Kingdom'
+2026-03-13 16:46:30,669  INFO        NOT FOUND - will create.
+2026-03-13 16:46:30,669  INFO        Creating: 'Company 4' (United Kingdom)
+2026-03-13 16:46:35,529  INFO        Waiting for form...
+2026-03-13 16:46:37,834  INFO        Account Name: 'Company 4'
+2026-03-13 16:46:38,548  INFO        Website: 'https://www.company4.co.uk'
+2026-03-13 16:47:08,553  WARNING     Industry error: Locator.scroll_into_view_if_needed: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("select[name='Industry']").first
+
+2026-03-13 16:47:40,416  WARNING     Billing Country error: Locator.scroll_into_view_if_needed: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("select[name='BillingCountry']").first
+
+2026-03-13 16:47:46,076  WARNING     Duplicate alert: 'duplicate'
+2026-03-13 16:47:47,482  INFO        Cancelled duplicate - moving on.
+2026-03-13 16:47:51,212  INFO      
+[5/5] 'Company 5' / 'United Kingdom'
+2026-03-13 16:47:51,212  INFO        Checking: 'Company 5' / 'United Kingdom'
+2026-03-13 16:48:00,519  INFO        NOT FOUND - will create.
+2026-03-13 16:48:00,520  INFO        Creating: 'Company 5' (United Kingdom)
+2026-03-13 16:48:05,839  INFO        Waiting for form...
+2026-03-13 16:48:07,682  ERROR       Error: Locator.fill: Target page, context or browser has been closed
+2026-03-13 16:48:10,724  INFO      
+==========================================================
+2026-03-13 16:48:10,724  INFO      RUN COMPLETE
+2026-03-13 16:48:10,725  INFO      ==========================================================
+2026-03-13 16:48:10,725  INFO        DUPLICATE       4       SF flagged duplicate - exists in another region
+2026-03-13 16:48:10,725  INFO        ERROR           1       Unexpected failure - check log
+2026-03-13 16:48:10,725  INFO      
+Results saved to: results_20260313_164810.csv

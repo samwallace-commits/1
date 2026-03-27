@@ -1,0 +1,69 @@
+2026-03-13 15:59:30,160  INFO      Loaded 5 companies from companies.csv
+2026-03-13 15:59:34,370  INFO      Logging into Salesforce...
+2026-03-13 15:59:38,214  INFO      Already authenticated.
+2026-03-13 15:59:38,384  INFO      Session saved. Future runs can use --load-session.
+2026-03-13 15:59:39,469  INFO      
+[1/5] 'Company 1' / 'United Kingdom'
+2026-03-13 15:59:39,469  INFO        Searching for: 'Company 1' / 'United Kingdom'
+2026-03-13 16:00:09,486  INFO        No match found for 'Company 1' / 'United Kingdom'
+2026-03-13 16:00:09,486  INFO        Creating: 'Company 1' (United Kingdom)
+2026-03-13 16:00:14,334  INFO        Waiting for form to load...
+2026-03-13 16:01:44,347  ERROR       Form did not load in time - skipping this account.
+2026-03-13 16:01:46,703  INFO      
+[2/5] 'Company 2' / 'United Kingdom'
+2026-03-13 16:01:46,703  INFO        Searching for: 'Company 2' / 'United Kingdom'
+2026-03-13 16:01:55,993  INFO        No match found for 'Company 2' / 'United Kingdom'
+2026-03-13 16:01:55,993  INFO        Creating: 'Company 2' (United Kingdom)
+2026-03-13 16:02:02,336  INFO        Waiting for form to load...
+2026-03-13 16:02:04,422  INFO        Account Name filled: 'Company 2'
+2026-03-13 16:02:05,145  INFO        Website filled: 'https://www.company2.co.uk'
+2026-03-13 16:02:06,640  INFO        Industry set to: 'Technology'
+2026-03-13 16:02:06,660  WARNING     Could not fill Billing Country - field not found.
+2026-03-13 16:02:12,340  WARNING     Duplicate alert detected (keyword: 'duplicate')
+2026-03-13 16:02:13,636  INFO        Cancelled duplicate alert - moving on.
+2026-03-13 16:02:16,923  INFO      
+[3/5] 'Company 3' / 'United Kingdom'
+2026-03-13 16:02:16,924  INFO        Searching for: 'Company 3' / 'United Kingdom'
+2026-03-13 16:02:27,752  INFO        No match found for 'Company 3' / 'United Kingdom'
+2026-03-13 16:02:27,753  INFO        Creating: 'Company 3' (United Kingdom)
+2026-03-13 16:02:34,745  INFO        Waiting for form to load...
+2026-03-13 16:02:36,483  INFO        Account Name filled: 'Company 3'
+2026-03-13 16:02:37,135  INFO        Website filled: 'https://www.company3.co.uk'
+2026-03-13 16:02:38,328  INFO        Industry set to: 'Technology'
+2026-03-13 16:02:38,350  WARNING     Could not fill Billing Country - field not found.
+2026-03-13 16:02:44,110  WARNING     Duplicate alert detected (keyword: 'duplicate')
+2026-03-13 16:02:45,281  INFO        Cancelled duplicate alert - moving on.
+2026-03-13 16:02:48,469  INFO      
+[4/5] 'Company 4' / 'United Kingdom'
+2026-03-13 16:02:48,470  INFO        Searching for: 'Company 4' / 'United Kingdom'
+2026-03-13 16:02:58,743  INFO        No match found for 'Company 4' / 'United Kingdom'
+2026-03-13 16:02:58,743  INFO        Creating: 'Company 4' (United Kingdom)
+2026-03-13 16:03:04,572  INFO        Waiting for form to load...
+2026-03-13 16:03:06,069  INFO        Account Name filled: 'Company 4'
+2026-03-13 16:03:06,927  INFO        Website filled: 'https://www.company4.co.uk'
+2026-03-13 16:03:08,361  INFO        Industry set to: 'Technology'
+2026-03-13 16:03:08,380  WARNING     Could not fill Billing Country - field not found.
+2026-03-13 16:03:14,334  WARNING     Duplicate alert detected (keyword: 'duplicate')
+2026-03-13 16:03:15,586  INFO        Cancelled duplicate alert - moving on.
+2026-03-13 16:03:18,214  INFO      
+[5/5] 'Company 5' / 'United Kingdom'
+2026-03-13 16:03:18,215  INFO        Searching for: 'Company 5' / 'United Kingdom'
+2026-03-13 16:03:27,526  INFO        No match found for 'Company 5' / 'United Kingdom'
+2026-03-13 16:03:27,526  INFO        Creating: 'Company 5' (United Kingdom)
+2026-03-13 16:03:33,414  INFO        Waiting for form to load...
+2026-03-13 16:03:34,938  INFO        Account Name filled: 'Company 5'
+2026-03-13 16:03:35,863  INFO        Website filled: 'https://www.company5.co.uk'
+2026-03-13 16:03:37,109  INFO        Industry set to: 'Technology'
+2026-03-13 16:03:37,128  WARNING     Could not fill Billing Country - field not found.
+2026-03-13 16:03:42,461  WARNING     Duplicate alert detected (keyword: 'duplicate')
+2026-03-13 16:03:43,835  INFO        Cancelled duplicate alert - moving on.
+2026-03-13 16:03:47,453  INFO      
+==========================================================
+2026-03-13 16:03:47,453  INFO      RUN COMPLETE
+2026-03-13 16:03:47,453  INFO      ==========================================================
+2026-03-13 16:03:47,453  INFO        STATUS          COUNT   MEANING
+2026-03-13 16:03:47,453  INFO        --------------------------------------------------
+2026-03-13 16:03:47,453  INFO        DUPLICATE       4       SF flagged duplicate - account exists in another region
+2026-03-13 16:03:47,453  INFO        ERROR           1       Unexpected failure - check log
+2026-03-13 16:03:47,453  INFO      
+Full results saved to: results_20260313_160347.csv

@@ -1,0 +1,618 @@
+account name,billing country,website url,industry,status,note,timestamp
+Amazon Web Services,United States,https://aws.amazon.com,Technology,error,Page.content: Unable to retrieve content because the page is navigating and changing the content.,2026-03-16 09:20:54
+CoreWeave,United States,https://www.coreweave.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 09:21:30
+Dell Technologies,United States,https://www.dell.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:22:11
+Google Cloud,United States,https://cloud.google.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:22:51
+Hewlett Packard Enterprise,United States,https://www.hpe.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:23:32
+Microsoft,United States,https://www.microsoft.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:24:12
+Nebius,Netherlands,https://nebius.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:24:51
+Oracle,United States,https://www.oracle.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:25:30
+Aivres,United States,https://www.aivres.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:26:10
+ASUS,Taiwan,https://www.asus.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:26:49
+Cisco,United States,https://www.cisco.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 09:27:25
+DDN,United States,https://www.ddn.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:28:05
+Delta Electronics,Taiwan,https://www.deltaww.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:28:46
+EY,United Kingdom,https://www.ey.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:29:25
+Hon Hai Technology Group,Taiwan,https://www.foxconn.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:30:05
+Giga Computing,Taiwan,https://www.gigacomputing.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:30:43
+Lenovo,China,https://www.lenovo.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:31:24
+Nscale,United Kingdom,https://www.nscale.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:32:03
+PNY,United States,https://www.pny.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:32:43
+Quanta Cloud Technology,Taiwan,https://www.qct.io,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:33:22
+Supermicro,United States,https://www.supermicro.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:34:04
+Tata Consultancy Services,India,https://www.tcs.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:34:44
+Together AI,United States,https://www.together.ai,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:35:25
+Vertiv,United States,https://www.vertiv.com,Technology,error,"Page.goto: Navigation to ""https://byteplus.lightning.force.com/lightning/page/home"" is interrupted by another navigation to ""https://byteplus.lightning.force.com/lightning/_classic/%2F001RC00001K5mw1YAB""
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 09:36:03
+Wistron,Taiwan,https://www.wistron.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:36:44
+World Wide Technology,United States,https://www.wwt.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:37:20
+Accenture,Ireland,https://www.accenture.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 09:37:55
+AHEAD,United States,https://www.ahead.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:38:33
+Akamai,United States,https://www.akamai.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 09:39:09
+CoolIT Systems,Canada,https://www.coolitsystems.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 09:39:43
+CrowdStrike,United States,https://www.crowdstrike.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:40:25
+Crusoe,United States,https://www.crusoeenergy.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:41:06
+Deloitte,United States,https://www.deloitte.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:41:45
+Firmus,Norway,https://www.firmus.no,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:42:24
+HP,United States,https://www.hp.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:43:03
+IBM,United States,https://www.ibm.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:43:44
+IREN,Australia,https://www.iren.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:44:23
+Lambda,United States,https://lambdalabs.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 09:44:57
+Micron,United States,https://www.micron.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:45:35
+Mistral AI,France,https://mistral.ai,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:46:13
+NetApp,United States,https://www.netapp.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:46:53
+Radiant,United States,https://www.radiantnuclear.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:47:31
+Samsung Semiconductor,South Korea,https://semiconductor.samsung.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:48:09
+SAP,Germany,https://www.sap.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:48:48
+ServiceNow,United States,https://www.servicenow.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:49:27
+SK hynix,South Korea,https://www.skhynix.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:50:06
+VAST Data,United States,https://www.vastdata.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:50:45
+Vultr,United States,https://www.vultr.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:51:24
+Advantech,Taiwan,https://www.advantech.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:52:03
+Agile Robots,Germany,https://www.agile-robots.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:52:46
+Baseten,United States,https://www.baseten.co,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:53:24
+Cadence,United States,https://www.cadence.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:54:04
+Capital One,United States,https://www.capitalone.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:54:43
+CDW,United States,https://www.cdw.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 09:55:17
+Cloudflare,United States,https://www.cloudflare.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:55:56
+Core42,United Arab Emirates,https://www.core42.ai,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 09:56:36
+Databricks,United States,https://www.databricks.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:57:18
+Eaton,Ireland,https://www.eaton.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:57:58
+Equinix,United States,https://www.equinix.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 09:58:33
+Everpure,United States,https://www.everpure.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 09:59:13
+Fireworks AI,United States,https://fireworks.ai,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 09:59:49
+Global AI,United States,https://www.globalai.com,Technology,error,Page.content: Unable to retrieve content because the page is navigating and changing the content.,2026-03-16 10:00:23
+HCLTech,India,https://www.hcltech.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:01:04
+Hitachi,Japan,https://www.hitachi.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:01:44
+Hyve Solutions Corporation,United States,https://www.hyvesolutions.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:02:25
+Infosys,India,https://www.infosys.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:03:05
+Inventec,Taiwan,https://www.inventec.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:03:46
+Lightning AI,United States,https://lightning.ai,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:04:26
+Lightwheel,United States,https://www.lightwheel.ai,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:05:06
+LITEON,Taiwan,https://www.liteon.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:05:47
+Meta,United States,https://www.meta.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:06:24
+MSI,Taiwan,https://www.msi.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:07:03
+Nokia,Finland,https://www.nokia.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:07:45
+PEGATRON,Taiwan,https://www.pegatron.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:08:26
+Penguin,United States,https://www.penguinsolutions.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:09:06
+SHI,United States,https://www.shi.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 10:09:40
+Simplismart,India,https://www.simplismart.ai,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 10:10:16
+SoftServe,Ukraine,https://www.softserveinc.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:10:55
+Synopsys,United States,https://www.synopsys.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:11:35
+WEKA,United States,https://www.weka.io,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:12:14
+Yotta Data Services,India,https://www.yotta.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 10:12:51
+ABB,Switzerland,https://www.abb.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:13:30
+Anaconda,United States,https://www.anaconda.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:14:11
+Arrow Electronics,United States,https://www.arrow.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:14:51
+ASRock Rack,Taiwan,https://www.asrockrack.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:15:29
+Astera Labs,United States,https://www.asteralabs.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:16:10
+Lockheed Martin,United States,https://www.lockheedmartin.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:16:51
+Capgemini,France,https://www.capgemini.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:17:28
+Cirrascale,United States,https://www.cirrascale.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:18:09
+ClickHouse,United States,https://clickhouse.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:18:48
+Cognizant,United States,https://www.cognizant.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:19:28
+CommScope,United States,https://www.commscope.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:20:08
+Compal Servers,Taiwan,https://www.compal.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 10:20:45
+Core Scientific,United States,https://www.corescientific.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 10:21:20
+Cursor,United States,https://www.cursor.so,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:22:01
+Dataiku,France,https://www.dataiku.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 10:22:37
+DDC Solutions,United States,https://www.ddcsolutions.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:23:16
+Dream,United States,https://dream.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:23:54
+EDB,United States,https://www.enterprisedb.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:24:35
+EdgeConneX,United States,https://www.edgeconnex.com,Technology,duplicate,Flagged as duplicate on second check,2026-03-16 10:25:17
+EDOM,Taiwan,https://www.edom.com.tw,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:25:56
+Elastic,United States,https://www.elastic.co,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:26:37
+ElevenLabs,United States,https://elevenlabs.io,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:27:15
+EXL,United States,https://www.exlservice.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:27:55
+F5,United States,https://www.f5.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:28:39
+Glean,United States,https://www.glean.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:29:19
+GMI Cloud,United States,https://www.gmicloud.ai,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:30:00
+Hydra Host,United States,https://www.hydrahost.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:30:41
+Ingram Micro,United States,https://www.ingrammicro.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:31:20
+Intel,United States,https://www.intel.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:32:00
+Intelliflex,United States,https://www.intelliflexsolutions.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 10:32:35
+KIOXIA America,United States,https://www.kioxia.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:33:15
+Lablup,South Korea,https://www.lablup.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:33:55
+LiveX,United States,https://www.livex.ai,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:34:36
+LTM,United States,https://www.ltm.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:35:18
+L&T Technology Services,India,https://www.ltts.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:35:57
+Marvik,Norway,https://www.marvik.ai,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:36:37
+Megmeet,China,https://www.megmeet.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 10:37:11
+MiTAC Computing,Taiwan,https://www.mitac.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:37:51
+Netris,United States,https://www.netris.ai,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:38:29
+NTT DATA,Japan,https://www.nttdata.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:39:10
+Nutanix,United States,https://www.nutanix.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:39:50
+nVent,Ireland,https://www.nvent.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 10:40:27
+PwC,United Kingdom,https://www.pwc.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 10:41:03
+Quantinuum,United States,https://www.quantinuum.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:41:43
+Rafay,United States,https://www.rafay.co,Technology,error,Page.content: Unable to retrieve content because the page is navigating and changing the content.,2026-03-16 10:42:17
+Red Hat,United States,https://www.redhat.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:42:57
+Sanmina Corporation,United States,https://www.sanmina.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:43:36
+Seagate,United States,https://www.seagate.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 10:44:10
+Siemens,Germany,https://www.siemens.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:44:49
+Silicon Motion,United States,https://www.siliconmotion.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:45:28
+Solidigm,United States,https://www.solidigm.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:46:09
+Spectro Cloud,United States,https://www.spectrocloud.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 10:46:45
+Tech Mahindra,India,https://www.techmahindra.com,Technology,error,"Page.goto: Navigation to ""https://byteplus.lightning.force.com/lightning/page/home"" is interrupted by another navigation to ""https://byteplus.my.salesforce.com//001RC00001K5WT7YAN""
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 10:47:21
+Trend Micro,Japan,https://www.trendmicro.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 10:47:56
+vCluster,Germany,https://www.vcluster.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:48:35
+WD,United States,https://www.westerndigital.com,Technology,error,Page.content: Unable to retrieve content because the page is navigating and changing the content.,2026-03-16 10:49:10
+Wipro,India,https://www.wipro.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:49:51
+ZutaCore,Israel,https://www.zutacore.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 10:50:26
+MediaTek,Taiwan,https://www.mediatek.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:51:06
+Pellera,United States,https://www.pellera.ai,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:51:46
+Salesforce,United States,https://www.salesforce.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:52:25
+TSMC,Taiwan,https://www.tsmc.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:53:02
+5C,United States,https://www.5c.ai,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:53:42
+AAEON,Taiwan,https://www.aaeon.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:54:24
+Abridge,United States,https://www.abridge.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:55:05
+Accelsius,United States,https://www.accelsius.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 10:55:42
+Adaption,United States,https://www.adaption.ai,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:56:21
+ADLINK Technology,Taiwan,https://www.adlinktech.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:57:00
+Aetina Corporation,Taiwan,https://www.aetina.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:57:39
+AI21,Israel,https://www.ai21.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:58:19
+AIBLE,United States,https://www.aible.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 10:58:55
+AIC Inc,Taiwan,https://www.aicipc.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 10:59:36
+AInvest,United States,https://www.ainvest.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:00:16
+Ten,United States,https://www.ten.ai,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:00:56
+Aligned Data Centers,United States,https://www.aligned.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:01:38
+Altos Computing,Taiwan,https://www.altos.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:02:16
+AMAX,United States,https://www.amaxchina.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:02:57
+Amdocs,United States,https://www.amdocs.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:03:37
+Amphenol Communications Solutions,United States,https://www.amphenol-acs.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:04:16
+Analog Devices,United States,https://www.analog.com,Technology,error,Page.content: Unable to retrieve content because the page is navigating and changing the content.,2026-03-16 11:04:52
+Applied Digital,United States,https://www.applieddigital.com,Technology,error,Page.content: Unable to retrieve content because the page is navigating and changing the content.,2026-03-16 11:05:26
+APPRO Photoelectron,Taiwan,https://www.appro.com.tw,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:06:06
+Arango,United States,https://www.arangodb.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:06:49
+Arize AI,United States,https://www.arize.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:07:30
+Arrcus,United States,https://www.arrcus.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:08:11
+AUMOVIO,Taiwan,https://www.aumovio.com,Technology,error,Page.content: Unable to retrieve content because the page is navigating and changing the content.,2026-03-16 11:08:55
+Aurora,United States,https://www.aurora.tech,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:09:35
+AVerMedia Technologies,Taiwan,https://www.avermedia.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:10:13
+Aviz Networks,United States,https://www.aviznetworks.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:10:50
+Axiomtek,Taiwan,https://www.axiomtek.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:11:29
+Barco,Belgium,https://www.barco.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:12:10
+Basler AG,Germany,https://www.baslerweb.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:12:50
+Beamr,Israel,https://www.beamr.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:13:32
+Bechtel,United States,https://www.bechtel.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:14:10
+Beehe Electric,China,https://www.beehe.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 11:14:45
+Bellwether Electronic Corp,Taiwan,https://www.bellwether.com.tw,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:15:26
+Berkeley Communications,United States,https://www.berkeleycom.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:16:04
+Bitdeer AI,Singapore,https://www.bitdeer.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:16:44
+BizLink Technology,Taiwan,https://www.bizlinktech.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:17:22
+BNY,United States,https://www.bny.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:18:02
+Bones Studio,United States,https://www.bonesstudio.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:18:41
+Booz Allen,United States,https://www.boozallen.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:19:19
+Boyd,United States,https://www.boydcorp.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:19:59
+Bria,Israel,https://bria.ai,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 11:20:34
+Bulk Infrastructure,Norway,https://www.bulk.no,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:21:12
+Canonical,United Kingdom,https://www.canonical.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:21:53
+Carahsoft Technology,United States,https://www.carahsoft.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:22:31
+Cerebro,United States,https://www.cerebroapp.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:23:11
+Chai Discovery,United States,https://www.chaidiscovery.com,Technology,error,Page.content: Unable to retrieve content because the page is navigating and changing the content.,2026-03-16 11:23:44
+Check Point Software Technologies,Israel,https://www.checkpoint.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:24:23
+Chenbro,Taiwan,https://www.chenbro.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:25:02
+Classiq Technologies,Israel,https://www.classiq.io,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:25:41
+ClearML,Israel,https://clear.ml,Technology,error,Page.content: Unable to retrieve content because the page is navigating and changing the content.,2026-03-16 11:26:17
+Clockwork,United States,https://www.clockwork.io,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:26:56
+Cloudian,United States,https://cloudian.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:27:36
+Cohere,Canada,https://cohere.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 11:28:11
+Cohere Technologies,United States,https://www.cohere-tech.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:28:49
+Cohesity,United States,https://www.cohesity.com,Technology,error,Page.content: Unable to retrieve content because the page is navigating and changing the content.,2026-03-16 11:29:27
+Connect Tech,Canada,https://www.connecttech.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:30:38
+Contextual AI,United States,https://contextual.ai,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:31:18
+CPC,United States,https://www.colder.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:32:00
+Cyborg,United States,https://www.cyborg.ai,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:32:42
+D3 Embedded,United States,https://www.d3embedded.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:33:24
+Dassault Systemes,France,https://www.3ds.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:34:05
+DataRobot,United States,https://www.datarobot.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 11:34:39
+Decart,Israel,https://www.decart.ai,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 11:35:13
+Deepchecks,Israel,https://www.deepchecks.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:35:52
+Deepgram,United States,https://deepgram.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:36:34
+DeepHow,United States,https://www.deephow.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:37:13
+Deeproute AI,China,https://www.deeproute.ai,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 11:37:48
+Deepwave,United States,https://www.deepwavedigital.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:38:27
+Delos Data,United States,https://www.delosdata.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:39:07
+Deutsche Telekom,Germany,https://www.telekom.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:39:45
+DG Matrix,United States,https://www.dgmatrix.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:40:24
+DigitalOcean,United States,https://www.digitalocean.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 11:40:59
+Distributional,United States,https://www.distributional.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:41:37
+Docker,United States,https://www.docker.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 11:42:12
+Domino Data Lab,United States,https://www.dominodatalab.com,Technology,error,Page.content: Unable to retrieve content because the page is navigating and changing the content.,2026-03-16 11:42:47
+Dyna Robotics,United States,https://www.dynarobotics.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:43:27
+Dynatrace,United States,https://www.dynatrace.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:44:23
+E2E Networks,India,https://www.e2enetworks.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:45:17
+e-con Systems,India,https://www.e-consystems.com,Technology,error,Page.content: Unable to retrieve content because the page is navigating and changing the content.,2026-03-16 11:46:07
+EIZO Rugged Solutions,United States,https://www.eizorugged.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:47:03
+Emerald AI,United States,https://www.emeraldai.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:47:58
+Enactic,United States,https://www.enactic.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 11:48:50
+Encord,United Kingdom,https://encord.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:49:47
+EverFocus,Taiwan,https://www.everfocus.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 11:50:38
+Exxact,United States,https://www.exxactcorp.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:51:34
+Fiddler AI,United States,https://www.fiddler.ai,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:52:29
+Field AI,United States,https://www.field-ai.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:53:23
+Flex,Singapore,https://flex.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 11:54:14
+Flexcompute,United States,https://www.flexcompute.com,Technology,duplicate,Flagged as duplicate on second check,2026-03-16 11:55:11
+Fogsphere,United States,https://www.fogsphere.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:56:04
+Fortanix,United States,https://www.fortanix.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 11:57:00
+FPT,Vietnam,https://www.fpt.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:57:56
+FriendliAI,South Korea,https://friendli.ai,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 11:58:54
+Frore Systems,United States,https://www.froresystems.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 11:59:45
+Fu2re,United States,https://www.fu2re.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:00:44
+Future Tech,United States,https://www.futuretech.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:01:41
+GALBOT,China,https://www.galbot.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:02:37
+Gatik,United States,https://www.gatik.ai,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:03:33
+Gcore,Luxembourg,https://gcore.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:04:31
+Geely Auto Group,China,https://www.geely.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 12:05:22
+GE Vernova,United States,https://www.gevernova.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:06:19
+Graid Technology,Taiwan,https://www.graidtech.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:07:16
+H2O.ai,United States,https://www.h2o.ai,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:08:12
+Hammerspace,United States,https://www.hammerspace.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:09:07
+Hexagon Robotics,United States,https://www.hexagon.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 12:09:57
+idealworks,Germany,https://www.idealworks.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:10:54
+Ignitarium,India,https://www.ignitarium.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:11:48
+Infleqtion,United States,https://www.infleqtion.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 12:12:40
+Innoactive,Germany,https://www.innoactive.io,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:13:34
+Innodisk Corporation,Taiwan,https://www.innodisk.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 12:14:28
+Instrumental,United States,https://www.instrumental.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:15:23
+IQM Quantum Computers,Finland,https://www.meetiqm.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 12:16:15
+IQVIA,United States,https://www.iqvia.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:17:10
+Jacobs,United States,https://www.jacobs.com,Technology,error,Page.content: Unable to retrieve content because the page is navigating and changing the content.,2026-03-16 12:18:00
+Jump Trading,United States,https://www.jumptrading.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:18:56
+Keysight,United States,https://www.keysight.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 12:19:47
+KION,Germany,https://www.kiongroup.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:20:42
+KX,United States,https://kx.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:21:38
+Lanner Electronics,Taiwan,https://www.lannerinc.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:22:32
+Latitude.sh,Brazil,https://www.latitude.sh,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:23:31
+Lattice Semiconductor,United States,https://www.latticesemi.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 12:24:25
+LEM Surgical,Switzerland,https://www.lem-surgical.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:25:21
+Leopard Imaging,United States,https://www.leopardimaging.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:26:17
+Lightricks,Israel,https://www.lightricks.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:27:16
+Lila Sciences,United States,https://www.lilasciences.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:28:13
+LILT,United States,https://lilt.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:29:13
+Linker Vision,Taiwan,https://www.linkervision.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:29:54
+Liqid,United States,https://www.liqid.com,Technology,error,Page.content: Unable to retrieve content because the page is navigating and changing the content.,2026-03-16 12:30:28
+Lucid,United States,https://lucid.co,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:31:07
+Luminary,United States,https://www.luminarycloud.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:31:46
+Lyzr.ai,United States,https://www.lyzr.ai,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:32:25
+Manycore Tech,China,https://www.manycoretech.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:33:06
+Mark III Systems,United States,https://www.markiiisys.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:33:46
+Microway,United States,https://www.microway.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:34:25
+Milestone Systems,Denmark,https://www.milestonesys.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:35:06
+MinIO,United States,https://min.io,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:35:46
+Mirantis,United States,https://www.mirantis.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 12:36:21
+Mitsubishi Heavy Industries,Japan,https://www.mhi.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:36:59
+Modular,United States,https://www.modular.com,Technology,error,Page.content: Unable to retrieve content because the page is navigating and changing the content.,2026-03-16 12:37:35
+Multiverse Computing,Spain,https://www.multiversecomputing.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:38:15
+Murata Manufacturing,Japan,https://www.murata.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:38:52
+Nanyang Biologics,Singapore,https://www.nanyang-biologics.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:39:32
+Neousys Technology,Taiwan,https://www.neousys-tech.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:40:13
+Neural Concept,Switzerland,https://www.neuralconcept.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:40:53
+NEXCOM International,Taiwan,https://www.nexcom.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:41:33
+Noble Machines,United States,https://www.noblemachines.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 12:42:08
+ODINN,Iceland,https://www.odinn.ai,Technology,error,Page.content: Unable to retrieve content because the page is navigating and changing the content.,2026-03-16 12:42:43
+One Stop Systems,United States,https://www.onestopsystems.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:43:23
+onsemi,United States,https://www.onsemi.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:44:01
+Onyx Healthcare,Taiwan,https://www.onyx-healthcare.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:44:41
+OpenEvidence,United States,https://www.openevidence.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:45:22
+OpenNebula Systems,Spain,https://opennebula.io,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:46:00
+Opentrons,United States,https://opentrons.com,Technology,error,Page.content: Unable to retrieve content because the page is navigating and changing the content.,2026-03-16 12:46:36
+Parallel Domain,United States,https://paralleldomain.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 12:47:10
+Pasqal,France,https://www.pasqal.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:47:50
+PC Partner Technology,Singapore,https://www.pcpartner.com,Technology,error,Page.content: Unable to retrieve content because the page is navigating and changing the content.,2026-03-16 12:48:25
+Peritas AI,United States,https://www.peritasai.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 12:48:59
+Persona AI,United States,https://www.persona.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:49:37
+Personal AI,United States,https://www.personal.ai,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:50:17
+Phaidra,United States,https://www.phaidra.ai,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:50:56
+Phison Technology,Taiwan,https://www.phison.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:51:37
+Physicl,United States,https://www.physicl.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:52:17
+PlusAI,United States,https://www.plusai.com,Technology,error,Page.content: Unable to retrieve content because the page is navigating and changing the content.,2026-03-16 12:52:52
+Premio,United States,https://www.premioinc.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:53:32
+ProHawk AI,United States,https://www.prohawk.ai,Technology,error,Page.content: Unable to retrieve content because the page is navigating and changing the content.,2026-03-16 12:54:07
+Protopia AI,United States,https://www.protopia.ai,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:54:47
+PsiQuantum,United States,https://www.psiquantum.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:55:26
+PTC,United States,https://www.ptc.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:56:07
+Qblox,Netherlands,https://www.qblox.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 12:56:43
+Q-CTRL,Australia,https://q-ctrl.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:57:23
+Qodo,Israel,https://www.qodo.ai,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 12:57:59
+Qt Group,Finland,https://www.qt.io,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:58:39
+Quantum Machines,Israel,https://www.quantum-machines.co,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:59:18
+Quobyte,Germany,https://www.quobyte.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 12:59:59
+Reflection,United States,https://www.reflection.ai,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:00:43
+Rescale,United States,https://rescale.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 13:01:18
+Richtech Robotics,United States,https://www.richtechrobotics.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 13:01:54
+Rigetti Computing,United States,https://www.rigetti.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:02:33
+Roboflow,United States,https://roboflow.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:03:13
+Rockwell Automation,United States,https://www.rockwellautomation.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:03:51
+ScaleFlux,United States,https://www.scaleflux.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:04:30
+SecEdge,United States,https://www.secedge.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:05:10
+Seeed Studio,China,https://www.seeedstudio.com,Technology,error,Page.content: Unable to retrieve content because the page is navigating and changing the content.,2026-03-16 13:05:44
+Sharpa,United States,https://www.sharpa.ai,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:06:23
+Silicon Highway,United Kingdom,https://www.silicon-highway.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:07:03
+SimScale,Germany,https://www.simscale.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:07:42
+Singtel,Singapore,https://www.singtel.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:08:21
+SoftBank,Japan,https://www.softbank.jp,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:09:00
+Solomon Technology Corporation,Taiwan,https://www.solomon-3d.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:09:39
+SoundHound AI,United States,https://www.soundhound.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:10:19
+SourceCode,United States,https://www.sourcecodecr.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:10:59
+SqueezeBits,South Korea,https://www.squeezebits.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:11:38
+StarBot,United States,https://www.starbot.ai,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:12:17
+Sterling,United States,https://www.sterlingcheck.com,Technology,error,Page.content: Unable to retrieve content because the page is navigating and changing the content.,2026-03-16 13:12:52
+StudyFetch,United States,https://www.studyfetch.com,Technology,error,Page.content: Unable to retrieve content because the page is navigating and changing the content.,2026-03-16 13:13:28
+SUSE,Germany,https://www.suse.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 13:14:03
+Switch,United States,https://www.switch.com,Technology,duplicate,Flagged as duplicate on second check,2026-03-16 13:14:44
+Sword Health,United States,https://swordhealth.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:15:22
+Tailscale,Canada,https://tailscale.com,Technology,error,Page.content: Unable to retrieve content because the page is navigating and changing the content.,2026-03-16 13:15:57
+TD Synnex,United States,https://www.tdsynnex.com,Technology,error,Page.content: Unable to retrieve content because the page is navigating and changing the content.,2026-03-16 13:16:32
+Telit,United Kingdom,https://www.telit.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:17:11
+TELUS,Canada,https://www.telus.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:17:49
+Tensor,United States,https://www.tensor.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:18:29
+Tensormesh,United States,https://www.tensormesh.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:19:06
+Teradata,United States,https://www.teradata.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:19:46
+Teradyne,United States,https://www.teradyne.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:20:27
+Texas Instruments,United States,https://www.ti.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:21:06
+Thermo Fisher Scientific,United States,https://www.thermofisher.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:21:46
+Thoughtworks,United States,https://www.thoughtworks.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:22:26
+Trane Technologies,Ireland,https://www.tranetechnologies.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:23:05
+Trinity,United States,https://www.trinity.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:23:43
+Tulip,United States,https://tulip.co,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:24:23
+UL Solutions,United States,https://www.ul.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:25:01
+Union.ai,United States,https://www.union.ai,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:25:40
+Unitree Robotics,China,https://www.unitree.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 13:26:15
+Unstructured,United States,https://unstructured.io,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:26:54
+Upscale AI,United States,https://www.upscale.ai,Technology,error,Page.content: Unable to retrieve content because the page is navigating and changing the content.,2026-03-16 13:27:29
+Utilidata,United States,https://www.utilidata.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 13:28:03
+VDURA,United States,https://www.vdura.com,Technology,error,Page.content: Unable to retrieve content because the page is navigating and changing the content.,2026-03-16 13:28:38
+Vecow,Taiwan,https://www.vecow.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:29:17
+Vention,Canada,https://www.vention.io,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:29:58
+VESSL AI,South Korea,https://vessl.ai,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:30:35
+Visteon Corporation,United States,https://www.visteon.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 13:31:11
+VITURE,China,https://www.viture.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:31:54
+Voxel51,United States,https://voxel51.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:32:33
+Wayve,United Kingdom,https://wayve.ai,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:33:12
+WeRide,China,https://www.weride.ai,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:33:51
+WOLF Advanced Technology,Canada,https://www.wolfadvancedtechnology.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:34:29
+xpander.ai,United States,https://www.xpander.ai,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:35:09
+XRlabs,Israel,https://www.xrlabs.com,Technology,error,Page.content: Unable to retrieve content because the page is navigating and changing the content.,2026-03-16 13:35:44
+YUAN High-Tech Development,Taiwan,https://www.yuan.com.tw,Technology,error,Page.content: Unable to retrieve content because the page is navigating and changing the content.,2026-03-16 13:36:18
+Zadara,United States,https://www.zadara.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:36:58
+Adaptive ML,France,https://www.adaptive-ml.com,Technology,error,Page.content: Unable to retrieve content because the page is navigating and changing the content.,2026-03-16 13:37:33
+Aigen,United States,https://www.aigen.io,Technology,error,Page.content: Unable to retrieve content because the page is navigating and changing the content.,2026-03-16 13:38:08
+ALLSIDES,United States,https://www.allsides.com,Technology,error,Page.content: Unable to retrieve content because the page is navigating and changing the content.,2026-03-16 13:38:42
+AlphaZ,United States,https://www.alphaz.ai,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:39:21
+Aqrose Technology,China,https://www.aqrose.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:40:00
+AuraML,United States,https://www.auraml.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:40:39
+Avrio AI,United States,https://www.avrioai.com,Technology,duplicate,Flagged as duplicate on second check,2026-03-16 13:41:19
+Biofy,United States,https://www.biofy.ai,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:41:59
+CAMB.AI,United States,https://camb.ai,Technology,error,Page.content: Unable to retrieve content because the page is navigating and changing the content.,2026-03-16 13:42:34
+CATCHES AI,United States,https://www.catchesai.com,Technology,error,Page.content: Unable to retrieve content because the page is navigating and changing the content.,2026-03-16 13:43:08
+ceramic.ai,United States,https://ceramic.ai,Technology,error,Page.content: Unable to retrieve content because the page is navigating and changing the content.,2026-03-16 13:43:44
+CodeRabbit,United States,https://www.coderabbit.ai,Technology,error,Page.content: Unable to retrieve content because the page is navigating and changing the content.,2026-03-16 13:44:19
+Deepdub,Israel,https://www.deepdub.ai,Technology,error,Page.content: Unable to retrieve content because the page is navigating and changing the content.,2026-03-16 13:44:53
+DeepInfra,United States,https://deepinfra.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:45:33
+Factory,United States,https://www.factory.ai,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:46:11
+FlexAI,France,https://www.flex.ai,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:46:51
+Flox,United States,https://flox.dev,Technology,duplicate,Flagged as duplicate on second check,2026-03-16 13:47:33
+Generative Bionics,United States,https://www.generativebionics.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:48:13
+Genspark,United States,https://www.genspark.ai,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:48:56
+Haptikos,Greece,https://www.haptikos.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:49:35
+H Company,France,https://www.h.company,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:50:15
+Heidi,Australia,https://www.heidihealth.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:50:54
+HUMANOID,United States,https://www.humanoid.com,Technology,error,Page.content: Unable to retrieve content because the page is navigating and changing the content.,2026-03-16 13:51:30
+Krinwave Technology,South Korea,https://www.krinwave.com,Technology,error,Page.content: Unable to retrieve content because the page is navigating and changing the content.,2026-03-16 13:52:06
+lakeFS,Israel,https://lakefs.io,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:52:46
+Lexlegis.ai,India,https://www.lexlegis.ai,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:53:24
+Manus,China,https://www.manus.im,Technology,error,Page.content: Unable to retrieve content because the page is navigating and changing the content.,2026-03-16 13:53:59
+Marketeam.ai,Israel,https://www.marketeam.ai,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:54:39
+MetAI,United States,https://www.metai.com,Technology,error,Did not redirect. URL: https://byteplus.lightning.force.com/lightning/r/Account/001RC00001K7nJKYAZ/view,2026-03-16 13:55:17
+Mirror Security,United States,https://www.mirrorsecurity.ai,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:55:56
+Modal,United States,https://modal.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:56:36
+Photoroom,France,https://www.photoroom.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:57:17
+Plurai,Israel,https://www.plurai.ai,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:57:55
+PYLER,South Korea,https://www.pyler.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:58:33
+Quantum Brilliance,Australia,https://quantumbrilliance.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:59:11
+Rox,United States,https://www.rox.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 13:59:52
+San Francisco Compute Company,United States,https://www.sfcompute.com,Technology,error,Page.content: Unable to retrieve content because the page is navigating and changing the content.,2026-03-16 14:00:30
+SkillReal,Israel,https://www.skillreal.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 14:01:10
+Skymeric Technologies,United States,https://www.skymeric.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 14:01:47
+Spingence Technology,Taiwan,https://www.spingence.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 14:02:27
+SpiralAI,United States,https://www.spiralai.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 14:03:02
+SpiralDB,United States,https://www.spiraldb.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 14:03:41
+SuperAnnotate,United States,https://www.superannotate.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 14:04:20
+Superb AI,South Korea,https://www.superb-ai.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 14:05:29
+SurrealDB,United States,https://surrealdb.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 14:06:10
+SynaXG,United States,https://www.synaxg.com,Technology,error,"Page.goto: net::ERR_ABORTED at https://byteplus.lightning.force.com/lightning/page/home
+Call log:
+  - navigating to ""https://byteplus.lightning.force.com/lightning/page/home"", waiting until ""load""
+",2026-03-16 14:06:45
+Tripo,United States,https://www.tripo3d.ai,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 14:07:23
+Type One Energy,United States,https://www.typeoneenergy.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 14:08:01
+Tzafon,Israel,https://www.tzafon.ai,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 14:08:39
+Verobotics,United States,https://www.verobotics.com,Technology,error,Page.content: Unable to retrieve content because the page is navigating and changing the content.,2026-03-16 14:09:14
+Vortex Imaging,United States,https://www.vortex-imaging.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 14:09:55
+Whale,United States,https://www.whale.io,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 14:10:37
+WideBot AI,Egypt,https://www.widebot.net,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 14:11:47
+WisdomAI,United States,https://www.wisdomai.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 14:12:25
+ZEDEDA,United States,https://www.zededa.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-16 14:13:05

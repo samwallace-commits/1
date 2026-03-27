@@ -1,0 +1,71 @@
+2026-03-13 16:34:12,318  INFO      Loaded 5 companies from companies.csv
+2026-03-13 16:34:14,747  INFO      Opening Salesforce - please log in and complete MFA manually.
+2026-03-13 16:34:14,747  INFO      The script will wait until you are fully logged in.
+2026-03-13 16:35:47,841  INFO      Logged in successfully - starting automation.
+2026-03-13 16:35:47,841  INFO      
+[1/5] 'Company 1' / 'United Kingdom'
+2026-03-13 16:35:47,842  INFO        Checking: 'Company 1' / 'United Kingdom'
+2026-03-13 16:35:56,789  INFO        NOT FOUND - will create.
+2026-03-13 16:35:56,789  INFO        Creating: 'Company 1' (United Kingdom)
+2026-03-13 16:36:01,907  INFO        Waiting for form...
+2026-03-13 16:36:04,560  INFO        Account Name: 'Company 1'
+2026-03-13 16:36:05,443  INFO        Website: 'https://www.company1.co.uk'
+2026-03-13 16:36:05,447  WARNING     Industry option not found in dropdown.
+2026-03-13 16:36:06,754  WARNING     Billing Country 'United Kingdom' not found in dropdown.
+2026-03-13 16:36:13,113  WARNING     Duplicate alert: 'duplicate'
+2026-03-13 16:36:14,569  INFO        Cancelled duplicate - moving on.
+2026-03-13 16:36:17,407  INFO      
+[2/5] 'Company 2' / 'United Kingdom'
+2026-03-13 16:36:17,407  INFO        Checking: 'Company 2' / 'United Kingdom'
+2026-03-13 16:36:26,523  INFO        NOT FOUND - will create.
+2026-03-13 16:36:26,523  INFO        Creating: 'Company 2' (United Kingdom)
+2026-03-13 16:36:32,614  INFO        Waiting for form...
+2026-03-13 16:36:35,098  INFO        Account Name: 'Company 2'
+2026-03-13 16:36:35,828  INFO        Website: 'https://www.company2.co.uk'
+2026-03-13 16:36:35,833  WARNING     Industry option not found in dropdown.
+2026-03-13 16:36:37,250  WARNING     Billing Country 'United Kingdom' not found in dropdown.
+2026-03-13 16:36:43,382  WARNING     Duplicate alert: 'duplicate'
+2026-03-13 16:36:45,335  INFO        Cancelled duplicate - moving on.
+2026-03-13 16:36:49,258  INFO      
+[3/5] 'Company 3' / 'United Kingdom'
+2026-03-13 16:36:49,258  INFO        Checking: 'Company 3' / 'United Kingdom'
+2026-03-13 16:37:00,245  INFO        NOT FOUND - will create.
+2026-03-13 16:37:00,245  INFO        Creating: 'Company 3' (United Kingdom)
+2026-03-13 16:37:05,229  INFO        Waiting for form...
+2026-03-13 16:37:07,471  INFO        Account Name: 'Company 3'
+2026-03-13 16:37:08,083  INFO        Website: 'https://www.company3.co.uk'
+2026-03-13 16:37:08,087  WARNING     Industry option not found in dropdown.
+2026-03-13 16:37:09,566  WARNING     Billing Country 'United Kingdom' not found in dropdown.
+2026-03-13 16:37:15,638  WARNING     Duplicate alert: 'duplicate'
+2026-03-13 16:37:17,034  INFO        Cancelled duplicate - moving on.
+2026-03-13 16:37:21,007  INFO      
+[4/5] 'Company 4' / 'United Kingdom'
+2026-03-13 16:37:21,008  INFO        Checking: 'Company 4' / 'United Kingdom'
+2026-03-13 16:37:32,105  INFO        NOT FOUND - will create.
+2026-03-13 16:37:32,105  INFO        Creating: 'Company 4' (United Kingdom)
+2026-03-13 16:37:37,460  INFO        Waiting for form...
+2026-03-13 16:37:40,425  INFO        Account Name: 'Company 4'
+2026-03-13 16:37:41,268  INFO        Website: 'https://www.company4.co.uk'
+2026-03-13 16:37:41,274  WARNING     Industry option not found in dropdown.
+2026-03-13 16:37:42,477  WARNING     Billing Country 'United Kingdom' not found in dropdown.
+2026-03-13 16:37:48,887  WARNING     Duplicate alert: 'duplicate'
+2026-03-13 16:37:50,741  INFO        Cancelled duplicate - moving on.
+2026-03-13 16:37:53,173  INFO      
+[5/5] 'Company 5' / 'United Kingdom'
+2026-03-13 16:37:53,174  INFO        Checking: 'Company 5' / 'United Kingdom'
+2026-03-13 16:38:02,138  INFO        NOT FOUND - will create.
+2026-03-13 16:38:02,138  INFO        Creating: 'Company 5' (United Kingdom)
+2026-03-13 16:38:07,628  INFO        Waiting for form...
+2026-03-13 16:38:10,590  INFO        Account Name: 'Company 5'
+2026-03-13 16:38:11,398  INFO        Website: 'https://www.company5.co.uk'
+2026-03-13 16:38:11,404  WARNING     Industry option not found in dropdown.
+2026-03-13 16:38:12,793  WARNING     Billing Country 'United Kingdom' not found in dropdown.
+2026-03-13 16:38:19,856  WARNING     Duplicate alert: 'duplicate'
+2026-03-13 16:38:21,712  INFO        Cancelled duplicate - moving on.
+2026-03-13 16:38:24,246  INFO      
+==========================================================
+2026-03-13 16:38:24,246  INFO      RUN COMPLETE
+2026-03-13 16:38:24,247  INFO      ==========================================================
+2026-03-13 16:38:24,247  INFO        DUPLICATE       5       SF flagged duplicate - exists in another region
+2026-03-13 16:38:24,247  INFO      
+Results saved to: results_20260313_163824.csv

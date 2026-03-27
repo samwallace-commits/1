@@ -1,0 +1,432 @@
+account name,billing country,website url
+Amazon Web Services,United States,https://aws.amazon.com
+CoreWeave,United States,https://www.coreweave.com
+Dell Technologies,United States,https://www.dell.com
+Google Cloud,United States,https://cloud.google.com
+Hewlett Packard Enterprise,United States,https://www.hpe.com
+Microsoft,United States,https://www.microsoft.com
+Nebius,Netherlands,https://nebius.com
+Oracle,United States,https://www.oracle.com
+Aivres,United States,https://www.aivres.com
+ASUS,Taiwan,https://www.asus.com
+Cisco,United States,https://www.cisco.com
+DDN,United States,https://www.ddn.com
+Delta Electronics,Taiwan,https://www.deltaww.com
+EY,United Kingdom,https://www.ey.com
+Hon Hai Technology Group,Taiwan,https://www.foxconn.com
+Giga Computing,Taiwan,https://www.gigacomputing.com
+Lenovo,China,https://www.lenovo.com
+Nscale,United Kingdom,https://www.nscale.com
+PNY,United States,https://www.pny.com
+Quanta Cloud Technology,Taiwan,https://www.qct.io
+Supermicro,United States,https://www.supermicro.com
+Tata Consultancy Services,India,https://www.tcs.com
+Together AI,United States,https://www.together.ai
+Vertiv,United States,https://www.vertiv.com
+Wistron,Taiwan,https://www.wistron.com
+World Wide Technology,United States,https://www.wwt.com
+Accenture,Ireland,https://www.accenture.com
+AHEAD,United States,https://www.ahead.com
+Akamai,United States,https://www.akamai.com
+CoolIT Systems,Canada,https://www.coolitsystems.com
+CrowdStrike,United States,https://www.crowdstrike.com
+Crusoe,United States,https://www.crusoeenergy.com
+Deloitte,United States,https://www.deloitte.com
+Firmus,Norway,https://www.firmus.no
+HP,United States,https://www.hp.com
+IBM,United States,https://www.ibm.com
+IREN,Australia,https://www.iren.com
+Lambda,United States,https://lambdalabs.com
+Micron,United States,https://www.micron.com
+Mistral AI,France,https://mistral.ai
+NetApp,United States,https://www.netapp.com
+Radiant,United States,https://www.radiantnuclear.com
+Samsung Semiconductor,South Korea,https://semiconductor.samsung.com
+SAP,Germany,https://www.sap.com
+ServiceNow,United States,https://www.servicenow.com
+SK hynix,South Korea,https://www.skhynix.com
+VAST Data,United States,https://www.vastdata.com
+Vultr,United States,https://www.vultr.com
+Advantech,Taiwan,https://www.advantech.com
+Agile Robots,Germany,https://www.agile-robots.com
+Baseten,United States,https://www.baseten.co
+Cadence,United States,https://www.cadence.com
+Capital One,United States,https://www.capitalone.com
+CDW,United States,https://www.cdw.com
+Cloudflare,United States,https://www.cloudflare.com
+Core42,United Arab Emirates,https://www.core42.ai
+Databricks,United States,https://www.databricks.com
+Eaton,Ireland,https://www.eaton.com
+Equinix,United States,https://www.equinix.com
+Everpure,United States,https://www.everpure.com
+Fireworks AI,United States,https://fireworks.ai
+Global AI,United States,https://www.globalai.com
+HCLTech,India,https://www.hcltech.com
+Hitachi,Japan,https://www.hitachi.com
+Hyve Solutions Corporation,United States,https://www.hyvesolutions.com
+Infosys,India,https://www.infosys.com
+Inventec,Taiwan,https://www.inventec.com
+Lightning AI,United States,https://lightning.ai
+Lightwheel,United States,https://www.lightwheel.ai
+LITEON,Taiwan,https://www.liteon.com
+Meta,United States,https://www.meta.com
+MSI,Taiwan,https://www.msi.com
+Nokia,Finland,https://www.nokia.com
+PEGATRON,Taiwan,https://www.pegatron.com
+Penguin,United States,https://www.penguinsolutions.com
+SHI,United States,https://www.shi.com
+Simplismart,India,https://www.simplismart.ai
+SoftServe,Ukraine,https://www.softserveinc.com
+Synopsys,United States,https://www.synopsys.com
+WEKA,United States,https://www.weka.io
+Yotta Data Services,India,https://www.yotta.com
+ABB,Switzerland,https://www.abb.com
+Anaconda,United States,https://www.anaconda.com
+Arrow Electronics,United States,https://www.arrow.com
+ASRock Rack,Taiwan,https://www.asrockrack.com
+Astera Labs,United States,https://www.asteralabs.com
+Lockheed Martin,United States,https://www.lockheedmartin.com
+Capgemini,France,https://www.capgemini.com
+Cirrascale,United States,https://www.cirrascale.com
+ClickHouse,United States,https://clickhouse.com
+Cognizant,United States,https://www.cognizant.com
+CommScope,United States,https://www.commscope.com
+Compal Servers,Taiwan,https://www.compal.com
+Core Scientific,United States,https://www.corescientific.com
+Cursor,United States,https://www.cursor.so
+Dataiku,France,https://www.dataiku.com
+DDC Solutions,United States,https://www.ddcsolutions.com
+Dream,United States,https://dream.com
+EDB,United States,https://www.enterprisedb.com
+EdgeConneX,United States,https://www.edgeconnex.com
+EDOM,Taiwan,https://www.edom.com.tw
+Elastic,United States,https://www.elastic.co
+ElevenLabs,United States,https://elevenlabs.io
+EXL,United States,https://www.exlservice.com
+F5,United States,https://www.f5.com
+Glean,United States,https://www.glean.com
+GMI Cloud,United States,https://www.gmicloud.ai
+Hydra Host,United States,https://www.hydrahost.com
+Ingram Micro,United States,https://www.ingrammicro.com
+Intel,United States,https://www.intel.com
+Intelliflex,United States,https://www.intelliflexsolutions.com
+KIOXIA America,United States,https://www.kioxia.com
+Lablup,South Korea,https://www.lablup.com
+LiveX,United States,https://www.livex.ai
+LTM,United States,https://www.ltm.com
+L&T Technology Services,India,https://www.ltts.com
+Marvik,Norway,https://www.marvik.ai
+Megmeet,China,https://www.megmeet.com
+MiTAC Computing,Taiwan,https://www.mitac.com
+Netris,United States,https://www.netris.ai
+NTT DATA,Japan,https://www.nttdata.com
+Nutanix,United States,https://www.nutanix.com
+nVent,Ireland,https://www.nvent.com
+PwC,United Kingdom,https://www.pwc.com
+Quantinuum,United States,https://www.quantinuum.com
+Rafay,United States,https://www.rafay.co
+Red Hat,United States,https://www.redhat.com
+Sanmina Corporation,United States,https://www.sanmina.com
+Seagate,United States,https://www.seagate.com
+Siemens,Germany,https://www.siemens.com
+Silicon Motion,United States,https://www.siliconmotion.com
+Solidigm,United States,https://www.solidigm.com
+Spectro Cloud,United States,https://www.spectrocloud.com
+Tech Mahindra,India,https://www.techmahindra.com
+Trend Micro,Japan,https://www.trendmicro.com
+vCluster,Germany,https://www.vcluster.com
+WD,United States,https://www.westerndigital.com
+Wipro,India,https://www.wipro.com
+ZutaCore,Israel,https://www.zutacore.com
+MediaTek,Taiwan,https://www.mediatek.com
+Pellera,United States,https://www.pellera.ai
+Salesforce,United States,https://www.salesforce.com
+TSMC,Taiwan,https://www.tsmc.com
+5C,United States,https://www.5c.ai
+AAEON,Taiwan,https://www.aaeon.com
+Abridge,United States,https://www.abridge.com
+Accelsius,United States,https://www.accelsius.com
+Adaption,United States,https://www.adaption.ai
+ADLINK Technology,Taiwan,https://www.adlinktech.com
+Aetina Corporation,Taiwan,https://www.aetina.com
+AI21,Israel,https://www.ai21.com
+AIBLE,United States,https://www.aible.com
+AIC Inc,Taiwan,https://www.aicipc.com
+AInvest,United States,https://www.ainvest.com
+Ten,United States,https://www.ten.ai
+Aligned Data Centers,United States,https://www.aligned.com
+Altos Computing,Taiwan,https://www.altos.com
+AMAX,United States,https://www.amaxchina.com
+Amdocs,United States,https://www.amdocs.com
+Amphenol Communications Solutions,United States,https://www.amphenol-acs.com
+Analog Devices,United States,https://www.analog.com
+Applied Digital,United States,https://www.applieddigital.com
+APPRO Photoelectron,Taiwan,https://www.appro.com.tw
+Arango,United States,https://www.arangodb.com
+Arize AI,United States,https://www.arize.com
+Arrcus,United States,https://www.arrcus.com
+AUMOVIO,Taiwan,https://www.aumovio.com
+Aurora,United States,https://www.aurora.tech
+AVerMedia Technologies,Taiwan,https://www.avermedia.com
+Aviz Networks,United States,https://www.aviznetworks.com
+Axiomtek,Taiwan,https://www.axiomtek.com
+Barco,Belgium,https://www.barco.com
+Basler AG,Germany,https://www.baslerweb.com
+Beamr,Israel,https://www.beamr.com
+Bechtel,United States,https://www.bechtel.com
+Beehe Electric,China,https://www.beehe.com
+Bellwether Electronic Corp,Taiwan,https://www.bellwether.com.tw
+Berkeley Communications,United States,https://www.berkeleycom.com
+Bitdeer AI,Singapore,https://www.bitdeer.com
+BizLink Technology,Taiwan,https://www.bizlinktech.com
+BNY,United States,https://www.bny.com
+Bones Studio,United States,https://www.bonesstudio.com
+Booz Allen,United States,https://www.boozallen.com
+Boyd,United States,https://www.boydcorp.com
+Bria,Israel,https://bria.ai
+Bulk Infrastructure,Norway,https://www.bulk.no
+Canonical,United Kingdom,https://www.canonical.com
+Carahsoft Technology,United States,https://www.carahsoft.com
+Cerebro,United States,https://www.cerebroapp.com
+Chai Discovery,United States,https://www.chaidiscovery.com
+Check Point Software Technologies,Israel,https://www.checkpoint.com
+Chenbro,Taiwan,https://www.chenbro.com
+Classiq Technologies,Israel,https://www.classiq.io
+ClearML,Israel,https://clear.ml
+Clockwork,United States,https://www.clockwork.io
+Cloudian,United States,https://cloudian.com
+Cohere,Canada,https://cohere.com
+Cohere Technologies,United States,https://www.cohere-tech.com
+Cohesity,United States,https://www.cohesity.com
+Connect Tech,Canada,https://www.connecttech.com
+Contextual AI,United States,https://contextual.ai
+CPC,United States,https://www.colder.com
+Cyborg,United States,https://www.cyborg.ai
+D3 Embedded,United States,https://www.d3embedded.com
+Dassault Systemes,France,https://www.3ds.com
+DataRobot,United States,https://www.datarobot.com
+Decart,Israel,https://www.decart.ai
+Deepchecks,Israel,https://www.deepchecks.com
+Deepgram,United States,https://deepgram.com
+DeepHow,United States,https://www.deephow.com
+Deeproute AI,China,https://www.deeproute.ai
+Deepwave,United States,https://www.deepwavedigital.com
+Delos Data,United States,https://www.delosdata.com
+Deutsche Telekom,Germany,https://www.telekom.com
+DG Matrix,United States,https://www.dgmatrix.com
+DigitalOcean,United States,https://www.digitalocean.com
+Distributional,United States,https://www.distributional.com
+Docker,United States,https://www.docker.com
+Domino Data Lab,United States,https://www.dominodatalab.com
+Dyna Robotics,United States,https://www.dynarobotics.com
+Dynatrace,United States,https://www.dynatrace.com
+E2E Networks,India,https://www.e2enetworks.com
+e-con Systems,India,https://www.e-consystems.com
+EIZO Rugged Solutions,United States,https://www.eizorugged.com
+Emerald AI,United States,https://www.emeraldai.com
+Enactic,United States,https://www.enactic.com
+Encord,United Kingdom,https://encord.com
+EverFocus,Taiwan,https://www.everfocus.com
+Exxact,United States,https://www.exxactcorp.com
+Fiddler AI,United States,https://www.fiddler.ai
+Field AI,United States,https://www.field-ai.com
+Flex,Singapore,https://flex.com
+Flexcompute,United States,https://www.flexcompute.com
+Fogsphere,United States,https://www.fogsphere.com
+Fortanix,United States,https://www.fortanix.com
+FPT,Vietnam,https://www.fpt.com
+FriendliAI,South Korea,https://friendli.ai
+Frore Systems,United States,https://www.froresystems.com
+Fu2re,United States,https://www.fu2re.com
+Future Tech,United States,https://www.futuretech.com
+GALBOT,China,https://www.galbot.com
+Gatik,United States,https://www.gatik.ai
+Gcore,Luxembourg,https://gcore.com
+Geely Auto Group,China,https://www.geely.com
+GE Vernova,United States,https://www.gevernova.com
+Graid Technology,Taiwan,https://www.graidtech.com
+H2O.ai,United States,https://www.h2o.ai
+Hammerspace,United States,https://www.hammerspace.com
+Hexagon Robotics,United States,https://www.hexagon.com
+idealworks,Germany,https://www.idealworks.com
+Ignitarium,India,https://www.ignitarium.com
+Infleqtion,United States,https://www.infleqtion.com
+Innoactive,Germany,https://www.innoactive.io
+Innodisk Corporation,Taiwan,https://www.innodisk.com
+Instrumental,United States,https://www.instrumental.com
+IQM Quantum Computers,Finland,https://www.meetiqm.com
+IQVIA,United States,https://www.iqvia.com
+Jacobs,United States,https://www.jacobs.com
+Jump Trading,United States,https://www.jumptrading.com
+Keysight,United States,https://www.keysight.com
+KION,Germany,https://www.kiongroup.com
+KX,United States,https://kx.com
+Lanner Electronics,Taiwan,https://www.lannerinc.com
+Latitude.sh,Brazil,https://www.latitude.sh
+Lattice Semiconductor,United States,https://www.latticesemi.com
+LEM Surgical,Switzerland,https://www.lem-surgical.com
+Leopard Imaging,United States,https://www.leopardimaging.com
+Lightricks,Israel,https://www.lightricks.com
+Lila Sciences,United States,https://www.lilasciences.com
+LILT,United States,https://lilt.com
+Linker Vision,Taiwan,https://www.linkervision.com
+Liqid,United States,https://www.liqid.com
+Lucid,United States,https://lucid.co
+Luminary,United States,https://www.luminarycloud.com
+Lyzr.ai,United States,https://www.lyzr.ai
+Manycore Tech,China,https://www.manycoretech.com
+Mark III Systems,United States,https://www.markiiisys.com
+Microway,United States,https://www.microway.com
+Milestone Systems,Denmark,https://www.milestonesys.com
+MinIO,United States,https://min.io
+Mirantis,United States,https://www.mirantis.com
+Mitsubishi Heavy Industries,Japan,https://www.mhi.com
+Modular,United States,https://www.modular.com
+Multiverse Computing,Spain,https://www.multiversecomputing.com
+Murata Manufacturing,Japan,https://www.murata.com
+Nanyang Biologics,Singapore,https://www.nanyang-biologics.com
+Neousys Technology,Taiwan,https://www.neousys-tech.com
+Neural Concept,Switzerland,https://www.neuralconcept.com
+NEXCOM International,Taiwan,https://www.nexcom.com
+Noble Machines,United States,https://www.noblemachines.com
+ODINN,Iceland,https://www.odinn.ai
+One Stop Systems,United States,https://www.onestopsystems.com
+onsemi,United States,https://www.onsemi.com
+Onyx Healthcare,Taiwan,https://www.onyx-healthcare.com
+OpenEvidence,United States,https://www.openevidence.com
+OpenNebula Systems,Spain,https://opennebula.io
+Opentrons,United States,https://opentrons.com
+Parallel Domain,United States,https://paralleldomain.com
+Pasqal,France,https://www.pasqal.com
+PC Partner Technology,Singapore,https://www.pcpartner.com
+Peritas AI,United States,https://www.peritasai.com
+Persona AI,United States,https://www.persona.com
+Personal AI,United States,https://www.personal.ai
+Phaidra,United States,https://www.phaidra.ai
+Phison Technology,Taiwan,https://www.phison.com
+Physicl,United States,https://www.physicl.com
+PlusAI,United States,https://www.plusai.com
+Premio,United States,https://www.premioinc.com
+ProHawk AI,United States,https://www.prohawk.ai
+Protopia AI,United States,https://www.protopia.ai
+PsiQuantum,United States,https://www.psiquantum.com
+PTC,United States,https://www.ptc.com
+Qblox,Netherlands,https://www.qblox.com
+Q-CTRL,Australia,https://q-ctrl.com
+Qodo,Israel,https://www.qodo.ai
+Qt Group,Finland,https://www.qt.io
+Quantum Machines,Israel,https://www.quantum-machines.co
+Quobyte,Germany,https://www.quobyte.com
+Reflection,United States,https://www.reflection.ai
+Rescale,United States,https://rescale.com
+Richtech Robotics,United States,https://www.richtechrobotics.com
+Rigetti Computing,United States,https://www.rigetti.com
+Roboflow,United States,https://roboflow.com
+Rockwell Automation,United States,https://www.rockwellautomation.com
+ScaleFlux,United States,https://www.scaleflux.com
+SecEdge,United States,https://www.secedge.com
+Seeed Studio,China,https://www.seeedstudio.com
+Sharpa,United States,https://www.sharpa.ai
+Silicon Highway,United Kingdom,https://www.silicon-highway.com
+SimScale,Germany,https://www.simscale.com
+Singtel,Singapore,https://www.singtel.com
+SoftBank,Japan,https://www.softbank.jp
+Solomon Technology Corporation,Taiwan,https://www.solomon-3d.com
+SoundHound AI,United States,https://www.soundhound.com
+SourceCode,United States,https://www.sourcecodecr.com
+SqueezeBits,South Korea,https://www.squeezebits.com
+StarBot,United States,https://www.starbot.ai
+Sterling,United States,https://www.sterlingcheck.com
+StudyFetch,United States,https://www.studyfetch.com
+SUSE,Germany,https://www.suse.com
+Switch,United States,https://www.switch.com
+Sword Health,United States,https://swordhealth.com
+Tailscale,Canada,https://tailscale.com
+TD Synnex,United States,https://www.tdsynnex.com
+Telit,United Kingdom,https://www.telit.com
+TELUS,Canada,https://www.telus.com
+Tensor,United States,https://www.tensor.com
+Tensormesh,United States,https://www.tensormesh.com
+Teradata,United States,https://www.teradata.com
+Teradyne,United States,https://www.teradyne.com
+Texas Instruments,United States,https://www.ti.com
+Thermo Fisher Scientific,United States,https://www.thermofisher.com
+Thoughtworks,United States,https://www.thoughtworks.com
+Trane Technologies,Ireland,https://www.tranetechnologies.com
+Trinity,United States,https://www.trinity.com
+Tulip,United States,https://tulip.co
+UL Solutions,United States,https://www.ul.com
+Union.ai,United States,https://www.union.ai
+Unitree Robotics,China,https://www.unitree.com
+Unstructured,United States,https://unstructured.io
+Upscale AI,United States,https://www.upscale.ai
+Utilidata,United States,https://www.utilidata.com
+VDURA,United States,https://www.vdura.com
+Vecow,Taiwan,https://www.vecow.com
+Vention,Canada,https://www.vention.io
+VESSL AI,South Korea,https://vessl.ai
+Visteon Corporation,United States,https://www.visteon.com
+VITURE,China,https://www.viture.com
+Voxel51,United States,https://voxel51.com
+Wayve,United Kingdom,https://wayve.ai
+WeRide,China,https://www.weride.ai
+WOLF Advanced Technology,Canada,https://www.wolfadvancedtechnology.com
+xpander.ai,United States,https://www.xpander.ai
+XRlabs,Israel,https://www.xrlabs.com
+YUAN High-Tech Development,Taiwan,https://www.yuan.com.tw
+Zadara,United States,https://www.zadara.com
+Adaptive ML,France,https://www.adaptive-ml.com
+Aigen,United States,https://www.aigen.io
+ALLSIDES,United States,https://www.allsides.com
+AlphaZ,United States,https://www.alphaz.ai
+Aqrose Technology,China,https://www.aqrose.com
+AuraML,United States,https://www.auraml.com
+Avrio AI,United States,https://www.avrioai.com
+Biofy,United States,https://www.biofy.ai
+CAMB.AI,United States,https://camb.ai
+CATCHES AI,United States,https://www.catchesai.com
+ceramic.ai,United States,https://ceramic.ai
+CodeRabbit,United States,https://www.coderabbit.ai
+Deepdub,Israel,https://www.deepdub.ai
+DeepInfra,United States,https://deepinfra.com
+Factory,United States,https://www.factory.ai
+FlexAI,France,https://www.flex.ai
+Flox,United States,https://flox.dev
+Generative Bionics,United States,https://www.generativebionics.com
+Genspark,United States,https://www.genspark.ai
+Haptikos,Greece,https://www.haptikos.com
+H Company,France,https://www.h.company
+Heidi,Australia,https://www.heidihealth.com
+HUMANOID,United States,https://www.humanoid.com
+Krinwave Technology,South Korea,https://www.krinwave.com
+lakeFS,Israel,https://lakefs.io
+Lexlegis.ai,India,https://www.lexlegis.ai
+Manus,China,https://www.manus.im
+Marketeam.ai,Israel,https://www.marketeam.ai
+MetAI,United States,https://www.metai.com
+Mirror Security,United States,https://www.mirrorsecurity.ai
+Modal,United States,https://modal.com
+Photoroom,France,https://www.photoroom.com
+Plurai,Israel,https://www.plurai.ai
+PYLER,South Korea,https://www.pyler.com
+Quantum Brilliance,Australia,https://quantumbrilliance.com
+Rox,United States,https://www.rox.com
+San Francisco Compute Company,United States,https://www.sfcompute.com
+SkillReal,Israel,https://www.skillreal.com
+Skymeric Technologies,United States,https://www.skymeric.com
+Spingence Technology,Taiwan,https://www.spingence.com
+SpiralAI,United States,https://www.spiralai.com
+SpiralDB,United States,https://www.spiraldb.com
+SuperAnnotate,United States,https://www.superannotate.com
+Superb AI,South Korea,https://www.superb-ai.com
+SurrealDB,United States,https://surrealdb.com
+SynaXG,United States,https://www.synaxg.com
+Tripo,United States,https://www.tripo3d.ai
+Type One Energy,United States,https://www.typeoneenergy.com
+Tzafon,Israel,https://www.tzafon.ai
+Verobotics,United States,https://www.verobotics.com
+Vortex Imaging,United States,https://www.vortex-imaging.com
+Whale,United States,https://www.whale.io
+WideBot AI,Egypt,https://www.widebot.net
+WisdomAI,United States,https://www.wisdomai.com
+ZEDEDA,United States,https://www.zededa.com

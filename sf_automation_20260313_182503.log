@@ -1,0 +1,54 @@
+2026-03-13 18:25:03,336  INFO      Loaded 4 companies from companies.csv
+2026-03-13 18:25:07,639  INFO      Opening Salesforce - please log in and complete MFA.
+2026-03-13 18:25:10,016  INFO      Waiting for you to log in - you have 3 minutes...
+2026-03-13 18:25:12,536  INFO      Checking for Continue button...
+2026-03-13 18:25:28,632  INFO      Logged in - starting automation.
+2026-03-13 18:25:28,632  INFO      
+[1/4] 'Company A' / 'United Kingdom'
+2026-03-13 18:25:28,632  INFO        Checking: 'Company A' / 'United Kingdom'
+2026-03-13 18:25:42,613  INFO        NOT FOUND - will create.
+2026-03-13 18:25:42,613  INFO        Creating: 'Company A' (United Kingdom)
+2026-03-13 18:25:46,964  INFO        Waiting for form...
+2026-03-13 18:26:46,971  ERROR       Form timed out.
+2026-03-13 18:26:46,972  INFO      
+[2/4] 'Company B' / 'United States'
+2026-03-13 18:26:46,972  INFO        Checking: 'Company B' / 'United States'
+2026-03-13 18:27:02,516  INFO        NOT FOUND - will create.
+2026-03-13 18:27:02,517  INFO        Creating: 'Company B' (United States) [CROSSBORDER]
+2026-03-13 18:27:08,054  INFO        Waiting for form...
+2026-03-13 18:27:19,612  INFO        Account Name: 'Company B'
+2026-03-13 18:27:20,229  INFO        Website: 'https://www.companyb.com'
+2026-03-13 18:27:22,355  INFO        Industry set to: 'Technology'
+2026-03-13 18:27:24,530  INFO        Billing Country: 'United States'
+2026-03-13 18:27:32,748  WARNING     Duplicate alert: 'duplicate'
+2026-03-13 18:27:38,084  INFO      
+[3/4] 'Company A' / 'United Kingdom'
+2026-03-13 18:27:38,084  INFO        Checking: 'Company A' / 'United Kingdom'
+2026-03-13 18:27:52,195  INFO        NOT FOUND - will create.
+2026-03-13 18:27:52,196  INFO        Creating: 'Company A' (United Kingdom)
+2026-03-13 18:27:57,368  INFO        Waiting for form...
+2026-03-13 18:28:00,120  INFO        Account Name: 'Company A'
+2026-03-13 18:28:00,969  INFO        Website: 'https://www.companya.co.uk'
+2026-03-13 18:28:03,360  INFO        Industry set to: 'Technology'
+2026-03-13 18:28:05,864  INFO        Billing Country: 'United Kingdom'
+2026-03-13 18:28:12,689  WARNING     Duplicate alert: 'duplicate'
+2026-03-13 18:28:18,229  INFO      
+[4/4] 'Company B' / 'United States'
+2026-03-13 18:28:18,229  INFO        Checking: 'Company B' / 'United States'
+2026-03-13 18:28:32,126  INFO        NOT FOUND - will create.
+2026-03-13 18:28:32,127  INFO        Creating: 'Company B' (United States) [CROSSBORDER]
+2026-03-13 18:28:37,827  INFO        Waiting for form...
+2026-03-13 18:28:40,730  INFO        Account Name: 'Company B'
+2026-03-13 18:28:41,619  INFO        Website: 'https://www.companyb.com'
+2026-03-13 18:28:43,704  INFO        Industry set to: 'Technology'
+2026-03-13 18:28:45,908  INFO        Billing Country: 'United States'
+2026-03-13 18:28:52,950  WARNING     Duplicate alert: 'duplicate'
+2026-03-13 18:28:54,821  INFO        Cancelled duplicate - moving on.
+2026-03-13 18:28:59,455  INFO      
+==========================================================
+2026-03-13 18:28:59,455  INFO      RUN COMPLETE
+2026-03-13 18:28:59,455  INFO      ==========================================================
+2026-03-13 18:28:59,455  INFO        DUPLICATE             3       SF flagged duplicate - exists in another region
+2026-03-13 18:28:59,455  INFO        ERROR                 1       Unexpected failure - check log
+2026-03-13 18:28:59,455  INFO      
+Results saved to: results_20260313_182859.csv

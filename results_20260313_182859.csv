@@ -1,0 +1,5 @@
+account name,billing country,website url,industry,status,note,timestamp
+Company A,United Kingdom,https://www.companya.co.uk,Technology,error,Form timed out,2026-03-13 18:26:46
+Company B,United States,https://www.companyb.com,Technology,duplicate,Flagged as duplicate on second check,2026-03-13 18:27:38
+Company A,United Kingdom,https://www.companya.co.uk,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-13 18:28:18
+Company B,United States,https://www.companyb.com,Technology,duplicate,Flagged as duplicate - exists in another region,2026-03-13 18:28:59

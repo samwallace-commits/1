@@ -1,0 +1,32 @@
+2026-03-13 12:46:22,244  INFO      Loaded 5 companies from companies.csv
+2026-03-13 12:46:24,563  INFO      Logging into Salesforce...
+2026-03-13 12:46:27,635  INFO      Already authenticated.
+2026-03-13 12:46:27,861  INFO      Session saved. Future runs can use --load-session.
+2026-03-13 12:46:29,169  INFO      
+[1/5] 'Company 1' / 'United Kingdom'
+2026-03-13 12:46:29,169  INFO        Searching for: 'Company 1' / 'United Kingdom'
+2026-03-13 12:46:59,179  INFO        No match found for 'Company 1' / 'United Kingdom'
+2026-03-13 12:46:59,180  INFO        Creating: 'Company 1' (United Kingdom)
+2026-03-13 12:47:32,953  ERROR       Unexpected error for 'Company 1': Locator.scroll_into_view_if_needed: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("input[name='Name'], input[placeholder*='Account Name']").first
+    - waiting for navigation to finish...
+    - navigated to "https://byteplus.my.salesforce.com/"
+    - waiting for" https://byteplus.my.salesforce.com/" navigation to finish...
+
+2026-03-13 12:47:36,434  INFO      
+[2/5] 'Company 2' / 'United Kingdom'
+2026-03-13 12:47:36,434  INFO        Searching for: 'Company 2' / 'United Kingdom'
+2026-03-13 12:48:06,439  INFO        No match found for 'Company 2' / 'United Kingdom'
+2026-03-13 12:48:06,440  INFO        Creating: 'Company 2' (United Kingdom)
+2026-03-13 12:48:40,100  ERROR       Unexpected error for 'Company 2': Locator.scroll_into_view_if_needed: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("input[name='Name'], input[placeholder*='Account Name']").first
+    - waiting for" https://byteplus.my.salesforce.com/" navigation to finish...
+    - navigated to "https://byteplus.my.salesforce.com/_ui/identity/verification/method/ToopherVerificationFinishUi/e?tck=94afeec6-c943-4030-b05c-67da77402a97&vcsrf=pln1oESfdnIww8uo_GKG_sMn6gWHq_FIM5TeDr_BrWw7BjFaNV76xM…"
+
+2026-03-13 12:48:42,599  INFO      
+[3/5] 'Company 3' / 'United Kingdom'
+2026-03-13 12:48:42,600  INFO        Searching for: 'Company 3' / 'United Kingdom'
+2026-03-13 12:49:12,605  INFO        No match found for 'Company 3' / 'United Kingdom'
+2026-03-13 12:49:12,606  INFO        Creating: 'Company 3' (United Kingdom)
