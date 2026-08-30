@@ -16,6 +16,7 @@ Usage:
     python3 byteplus_seedllm.py --input research.csv --output seedllm_march.csv
 """
 
+import os
 import argparse
 import json
 import csv
@@ -23,7 +24,6 @@ import time
 import random
 import logging
 from pathlib import Path
-import os
 
 try:
     import anthropic
@@ -33,11 +33,9 @@ except ImportError as e:
     print("Run: pip3 install anthropic tavily-python")
     exit(1)
 
-# ── API Keys ──────────────────────────────────────────────────────────────────
 ANTHROPIC_API_KEY = os.environ["ANTHROPIC_API_KEY"]
 TAVILY_API_KEY    = os.environ["TAVILY_API_KEY"]
 
-# ── Seed LLM Product Context ──────────────────────────────────────────────────
 SEED_LLM_DESCRIPTION = """
 Seed LLM is BytePlus's large language model API (part of ByteDance).
 - Comparable performance to GPT-4 class models
@@ -49,7 +47,6 @@ Best for: any company currently using GPT-4, GPT-3.5, or other LLM APIs
 to power their product features, automation, or AI assistants.
 """
 
-# ── Peer References (rotating) ────────────────────────────────────────────────
 PEER_REFERENCES = [
     "companies across Europe are switching to Seed LLM to cut their OpenAI costs by 40-60%",
     "AI-native SaaS companies are using Seed LLM to reduce LLM infrastructure costs significantly",
@@ -63,14 +60,12 @@ def get_peer_ref():
     _peer_idx += 1
     return ref
 
-# ── Excluded verticals ────────────────────────────────────────────────────────
 EXCLUDED_KEYWORDS = [
     "aquaculture", "fish", "salmon", "biomedical", "protein design",
     "drug discovery", "clinical", "pharma", "agriculture", "livestock",
     "genomics", "pathology", "radiology", "medical imaging",
 ]
 
-# ── Framing ───────────────────────────────────────────────────────────────────
 FRAMING = """
 Key framing principles:
 - Lead with cost and speed — these are the two reasons companies switch LLM providers
@@ -83,11 +78,7 @@ Key framing principles:
 - Sound like a human, not a marketing email
 """
 
-logging.basicConfig(
-    level=logging.INFO,
-    format="%(asctime)s  %(message)s",
-    datefmt="%H:%M:%S"
-)
+logging.basicConfig(level=logging.INFO, format="%(asctime)s  %(message)s", datefmt="%H:%M:%S")
 log = logging.getLogger(__name__)
 
 
@@ -130,12 +121,7 @@ class SeedLLMAgent:
         log.info(f"  Researching: {name}")
         query = f"{name} {website} LLM OpenAI GPT AI product features 2024 2025"
         try:
-            results = self.tavily.search(
-                query=query,
-                search_depth="advanced",
-                max_results=5,
-                include_answer=True
-            )
+            results = self.tavily.search(query=query, search_depth="advanced", max_results=5, include_answer=True)
             parts = []
             if results.get("answer"):
                 parts.append(results["answer"])
@@ -160,7 +146,7 @@ Return ONLY a JSON object with these fields:
 {{
   "what_they_build": "One specific sentence about their core product — be concrete",
   "llm_usage": "Do they currently use GPT-4, OpenAI, or any LLM in their product? What specifically? Be direct. If not mentioned say 'Not confirmed'",
-  "recent_news": "Most recent notable event in last 6 months (funding, launch, hire, partnership) — or 'None found'",
+  "recent_news": "Most recent notable event in last 6 months or 'None found'",
   "llm_use_case": "The single most specific use case where Seed LLM would replace or enhance their current LLM usage — one sentence. If no clear LLM usage found, say 'Low fit — no confirmed LLM usage'",
   "fit": "High / Medium / Low — based on how clearly they are building with LLMs"
 }}
@@ -168,11 +154,7 @@ Return ONLY a JSON object with these fields:
 Be specific and factual. Do not invent information. Return ONLY the JSON object."""
 
         try:
-            response = self.claude.messages.create(
-                model="claude-opus-4-5",
-                max_tokens=600,
-                messages=[{"role": "user", "content": prompt}]
-            )
+            response = self.claude.messages.create(model="claude-opus-4-5", max_tokens=600, messages=[{"role": "user", "content": prompt}])
             text = response.content[0].text.strip()
             if text.startswith("```"):
                 text = text.split("```")[1]
@@ -182,20 +164,11 @@ Be specific and factual. Do not invent information. Return ONLY the JSON object.
             return json.loads(text)
         except Exception as e:
             log.warning(f"  Signal extraction failed: {e}")
-            return {
-                "what_they_build": description,
-                "llm_usage": "Not confirmed",
-                "recent_news": "None found",
-                "llm_use_case": "Low fit — no confirmed LLM usage",
-                "fit": "Low"
-            }
+            return {"what_they_build": description, "llm_usage": "Not confirmed", "recent_news": "None found", "llm_use_case": "Low fit — no confirmed LLM usage", "fit": "Low"}
 
     def draft_email(self, name, signals):
         if signals.get("fit") == "Low":
-            return {
-                "subject": "SKIP — low LLM fit",
-                "body": "SKIP — no confirmed LLM usage found. Remove or research manually."
-            }
+            return {"subject": "SKIP — low LLM fit", "body": "SKIP — no confirmed LLM usage found. Remove or research manually."}
 
         recent_hook = ""
         if signals["recent_news"] and signals["recent_news"] != "None found":
@@ -218,20 +191,9 @@ Seed LLM product: {SEED_LLM_DESCRIPTION}
 Peer reference: {peer_ref}
 
 Write a cold email:
-- Subject line: specific, no clickbait, ideally references their product or use case
-- Body: 4-5 sentences
-  * Open with direct value — specifically what switching to Seed LLM means for them (cost, speed)
-  * Reference their specific LLM use case so it feels researched
-  * One peer reference for credibility
-  * CTA: book a 15-minute call
+- Subject line: specific, no clickbait
+- Body: 4-5 sentences, direct value opening, one peer reference, CTA to book a 15-minute call
 - Sign off: Thanks, Sam.
-
-Rules:
-- Do NOT open with filler like "I hope this finds you well"
-- Do NOT mention ByteDance unless they ask
-- Do NOT be complimentary about their company
-- Frame it as an infrastructure decision, not a strategic pivot
-- Keep it human and direct
 
 Return ONLY a JSON object:
 {{
@@ -240,11 +202,7 @@ Return ONLY a JSON object:
 }}"""
 
         try:
-            response = self.claude.messages.create(
-                model="claude-opus-4-5",
-                max_tokens=600,
-                messages=[{"role": "user", "content": prompt}]
-            )
+            response = self.claude.messages.create(model="claude-opus-4-5", max_tokens=600, messages=[{"role": "user", "content": prompt}])
             text = response.content[0].text.strip()
             if text.startswith("```"):
                 text = text.split("```")[1]
@@ -260,87 +218,50 @@ Return ONLY a JSON object:
         log.info("=" * 55)
         log.info("BytePlus — Seed LLM Prospecting (Europe + Israel)")
         log.info("=" * 55)
-        log.info(f"Processing {len(companies)} companies...\n")
-
         results = []
-
         for i, company in enumerate(companies, 1):
             name = company.get("name", "")
             website = company.get("website", "")
             description = company.get("description", "")
             country = company.get("country", "")
-
             log.info(f"[{i}/{len(companies)}] {name}")
-
             raw = self.research(name, website)
             human_delay(1.0, 2.0)
-
             signals = self.extract_signals(name, website, description, raw)
             human_delay(1.0, 2.0)
-
             email = self.draft_email(name, signals)
             human_delay(1.0, 2.0)
-
             fit = signals.get("fit", "Low")
-            log.info(f"  ✓ Fit: {fit} | LLM usage: {signals.get('llm_usage', 'Unknown')[:60]}")
-
-            results.append({
-                "name": name,
-                "website": website,
-                "country": country,
-                "what_they_build": signals.get("what_they_build", ""),
-                "llm_usage": signals.get("llm_usage", ""),
-                "recent_news": signals.get("recent_news", ""),
-                "llm_use_case": signals.get("llm_use_case", ""),
-                "fit": fit,
-                "email_subject": email.get("subject", ""),
-                "email_body": email.get("body", ""),
-            })
-
-        # Sort: High fit first, then Medium, then Low
+            log.info(f"  ✓ Fit: {fit}")
+            results.append({"name": name, "website": website, "country": country, "what_they_build": signals.get("what_they_build", ""), "llm_usage": signals.get("llm_usage", ""), "recent_news": signals.get("recent_news", ""), "llm_use_case": signals.get("llm_use_case", ""), "fit": fit, "email_subject": email.get("subject", ""), "email_body": email.get("body", "")})
         fit_order = {"High": 0, "Medium": 1, "Low": 2}
         results.sort(key=lambda x: fit_order.get(x.get("fit", "Low"), 2))
-
         self._save(results, output_file)
-
         high = sum(1 for r in results if r["fit"] == "High")
         med = sum(1 for r in results if r["fit"] == "Medium")
         low = sum(1 for r in results if r["fit"] == "Low")
-        log.info(f"\nFit summary — High: {high} | Medium: {med} | Low: {low} (skip these)")
+        log.info(f"\nFit summary — High: {high} | Medium: {med} | Low: {low}")
 
     def _save(self, results, output_file):
         if not results:
-            log.warning("No results to save.")
             return
-
-        fields = [
-            "fit", "name", "website", "country",
-            "what_they_build", "llm_usage", "recent_news", "llm_use_case",
-            "email_subject", "email_body"
-        ]
-
+        fields = ["fit", "name", "website", "country", "what_they_build", "llm_usage", "recent_news", "llm_use_case", "email_subject", "email_body"]
         with open(output_file, "w", newline="", encoding="utf-8") as f:
             writer = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore")
             writer.writeheader()
             writer.writerows(results)
-
         log.info(f"Saved {len(results)} companies → {Path(output_file).absolute()}")
-        log.info("Next step: review High/Medium fits, add contacts via Apollo, send.")
 
 
 def main():
-    parser = argparse.ArgumentParser(description="BytePlus Seed LLM Prospecting — Europe + Israel")
-    parser.add_argument("--input", type=str, required=True,
-                        help="Input CSV (name, website, country, description)")
-    parser.add_argument("--output", type=str, default="byteplus_seedllm_outreach.csv",
-                        help="Output CSV filename")
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--input", type=str, required=True)
+    parser.add_argument("--output", type=str, default="byteplus_seedllm_outreach.csv")
     args = parser.parse_args()
-
     companies = load_input_csv(args.input)
     if not companies:
-        log.error("No companies found in input CSV.")
+        log.error("No companies found.")
         exit(1)
-
     agent = SeedLLMAgent()
     agent.process(companies, args.output)
 
