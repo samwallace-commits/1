@@ -15,6 +15,7 @@ Usage:
     python3 byteplus_stage2.py --input batch1_reviewed.csv --output outreach_march.csv
 """
 
+import os
 import argparse
 import json
 import csv
@@ -23,7 +24,6 @@ import random
 import logging
 from datetime import datetime
 from pathlib import Path
-import os
 
 try:
     import anthropic
@@ -33,25 +33,25 @@ except ImportError as e:
     print("Run: pip3 install anthropic tavily-python")
     exit(1)
 
-# ── API Keys ──────────────────────────────────────────────────────────────────
+# ── API Keys ────────────────────────────────────────────────────────────────────────────────
 ANTHROPIC_API_KEY = os.environ["ANTHROPIC_API_KEY"]
 TAVILY_API_KEY    = os.environ["TAVILY_API_KEY"]
 
-# ── BytePlus Products ─────────────────────────────────────────────────────────
+# ── BytePlus Products ────────────────────────────────────────────────────────────────────────────────
 PRODUCTS = {
     "Seedream": "AI image generation API — generates high-quality images at scale from text or image inputs. Best for: gaming asset creation, e-commerce product imagery, creative content at volume.",
     "Seedance": "AI video generation API — generates short-form video from text or images. Best for: game trailers, ad creatives, product videos, social content at scale.",
     "Seed LLM": "Large language model API — powerful LLM for building AI-native products. Best for: AI assistants, content generation, intelligent automation, document processing.",
 }
 
-# ── Peer Social Proof ─────────────────────────────────────────────────────────
+# ── Peer Social Proof ────────────────────────────────────────────────────────────────────────────────
 PEER_REFERENCES = {
     "Seedream": "platforms like Freepik and Fal are already using Seedream to generate images at scale",
     "Seedance": "companies like Freepik are using Seedance to power video generation at volume",
     "Seed LLM": "AI-native companies are using Seed to power their core product experiences",
 }
 
-# ── Email Framing ─────────────────────────────────────────────────────────────
+# ── Email Framing ────────────────────────────────────────────────────────────────────────────────
 FRAMING = """
 Key framing principles:
 - Position generative AI as revenue infrastructure, not creative tooling
@@ -76,7 +76,6 @@ def human_delay(min_s=2.0, max_s=4.0):
 
 
 def load_input_csv(filepath):
-    """Load Stage 0 CSV."""
     path = Path(filepath)
     if not path.exists():
         log.error(f"Input file not found: {filepath}")
@@ -97,9 +96,7 @@ class ResearchAndEmailAgent:
         self.claude = anthropic.Anthropic(api_key=ANTHROPIC_API_KEY)
 
     def research_company(self, name, website):
-        """Pull four targeted research signals for a company."""
         log.info(f"  Researching: {name} ({website})")
-
         query = f"{name} {website} product launch funding AI 2024 2025"
         try:
             results = self.tavily.search(
@@ -119,7 +116,6 @@ class ResearchAndEmailAgent:
             return ""
 
     def extract_signals(self, name, website, description, raw_research):
-        """Use Claude to extract the four key signals."""
         prompt = f"""You are a sales intelligence analyst. Extract four specific research signals about this company.
 
 Company: {name}
@@ -162,7 +158,6 @@ Be specific and factual. Do not invent information. Return ONLY the JSON object.
             }
 
     def draft_email(self, name, signals):
-        """Draft a personalised cold email from the four signals."""
         product_name = signals["product_fit"].split("—")[0].strip().split()[0]
         if product_name not in PRODUCTS:
             product_name = "Seedance"
@@ -226,7 +221,6 @@ Return ONLY a JSON object:
             return {"subject": "Review manually", "body": "Email drafting failed — review manually."}
 
     def process(self, companies, output_file):
-        """Run research and email drafting for all companies."""
         log.info("=" * 55)
         log.info("BytePlus — Stage 2: Research & Email Drafting")
         log.info("=" * 55)
@@ -242,15 +236,12 @@ Return ONLY a JSON object:
 
             log.info(f"[{i}/{len(companies)}] {name}")
 
-            # Step 1: Research
             raw_research = self.research_company(name, website)
             human_delay(1.0, 2.0)
 
-            # Step 2: Extract signals
             signals = self.extract_signals(name, website, description, raw_research)
             human_delay(1.0, 2.0)
 
-            # Step 3: Draft email
             email = self.draft_email(name, signals)
             human_delay(1.5, 2.5)
 

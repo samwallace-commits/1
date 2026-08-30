@@ -1,12 +1,7 @@
 """
 BytePlus Stage 0: LATAM Company Discovery
 ==========================================
-Discovers ICP-fit companies across Latin America similar to:
-- Vexels (Uruguay) — AI graphic design platform
-- StreamShop (Brazil) — AI video commerce
-- UXPilot — AI UX/design tooling
-- ScaleRep AI — AI sales automation
-- Fly Media — digital media/content
+Discovers ICP-fit companies across Latin America.
 
 Output: byteplus_latam_prospects.csv
 
@@ -18,6 +13,7 @@ Usage:
     python3 byteplus_latam_discovery.py --queries 20
 """
 
+import os
 import argparse
 import json
 import csv
@@ -26,7 +22,6 @@ import random
 import logging
 from datetime import datetime
 from pathlib import Path
-import os
 
 try:
     import anthropic
@@ -36,18 +31,18 @@ except ImportError as e:
     print("Run: pip3 install anthropic tavily-python pandas")
     exit(1)
 
-# ── API Keys ──────────────────────────────────────────────────────────────────
+# ── API Keys ────────────────────────────────────────────────────────────────────────────────
 ANTHROPIC_API_KEY = os.environ["ANTHROPIC_API_KEY"]
 TAVILY_API_KEY    = os.environ["TAVILY_API_KEY"]
 
-# ── Target Geography ──────────────────────────────────────────────────────────
+# ── Target Geography ──────────────────────────────────────────────────────────────────────────
 LATAM_COUNTRIES = [
     "Brazil", "Mexico", "Argentina", "Colombia", "Chile", "Peru",
     "Uruguay", "Ecuador", "Bolivia", "Paraguay", "Venezuela",
     "Costa Rica", "Panama", "Guatemala", "Dominican Republic"
 ]
 
-# ── Discovery Queries — tuned to LATAM ICP ───────────────────────────────────
+# ── Discovery Queries — tuned to LATAM ICP ─────────────────────────────────────────────────
 DISCOVERY_QUERIES = [
     "AI-powered graphic design platform Latin America startup 2024 2025",
     "generative AI startup Brazil Series A funded 2024",
@@ -87,7 +82,7 @@ class LATAMDiscoveryAgent:
     def __init__(self):
         self.tavily = TavilyClient(api_key=TAVILY_API_KEY)
         self.claude = anthropic.Anthropic(api_key=ANTHROPIC_API_KEY)
-        self.discovered = {}  # domain -> company data
+        self.discovered = {}
 
     def discover(self, num_queries=10):
         log.info("=" * 55)
@@ -120,7 +115,6 @@ class LATAMDiscoveryAgent:
         return self.discovered
 
     def _extract(self, results, source_query):
-        """Use Claude to pull company names from search results."""
         parts = []
         if results.get("answer"):
             parts.append(f"Summary: {results['answer']}")
@@ -172,7 +166,6 @@ Rules:
                 domain = c.get("website", "").lower().strip().rstrip("/")
                 if not domain:
                     continue
-                # Skip non-LATAM if country is known and not in list
                 country = c.get("country", "Unknown")
                 if country != "Unknown" and country not in LATAM_COUNTRIES:
                     continue
@@ -190,8 +183,6 @@ Rules:
             return
 
         results = list(self.discovered.values())
-
-        # Sort: known LATAM country first, then unknown
         results.sort(key=lambda x: (x.get("country", "Unknown") == "Unknown", x.get("name", "")))
 
         fields = ["name", "website", "country", "description", "signals"]

@@ -16,6 +16,7 @@ Usage:
     python3 byteplus_eu_discovery.py --queries 20
 """
 
+import os
 import argparse
 import json
 import csv
@@ -24,7 +25,6 @@ import random
 import logging
 from datetime import datetime
 from pathlib import Path
-import os
 
 try:
     import anthropic
@@ -34,11 +34,11 @@ except ImportError as e:
     print("Run: pip3 install anthropic tavily-python pandas")
     exit(1)
 
-# ── API Keys ──────────────────────────────────────────────────────────────────
+# ── API Keys ────────────────────────────────────────────────────────────────────────────────
 ANTHROPIC_API_KEY = os.environ["ANTHROPIC_API_KEY"]
 TAVILY_API_KEY    = os.environ["TAVILY_API_KEY"]
 
-# ── Target Geography ──────────────────────────────────────────────────────────
+# ── Target Geography ──────────────────────────────────────────────────────────────────────────
 TARGET_COUNTRIES = [
     "United Kingdom", "Ireland", "France", "Germany", "Netherlands",
     "Belgium", "Luxembourg", "Austria", "Switzerland", "Liechtenstein",
@@ -50,7 +50,7 @@ TARGET_COUNTRIES = [
     "Albania", "Kosovo", "Moldova", "Ukraine", "Belarus", "Israel"
 ]
 
-# ── Discovery Queries — tuned to EU + Israel ICP ─────────────────────────────
+# ── Discovery Queries — tuned to EU + Israel ICP ──────────────────────────────────────────────
 DISCOVERY_QUERIES = [
     "AI-powered gaming studio Europe generative AI 2024 2025",
     "generative AI startup UK Germany France funded 2024 2025",
